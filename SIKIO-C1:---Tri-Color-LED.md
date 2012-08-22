@@ -42,4 +42,26 @@ Inside our `setup` function, we'll instantiate our widget container and buttons:
     widgetContainer.addWidget(greenButton);
     widgetContainer.addWidget(blueButton);`
 
+Down below our `setup()`and `draw()` methods, we're going to create a listener that lets us know when any of our buttons have been pressed.
+
+`//onClickWidget is called when a widget is clicked/touched
+void onClickWidget(APWidget widget) {
+
+  //each button toggles the boolean associated with that button's led color
+  //in the ioio thread, we switch the LED on or off based on the status of that boolean
+  
+  if (widget == redButton) { 
+      redOn = !redOn;
+  }
+  
+  if(widget == greenButton) {
+    greenOn = !greenOn; 
+  }
+  
+  if(widget == blueButton) {
+    blueOn = !blueOn;
+  }
+}`
+
+
 The full example code is in the examples folder of this repo.
