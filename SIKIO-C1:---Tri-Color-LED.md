@@ -23,6 +23,10 @@ We're going to have three buttons, one each for the red, green, and blue compone
     APButton blueButton;`
 
 
+We're also going to use 3 boolean (true/false) variables to keep track of which components of the LED are on or off:
+
+`boolean redOn, greenOn, blueOn = false;`
+
 Inside our `setup` function, we'll instantiate our widget container and buttons:
 
     `  //create new container for widgets
