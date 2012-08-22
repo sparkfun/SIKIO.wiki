@@ -5,4 +5,4 @@ Links to other pages in wiki:
 -Example Instructions
 -Using BT
 
-Source Code <link to repo>
+Source Code
