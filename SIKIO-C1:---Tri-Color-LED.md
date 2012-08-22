@@ -28,7 +28,7 @@ Inside our `setup` function, we'll instantiate our widget container and buttons:
     `  //create new container for widgets
     widgetContainer = new APWidgetContainer(this); 
 
-    //create new button from x- and y-pos. and label. size determined by text content
+    //create new buttons with x, y, and a label - the size determined by text content
     redButton = new APButton(10, 10, "Red"); 
     greenButton = new APButton(70, 10, "Green");
     blueButton = new APButton(150, 10, "Blue"); 
