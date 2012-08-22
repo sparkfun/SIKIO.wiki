@@ -22,4 +22,20 @@ We're going to have three buttons, one each for the red, green, and blue compone
     APButton greenButton;
     APButton blueButton;`
 
+
+Inside our `setup` function, we'll instantiate our widget container and buttons:
+
+    `  //create new container for widgets
+    widgetContainer = new APWidgetContainer(this); 
+
+    //create new button from x- and y-pos. and label. size determined by text content
+    redButton = new APButton(10, 10, "Red"); 
+    greenButton = new APButton(70, 10, "Green");
+    blueButton = new APButton(150, 10, "Blue"); 
+
+    //place buttons in container
+    widgetContainer.addWidget(redButton);
+    widgetContainer.addWidget(greenButton);
+    widgetContainer.addWidget(blueButton);`
+
 The full example code is in the examples folder of this repo.
