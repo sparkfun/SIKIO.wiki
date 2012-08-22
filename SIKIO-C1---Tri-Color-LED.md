@@ -2,3 +2,17 @@
 ## Digital Output and Intro to APWidgets
 
 This is the first circuit in the SIKIO Kit (after the quickstart circuit).  It allows control of a tri-color LED from several buttons inside your Processing-for-Android sketch through use of the fantastic APWidgets library, which you can download and install from [http://code.google.com/p/apwidgets/downloads/list](http://code.google.com/p/apwidgets/downloads/list). 
+
+
+## Code Walkthrough
+
+First off, you'll need to import the APWidgets Library in addition to our IOIO Library.  
+
+To go 'Sketch'-> 'Import Library' and select APWidgets.  You should see something like:
+
+`import apwidgets.*;`
+
+At the top of your sketch.
+
+
+The full example code is in the examples folder of this repo.
