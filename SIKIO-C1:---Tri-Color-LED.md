@@ -29,7 +29,7 @@ We're also going to use 3 boolean (true/false) variables to keep track of which 
 
 Inside our `setup` function, we'll instantiate our widget container and buttons:
 
-    `  //create new container for widgets
+    //create new container for widgets
     widgetContainer = new APWidgetContainer(this); 
 
     //create new buttons with x, y, and a label - the size determined by text content
@@ -44,7 +44,7 @@ Inside our `setup` function, we'll instantiate our widget container and buttons:
 
 Down below our `setup()`and `draw()` methods, we're going to create a listener that lets us know when any of our buttons have been pressed.
 
-      `//onClickWidget is called when a widget is clicked/touched
+      //onClickWidget is called when a widget is clicked/touched
       void onClickWidget(APWidget widget) {
 
       //each button toggles the boolean associated with that button's led color
@@ -61,7 +61,7 @@ Down below our `setup()`and `draw()` methods, we're going to create a listener t
       if(widget == blueButton) {
         blueOn = !blueOn;
       }
-    }`
+    }
 
 
 The full example code is in the examples folder of this repo.
