@@ -14,5 +14,12 @@ To go 'Sketch'-> 'Import Library' and select APWidgets.  You should see somethin
 
 At the top of your sketch.
 
+We're going to have three buttons, one each for the red, green, and blue components of our LED.  We need to declare these buttons (along with a container to put them in) at the top of our sketch:
+
+`//make a widget container and 3 buttons, one for each color
+APWidgetContainer widgetContainer; 
+APButton redButton;
+APButton greenButton;
+APButton blueButton;`
 
 The full example code is in the examples folder of this repo.
