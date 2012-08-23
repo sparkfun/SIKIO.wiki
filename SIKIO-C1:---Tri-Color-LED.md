@@ -72,9 +72,9 @@ Since we're now dealing with Digital Output (our LED), we'll need to define 3 di
 
 We also need to tell our program what pin numbers we want to use:
 
-  `  //what pin numbers we want to use
-    int redPin = 4;
-    int greenPin = 5;
-    int bluePin = 6;`
+    `//what pin numbers we want to use
+     int redPin = 4;
+     int greenPin = 5;
+     int bluePin = 6;`
 
 The full example code is in the examples folder of this repo.
