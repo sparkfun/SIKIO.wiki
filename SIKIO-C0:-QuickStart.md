@@ -23,3 +23,7 @@ At the top of your sketch.
 
 Next, go to the 'Android' menu, and select 'Sketch Permissions'.  You need to enable 'INTERNET' permissions for all of your IOIO sketches in order for the IOIO board to be able to communicate with your phone. Check the 'INTERNET' box and hit 'OK'. 
 
+How we can start adding code.  *Note* - this guide does not include the complete code, only the most relevant parts for you to pay attention to.  The complete code can be found in the examples folder in the code section.
+
+We need to set up a few things in our Main tab, below our import statements and above our setup function.
+
