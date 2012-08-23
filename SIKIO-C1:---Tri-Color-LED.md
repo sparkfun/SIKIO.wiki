@@ -91,4 +91,19 @@ Next, in our `start()` method, we need to establish a connection to our pins.  W
          }
 
 
+Finally, in our `run()` method, we try to write out to our LED pins based on the boolean variables we set up in our other tab:
+
+     try {
+            //turn the pins on or off based on the boolean associated with them
+            redLed.write(redOn);
+            greenLed.write(greenOn);
+            blueLed.write(blueOn);
+         } 
+     catch (ConnectionLostException e) {
+         }
+
+
+
+Now you should be able to control each pin of your LED with the push of a button!  Try turning on red and blue together to get a nice shade of purple. 
+
 The full example code is in the examples folder of this repo.
