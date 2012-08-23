@@ -20,3 +20,6 @@ First, import the IOIO library into your sketch.  You should see something like:
     import ioio.lib.api.exception.*;
 
 At the top of your sketch.
+
+Next, go to the 'Android' menu, and select 'Sketch Permissions'.  You need to enable 'INTERNET' permissions for all of your IOIO sketches in order for the IOIO board to be able to communicate with your phone. Check the 'INTERNET' box and hit 'OK'. 
+
