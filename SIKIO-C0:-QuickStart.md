@@ -39,11 +39,9 @@ Next, we need to create an instance of our IOIOThread class (more on what this i
 
 In order for us to draw stuff to the screen AND communicate with our IOIO board, we need something called a 'thread'.  Think of it as a separate, but related, process to our main sketch.  
 
-There's a great introduction to using threads in Processing by Dan Shiffman located here: [http://wiki.processing.org/w/Threading](http://wiki.processing.org/w/Threading)
+There's a great introduction to using threads in Processing by Dan Shiffman located here: [http://wiki.processing.org/w/Threading](http://wiki.processing.org/w/Threading), and much of the code we use for our thread is based off of his examples (Thanks Dan!).
 
-And much of the code we use for our thread is based off of his examples (Thanks Dan!).
-
-For the circuits in the SIKIO, we use a thread that has a few things specific to working with the IOIO board, so we call our thread a IOIOThread.
+For the circuits in the SIKIO, we use a thread that has a few things specific to working with the IOIO board, so we call our thread a IOIOThread. We put our IOIOThread in a different tab from our main sketch as it helps the clarity and readability of the code.  You can create a new tab by clicking on the arrow icon at the top right of the sketch window in Processing.
 
 The IOIOThread class 'extends' the normal Java thread class, meaning it borrows and extends the capabilities of the Thread class.  As such, it implements the start() and run() methods of it's parent class. 
 
@@ -91,4 +89,37 @@ We have to implement a start() method, since all threads have to start somewhere
       //don't forget this
       super.start();
     }
+
+We also need to implement a run() method.  This is what happens when your thread is running.  The quickStart sketch just turns the on-board LED on and off.
+
+//start automatically calls run for you
+  void run() {
+
+      //while our sketch is running, keep track of the lightOn boolean, and turn on or off the led accordingly
+      while (running) {  
+        //count++;
+
+        //again, we have to catch a bad connection exception
+        try {
+          led.write(false); //in the world of the IOIO board, false turns the LED on, true turns it off
+          lightOn = true;
+          try {
+            sleep(500); //wait for half a second
+          } 
+          catch (Exception e) {
+          }
+        
+          led.write(true); 
+          lightOn = false;
+
+          try {
+            sleep(500); //wait for half a second
+          } 
+          catch (Exception e) {
+          }
+        } 
+        catch (ConnectionLostException e) {
+        }
+      }
+    }  
 
