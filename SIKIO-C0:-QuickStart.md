@@ -45,3 +45,18 @@ And much of the code we use for our thread is based off of his examples (Thanks 
 
 For the circuits in the SIKIO, we use a thread that has a few things specific to working with the IOIO board, so we call our thread a IOIOThread.
 
+The IOIOThread class 'extends' the normal Java thread class, meaning it borrows and extends the capabilities of the Thread class.  As such, it implements the start() and run() methods of it's parent class. 
+
+Our thread starts with our class declaration and public variables:
+
+    class IOIOThread extends Thread {
+
+      boolean running;  //is our thread running?
+      String id; //in case we want to name our thread
+      int wait; //how often our thread should run
+      DigitalOutput led;  //DigitalOutput type for the onboard led
+      int count; //if we wanted our thread to timeout, we could put a counter on it, I don't use it in this     sketch
+
+  
+
+
