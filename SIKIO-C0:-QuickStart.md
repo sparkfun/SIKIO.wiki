@@ -92,8 +92,8 @@ We have to implement a start() method, since all threads have to start somewhere
 
 We also need to implement a run() method.  This is what happens when your thread is running.  The quickStart sketch just turns the on-board LED on and off.
 
-//start automatically calls run for you
-  void run() {
+      //start automatically calls run for you
+      void run() {
 
       //while our sketch is running, keep track of the lightOn boolean, and turn on or off the led accordingly
       while (running) {  
