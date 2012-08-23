@@ -55,8 +55,16 @@ Our thread starts with our class declaration and public variables:
       String id; //in case we want to name our thread
       int wait; //how often our thread should run
       DigitalOutput led;  //DigitalOutput type for the onboard led
-      int count; //if we wanted our thread to timeout, we could put a counter on it, I don't use it in this     sketch
+      int count; //if we wanted our thread to timeout, we could put a counter on it, I don't use it in this sketch
 
-  
+Next, we have our constructor:
 
+    //our constructor
+    IOIOThread(String s, int w) {
+
+      id = s;
+      wait = w;
+      running = false;
+      count = 0;
+    }
 
