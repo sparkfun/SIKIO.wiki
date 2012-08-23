@@ -132,3 +132,14 @@ Although it's not strictly necessary, we include a quit() method to our thread.
       interrupt();
     }
 
+Finally, we have the IOIOConnect() method that we call in the start() method of our thread, which tries to connect to the IOIO board.
+
+   //a simple little method to try connecting to the IOIO board
+    void IOIOConnect() throws ConnectionLostException {
+
+      try {
+        ioio.waitForConnect();
+      }
+      catch (IncompatibilityException e) {
+      }
+    }
