@@ -64,4 +64,17 @@ Down below our `setup()`and `draw()` methods, we're going to create a listener t
     }
 
 
+That's it for our main sketch tab - now we need to make some changes in our IOIOThread tab (the IOIOThread is explained more fully on the C0 - Quickstart circuit wiki page).
+
+Since we're now dealing with Digital Output (our LED), we'll need to define 3 digital output pins, one each for the red, green, and blue leads of our LED.
+
+`DigitalOutput redLed, greenLed, blueLed; //define our digitalOuts`
+
+We also need to tell our program what pin numbers we want to use:
+
+  `  //what pin numbers we want to use
+    int redPin = 4;
+    int greenPin = 5;
+    int bluePin = 6;`
+
 The full example code is in the examples folder of this repo.
