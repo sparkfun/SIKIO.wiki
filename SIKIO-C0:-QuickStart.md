@@ -1,8 +1,22 @@
 # SIKIO C0: QuickStart
-## This circuit confirms that you have the Android SDK, IOIO library, and everything else you need properly set up to do the rest of the circuits in the SIKIO.  If all is working correctly, this will blink the onboard LED on the IOIO board.
+## This circuit confirms that you have the Android SDK, IOIO library, and everything else you need properly set up to do the rest of the circuits in the SIKIO. If you've skipped the installation guide, go back now, and read it carefully before proceeding. 
+
+If all is working correctly, this will blink the onboard LED on the IOIO board (no wiring required).
 
 ## Code Walkthrough
 
 All of our sketches in the SIKIO consist of two main tabs. One tab, which we'll call our 'Main' tab, contains our setup() and draw() functions, and code that affects the Processing-in-Android aspects of each circuit (what appears on your phone screen).  The other tab, called 'IOIOThread', will deal with all the functions that affect the IOIO board - connecting to the board, opening hardware pins, and Digital and Analog I/O.
 
- 
+Before we get to writing code, we need to do some set up. 
+
+First, import the IOIO library into your sketch.  You should see something like:
+
+    //Import IOIO library - this is from the link in the install section of your SIKIO guide
+    import ioio.lib.util.android.*;
+    import ioio.lib.spi.*;
+    import ioio.lib.util.*;
+    import ioio.lib.impl.*;
+    import ioio.lib.api.*;
+    import ioio.lib.api.exception.*;
+
+At the top of your sketch.
