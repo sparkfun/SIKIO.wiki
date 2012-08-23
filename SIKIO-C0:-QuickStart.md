@@ -123,3 +123,12 @@ We also need to implement a run() method.  This is what happens when your thread
       }
     }  
 
+Although it's not strictly necessary, we include a quit() method to our thread.
+
+    //often we may want to quit or stop or thread, so I include this here but I'm not using it in this sketch 
+    void quit() {
+      running = false;
+      ioio.disconnect();
+      interrupt();
+    }
+
