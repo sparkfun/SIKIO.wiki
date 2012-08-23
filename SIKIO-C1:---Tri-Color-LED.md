@@ -16,11 +16,11 @@ At the top of your sketch.
 
 We're going to have three buttons, one each for the red, green, and blue components of our LED.  We need to declare these buttons (along with a container to put them in) at the top of our sketch:
 
-    `//make a widget container and 3 buttons, one for each color
+    //make a widget container and 3 buttons, one for each color
     APWidgetContainer widgetContainer; 
     APButton redButton;
     APButton greenButton;
-    APButton blueButton;`
+    APButton blueButton;
 
 
 We're also going to use 3 boolean (true/false) variables to keep track of which components of the LED are on or off:
@@ -72,9 +72,23 @@ Since we're now dealing with Digital Output (our LED), we'll need to define 3 di
 
 We also need to tell our program what pin numbers we want to use:
 
-    `//what pin numbers we want to use
+     //what pin numbers we want to use
      int redPin = 4;
      int greenPin = 5;
-     int bluePin = 6;`
+     int bluePin = 6;
+
+
+Next, in our `start()` method, we need to establish a connection to our pins.  We surround this with a try /catch block in case we can't connect successfully to our IOIO board.
+
+     try {      
+          //set up our digitalOuts on the correct pins
+          redLed = ioio.openDigitalOutput(redPin);
+          greenLed = ioio.openDigitalOutput(greenPin);
+          blueLed = ioio.openDigitalOutput(bluePin);
+      
+         } 
+     catch (ConnectionLostException e) {
+         }
+
 
 The full example code is in the examples folder of this repo.
