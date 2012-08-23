@@ -68,3 +68,27 @@ Next, we have our constructor:
       count = 0;
     }
 
+We have to implement a start() method, since all threads have to start somewhere. Heh.  Our version has a method to connect to the IOIO board, and a place for us to open the pins we want to use on our IOIO board.
+
+    //override the start method
+    void start() {
+      running = true;
+
+      //try connecting to the IOIO board, handle the case where we cannot or the connection is lost
+      try {
+        IOIOConnect();  //this function is down below and not part of the IOIO library
+      } 
+      catch (ConnectionLostException e) {
+      }
+
+      //try setting our led pin to the onboard led, which has a constant 'LED_PIN' associated with it
+      try {
+        led = ioio.openDigitalOutput(IOIO.LED_PIN);
+      } 
+      catch (ConnectionLostException e) {
+      }
+
+      //don't forget this
+      super.start();
+    }
+
