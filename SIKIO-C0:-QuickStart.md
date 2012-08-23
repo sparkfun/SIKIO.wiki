@@ -31,3 +31,17 @@ First off, we need to create an instance of our IOIO object, which will act as o
 
 `IOIO ioio = IOIOFactory.create(); //create a IOIO instance`
 
+Next, we need to create an instance of our IOIOThread class (more on what this is down below).
+
+`IOIOThread thread1; //create a thread for our IOIO code`
+
+## The IOIOThread Class
+
+In order for us to draw stuff to the screen AND communicate with our IOIO board, we need something called a 'thread'.  Think of it as a separate, but related, process to our main sketch.  
+
+There's a great introduction to using threads in Processing by Dan Shiffman located here: [http://wiki.processing.org/w/Threading](http://wiki.processing.org/w/Threading)
+
+And much of the code we use for our thread is based off of his examples (Thanks Dan!).
+
+For the circuits in the SIKIO, we use a thread that has a few things specific to working with the IOIO board, so we call our thread a IOIOThread.
+
