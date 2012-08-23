@@ -70,7 +70,7 @@ We have to implement a start() method, since all threads have to start somewhere
 
     //override the start method
     void start() {
-      running = true;
+      running = true; //set our running variable to true
 
       //try connecting to the IOIO board, handle the case where we cannot or the connection is lost
       try {
@@ -102,14 +102,14 @@ We also need to implement a run() method.  This is what happens when your thread
         //again, we have to catch a bad connection exception
         try {
           led.write(false); //in the world of the IOIO board, false turns the LED on, true turns it off
-          lightOn = true;
+          lightOn = true; //change our boolean that we use in the main thread 
           try {
             sleep(500); //wait for half a second
           } 
           catch (Exception e) {
           }
         
-          led.write(true); 
+          led.write(true); //the off stage of the blink
           lightOn = false;
 
           try {
