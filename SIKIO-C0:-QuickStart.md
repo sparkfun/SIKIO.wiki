@@ -35,6 +35,47 @@ Next, we need to create an instance of our IOIOThread class (more on what this i
 
 `IOIOThread thread1; //create a thread for our IOIO code`
 
+We also have a few global variables:
+
+    //boolean to turn the light on or off
+    boolean lightOn = false;
+
+    //the size of our rectangle
+    int rectSize = 100;
+
+In our `setup()` method, we need to instantiate and start our IOIOThread that we created above:
+
+    //instantiate our thread, with a thread id of 'thread1' and a wait time of 100 milliseconds
+    thread1 = new IOIOThread("thread1", 100);
+    //start our thread
+    thread1.start();
+
+We also do some setup for how we want our Processing code to behave:
+
+    smooth();  //make graphics smoother
+    noStroke(); //no outline on shapes
+    fill(0); //fill shapes with black
+    rectMode(CENTER);     //This sets all rectangles to draw from the center point
+
+Finally, in our `draw()` loop, we change the color of a rectangle, based on whether the onboard LED is on or off:
+
+    void draw() {
+      background(#FF9900);
+      rect(width/2, height/2, rectSize, rectSize);
+
+
+      //if light was on, turn it off and shrink the rectangle
+      if (lightOn == true) {
+        fill(0);
+      }
+
+      //if the light was off, turn it on, and make the rectangle bigger
+      else if (lightOn == false) { 
+        fill(255);
+      }
+    }
+
+
 ## The IOIOThread Class
 
 In order for us to draw stuff to the screen AND communicate with our IOIO board, we need something called a 'thread'.  Think of it as a separate, but related, process to our main sketch.  
@@ -44,6 +85,8 @@ There's a great introduction to using threads in Processing by Dan Shiffman loca
 For the circuits in the SIKIO, we use a thread that has a few things specific to working with the IOIO board, so we call our thread a IOIOThread. We put our IOIOThread in a different tab from our main sketch as it helps the clarity and readability of the code.  You can create a new tab by clicking on the arrow icon at the top right of the sketch window in Processing.
 
 The IOIOThread class 'extends' the normal Java thread class, meaning it borrows and extends the capabilities of the Thread class.  As such, it implements the start() and run() methods of it's parent class. 
+
+The IOIOThread changes slightly from circuit to circuit, as we need to call on different capabilities of the IOIO board (digital i/o, analog i/o, pwm, etc.), but the basic structure is the same.
 
 Our thread starts with our class declaration and public variables:
 
@@ -143,3 +186,4 @@ Finally, we have the IOIOConnect() method that we call in the start() method of 
       catch (IncompatibilityException e) {
       }
     }
+
