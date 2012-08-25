@@ -30,3 +30,18 @@ And in our `run()` method, we'll read in from those pins:
     potVal = pot.read();
     buttonVal = button.read();
 
+Back in our main tab, we're going to draw two rectangles, and change their color based on the values we get for our button and potentiometer.  We're also going to draw some text to the screen that displays the values we're getting in.
+
+To display text in Processing, we need to use the `PFont` class.  Declare our font above the `setup()` function:
+
+    //We're going to use text in this example, so we need a font
+    PFont font;
+
+Then, in our `setup()` method, we're going to pick which font we want by listing the available system fonts and picking the first one - you can change this to a font you like better, but this code should work across all devices.
+
+    //pick a font - PFont.list()[0] is good because it will list the available fonts on our system as an array and just pick the first one
+    font = createFont(PFont.list()[0], 32);
+    textFont(font);
+
+
+So, in our `draw()` loop, 
