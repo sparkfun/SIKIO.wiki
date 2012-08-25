@@ -2,7 +2,7 @@
 
 ## This circuit shows how to read in digital and analog inputs from your IOIO board into your Processing for Android application.  
 
-This is the second circuit in the SIKIO - you will be reading input from both a digital pushbutton and an analog potentiometer, and using that input to change the color of two rectangles on the screen of your phone.
+This is the second circuit in the SIKIO - you will be reading input from both a digital pushbutton and an analog potentiometer, and using that input to change the color of two rectangles on the screen of your phone. Remember to enable the 'INTERNET' permission under 'sketch permissions' in the Android menu.
 
 ## Code Walkthrough
 
@@ -44,4 +44,35 @@ Then, in our `setup()` method, we're going to pick which font we want by listing
     textFont(font);
 
 
-So, in our `draw()` loop, 
+Down below, in our `draw()` loop, we need to draw two rectangle that change color based on our circuit, as well as display those values on the screen in text.
+
+    //First, set background to black
+    background(#000000);
+  
+    //Set our fill to correspond to the value from our potentiometer (scale it up from 0-1 to 0-255)
+    fill(thread1.potVal * 255);
+    //draw a sqaure with that fill slightly left of center
+    rect(width/2-50, height/2, 100, 100); 
+  
+    //now set our fill color to white or black, based on our button state
+    if(thread1.buttonVal == true) {
+     //white (true) = not pressed 
+     fill(255); 
+     s = "1"; //we can't write a boolean directly in text, so we change a String and use that instead
+    }
+    else if(thread1.buttonVal == false) {
+     //black = pressed 
+     fill(0); 
+     s = "0";
+    }
+  
+    //draw another square next to our first one showing the button state
+    rect(width/2+50, height/2, 100, 100);
+  
+    //put some text at the top displaying our potentionmeter and button values
+    fill(255);
+    text(thread1.potVal, 10, 50); //our potentiometer value
+    text(s, 190, 50); //our button value
+
+You should now be able to see two rectangles and some text on your screen after you load up your sketch.  Try turning the potentiometer and pushing the button and watch how the rectangles change color.  For a bonus, try making the colors in RGB instead of greyscale. 
+ 
