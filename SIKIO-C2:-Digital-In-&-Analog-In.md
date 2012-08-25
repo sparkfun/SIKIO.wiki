@@ -12,10 +12,21 @@ Let's start with our IOIOThread class. At the top of our class, we're going to h
 
     DigitalInput button; //our button is a DigitalInput
     AnalogInput pot; //our potentiometer is an AnalogInput
-    int buttonPin = 4; //pin for our led
+    int buttonPin = 4; //pin for our button
     int potPin = 40; // pin for our potentiometer
     float potVal; //our analog values range from 0 to 1
     boolean buttonVal; //digital in is either 0 OR 1 (true or false)
 
 
+In our `start()` method, we'll try opening our input pins:
+
+    //try opening our input pins
+    button = ioio.openDigitalInput(buttonPin);
+    pot = ioio.openAnalogInput(potPin);
+
+And in our `run()` method, we'll read in from those pins:
+
+    //while we're running, read our potentiometer and button values
+    potVal = pot.read();
+    buttonVal = button.read();
 
