@@ -74,3 +74,54 @@ Let's start with our `playTone()` function. Because we can only set the tone whe
       }
       thread1.piezo.close();
     }
+
+Finally, we need to detect when and where your finger touches the screen, so we know which note to play and when to play it.  For this we use the Android `surfaceTouchEvent()` class.  We listen for a touch event, get which type of touch event it is (we want ACTION_DOWN), grab the X position on screen of where the action was and play the tone that corresponds to that X coordinate.  
+
+    public boolean surfaceTouchEvent(MotionEvent event) {  
+
+      //there was a touch event - what kind
+      int action = event.getAction();
+  
+      //get the X position of where the touch was, so we know which note to play
+      int pos = (int)event.getX();
+
+      //the the action was a touch down on the screen, play a note based on the positon of the touch
+      if (action == MotionEvent.ACTION_DOWN) {
+
+        if (pos < 100) {
+          playTone(523);  //C    
+        }  
+
+        if (pos >= 100 && pos < 150) {
+          playTone(587); //D
+        }
+
+        if (pos >= 150 && pos < 200) {
+          playTone(659); //E   
+        }
+
+        if (pos >= 200 && pos < 250) {
+          playTone(698); //F    
+        }
+
+        if (pos >= 250 && pos < 300) {
+          playTone(784); //G     
+        }
+
+        if (pos >= 300 && pos < 350) {
+          playTone(880); //A     
+        }
+        if (pos >= 350 && pos < 400) {
+          playTone(988); //B     
+        }
+
+        if (pos > 400) {
+          playTone(1047); //C   
+        }
+      }
+
+      // if you want the variables for motionX/motionY, mouseX/mouseY etc.
+      // to work properly, you'll need to call super.surfaceTouchEvent().
+      return super.surfaceTouchEvent(event);
+    }
+
