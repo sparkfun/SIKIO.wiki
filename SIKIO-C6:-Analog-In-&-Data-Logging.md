@@ -61,7 +61,7 @@ Down below, after our `draw()` loop, we have the actual code for the `checkStora
       }
     }
 
-In our `draw()` loop, we're going to display the results of our `checkStorage()` method, display a button to start recording values, and draw a line that moves and corresponds to the values we're getting from our photocell.
+In our `draw()` loop, we're going to display the results of our `checkStorage()` method, display a button to start recording values, and draw a line that moves and corresponds to the values we're getting from our photocell.  We've also got another String that will display the status of our data logging.
 
     void draw() {
 
@@ -83,4 +83,50 @@ In our `draw()` loop, we're going to display the results of our `checkStorage()`
       text("Accessible: " + s1, 10, 50);
       text("Writable: " + s2, 10, 100);
       text("Status: " + s3, 10, 150);
+    }
+
+We're using an APWidgets button to control the start of our data logging, so all the action is in our `onClickWidget()` function. Basically, when the button is pressed, we get the root directory of our device, open up a file on it, write our sensor values to it, and close the file.
+
+    void onClickWidget(APWidget widget) {
+
+      if (widget == start) {
+
+        s3 = "got button press";
+
+        try {
+      
+          //update status
+          s3 = "recording";
+       
+          //get the external storage directory 
+          File root = Environment.getExternalStorageDirectory();
+      
+          //if we can write to our storage, create a text file, and fire up a BufferedWriter to write to it
+          if (root.canWrite()) {
+            File sensorValues = new File(root, "sensorValues.txt");
+            FileWriter writer = new FileWriter(sensorValues);
+            BufferedWriter out = new BufferedWriter(writer);
+        
+            //just a few seconds worth
+            for (int i = 0; i < 100000; i++) {
+
+              //take 1 of every 100, don't need too many values too quickly
+              if (i%100 == 0) {
+                //write to our text file
+                out.write(i + "   " + thread1.photoVal + "\n");
+              }
+            }
+        
+            //close our BufferedWriter
+            out.close();
+
+            //we're done!
+            s3 = "done";
+          }
+        } 
+        catch (IOException e) {
+          //let us know if we couldn't log for some reason
+          s3 = "execption";
+        }
+      }
     }
