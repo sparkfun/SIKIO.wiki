@@ -275,3 +275,5 @@ And the last piece is the updateStatus function which actually takes the url and
       catch (TwitterException te) {
       }
     }
+
+You should now have the ability to use a pushbutton (or any physical trigger) to take a picture from your device's camera and automatically upload it to twitter.  We used a pushbutton, you should also trigger a picture from any sensor - try setting a threshold on your photocell. 
