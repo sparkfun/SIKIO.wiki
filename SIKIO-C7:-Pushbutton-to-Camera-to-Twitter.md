@@ -216,3 +216,15 @@ In our `setup()` method, we're going to fill our ConfigurationBuilders with our 
     //build it for twitpic
     upload = new ImageUploadFactory(cb2.build()).getInstance(MediaProvider.TWITPIC); //Use ImageUploadFactory
 
+In this sketch we're going to make use of the `onResume()` method of Android to start up our cameraSurfaceView class and set the orientation of our app.
+
+    void onResume() {
+      super.onResume();
+      println("onResume()!");
+      // Set orientation here, before Processing really starts, or it can get angry:
+      orientation(LANDSCAPE);
+
+      // Create our 'CameraSurfaceView' object that works the magic:
+      gCamSurfView = new CameraSurfaceView(this.getApplicationContext());
+    }
+
