@@ -6,3 +6,57 @@ We'll also do a simple little real-time graph of the photocell values.
 
 ## Code Walkthrough
 
+Let's start with our IOIOThread.  As before, we need to set up variables for type of pin, the pin number, and the value coming in.
+
+    AnalogInput photo; //our photocell is an AnalogInput
+    int photoPin = 40; // pin for our potentiometer
+    float photoVal; //our analog values range from 0 to 1
+
+In our `start()` method, we need to open our Pin:
+
+   photo = ioio.openAnalogInput(photoPin);
+
+And in our `run()` method, we need to read in the value from the photocell:
+
+   photoVal = photo.read();
+
+
+Back in our main tab, our main job is to take the value we're getting from our photocell and write the values to text file stored locally on our phone.  You can retrive the text file by plugging your phone in to your computer and enabling USB storage.  The file should be in the root folder called "sensorValues.txt".
+
+Our first step is to check whether we can access and write to the external storage on our Android device.  We're going to need some String variables to display two boolean variables that display the results of a `checkStorage()` method.  These go at the top of your main tab, above the `setup()` method.
+
+    boolean mExternalStorageAvailable = false;
+    boolean mExternalStorageWriteable = false;
+    String s1, s2, s3;
+
+Inside our `setup()` method, we need to call our `checkStorage()` method, which will let us know if we've got the proper access to create and write to a text file on our device.
+
+    //Method that checks whether local storage is accessible and writable
+    checkStorage();
+
+Down below, after our `draw()` loop, we have the actual code for the `checkStorage()` method:
+
+    public void checkStorage() {
+
+      //get the readable/writable state of our media storage
+      String state = Environment.getExternalStorageState();
+
+      if (Environment.MEDIA_MOUNTED.equals(state)) {
+        // We can read and write the media
+        mExternalStorageAvailable = mExternalStorageWriteable = true;
+        s1 = s2 = "true";
+      } 
+      else if (Environment.MEDIA_MOUNTED_READ_ONLY.equals(state)) {
+        // We can only read the media
+        mExternalStorageAvailable = true;
+        s1 = "true";
+        mExternalStorageWriteable = false;
+        s2 = "false";
+      } 
+      else {
+        // Something else is wrong. It may be one of many other states, but all we need
+        //  to know is we can neither read nor write
+        mExternalStorageAvailable = mExternalStorageWriteable = false;
+        s1 = s2 = "false";
+      }
+    }
