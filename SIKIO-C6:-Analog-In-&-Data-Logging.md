@@ -85,7 +85,7 @@ In our `draw()` loop, we're going to display the results of our `checkStorage()`
       text("Status: " + s3, 10, 150);
     }
 
-We're using an APWidgets button to control the start of our data logging, so all the action is in our `onClickWidget()` function. Basically, when the button is pressed, we get the root directory of our device, open up a file on it, write our sensor values to it, and close the file.
+We're using an APWidgets button to control the start of our data logging, so all the action is in our `onClickWidget()` function. Basically, when the button is pressed, we get the root directory of our device, open up a file on it, write our sensor values to it, and close the file when we're done.
 
     void onClickWidget(APWidget widget) {
 
@@ -130,3 +130,5 @@ We're using an APWidgets button to control the start of our data logging, so all
         }
       }
     }
+
+If everything worked correctly, you should be able to plug in your device, enable usb storage, and find a 'sensorvalues.txt' file that contains a bunch of readings from your photocell.  For a bonus challenge, try programming a stop button instead of using the for loop.
