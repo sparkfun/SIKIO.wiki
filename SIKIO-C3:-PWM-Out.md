@@ -27,3 +27,50 @@ In our `start()` method, we're going to do three things: open our pin with our s
     
     //close it so we don't get a tone when opening the app
     piezo.close();
+
+And that's it for our IOIOThread - we don't add anything to our `run()` method, because all the pin operation will be done by other functions in our main tab.
+
+Nothing new happens in our `setup()` method, so let's skip to the `draw()` loop.  This is where we need to draw our piano.  What we do is draw the white keys first, as rectangles, then draw the black keys on top, so we don't have to worry about draw weird shapes.
+
+    //draw white keys
+    fill(255);
+    stroke(155);
+    rect(50, 10, 50, height); //c
+    rect(100, 10, 50, height); //d
+    rect(150, 10, 50, height); //e
+    rect(200, 10, 50, height); //f
+    rect(250, 10, 50, height); //g
+    rect(300, 10, 50, height); //a
+    rect(350, 10, 50, height); //b
+    rect(400, 10, 50, height); //c
+
+    //draw black keys
+    fill(0);
+    rect(75, 10, 50, 300); //c#
+    rect(125, 10, 50, 300); //d#
+    rect(225, 10, 50, 300); //f#
+    rect(275, 10, 50, 300); //g#
+    rect(325, 10, 50, 300); //Bb
+
+Easy, right?  Now we need two more functions to complete our app - a function that plays tones from the Piezo, and a function that detects when and where we're pressing on the screen.  
+
+Let's start with our `playTone()` function. Because we can only set the tone when we open the PWM pin, our playtone function takes a frequency as an argument, opens the pin at the given frequency, delays the thread to sustain the note, and then closes the PWM pin so we can open it again at another frequency.
+
+    //a little function to open the piezo pin at the correct frequency and play a tone, 
+    //the length of which is determined by the value we pass to the sleep() function
+
+    void playTone(int freq) {
+
+      try {
+        thread1.piezo = ioio.openPwmOutput(thread1.piezoPin, freq);
+        thread1.piezo.setDutyCycle(.5);
+      } 
+      catch (ConnectionLostException e) {
+      }
+      try {
+        thread1.sleep(100); 
+      } 
+      catch (InterruptedException e) {
+      }
+      thread1.piezo.close();
+    }
