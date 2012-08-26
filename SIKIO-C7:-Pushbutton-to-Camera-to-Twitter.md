@@ -49,6 +49,8 @@ In our `run()` method, we read from it:
 
 Great.  Now, on to the camera.  You'll notice there's a third tab called 'camera'.  This is a class written by Eric Pavey (AK Eric), who has a number of excellent examples of using Processing in Android mode.  This class comes from a post he did on accessing the camera, and it works great: http://www.akeric.com/blog/?p=1342 
 
+This is a little more complex than we need to get into in depth - read the comments in the code to get a better idea of what's going on.
+
     /*  CameraSurfaceView class courtesy ofAK Eric (Eric Pavey) http://www.akeric.com/blog/?p=1342 */
 
     class CameraSurfaceView extends SurfaceView implements SurfaceHolder.Callback, Camera.PreviewCallback {
@@ -150,3 +152,33 @@ Great.  Now, on to the camera.  You'll notice there's a third tab called 'camera
         }
       }
     }
+
+On to our main tab.  We need to add a bunch of import statement to get everything we need to the camera preview and file saving to work:
+
+    //Android libraries to make the camera and saving files work
+    import android.content.Context;
+    import android.hardware.Camera;
+    import android.hardware.Camera.PreviewCallback;
+    import android.view.SurfaceHolder;
+    import android.view.SurfaceHolder.Callback;
+    import android.view.SurfaceView;
+    import android.view.Surface;
+    import android.os.*;
+    import java.io.File;
+    import java.io.FileOutputStream;
+
+We also need some global variables for our Twitter object, APWidgets button, and Camera
+
+    //our twitter object
+    Twitter twitter;
+
+    //make a widget container and 1 button
+    APWidgetContainer widgetContainer; 
+    APButton tweet;
+
+    // Setup camera globals:
+    CameraSurfaceView gCamSurfView;
+    // This is the physical image drawn on the screen representing the camera:
+    PImage gBuffer;
+    Camera cam;
+
