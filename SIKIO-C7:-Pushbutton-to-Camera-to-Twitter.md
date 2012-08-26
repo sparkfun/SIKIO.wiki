@@ -237,3 +237,41 @@ In our `draw()` loop, all we need to do is listen for our button - if it gets pr
         savePic();
       }
     }
+
+Our first step in sending the pic to twitter is saving the image locally to our Android device.  
+
+    //save image function - saves the current gBuffer to our local storage and passes the filepath url to our upload function
+    public void savePic() {
+      File root = Environment.getExternalStorageDirectory();
+      File photo = new File(root, "image.jpg");
+      gBuffer.save(root+"/image.jpg"); 
+      try {
+        uploadPic(photo);
+      } 
+      catch (TwitterException te) {
+      }
+    }
+
+
+Once the image is saved, we call our uploadPic function, which sends the photo to TwitPic, grabs the URL it got saved to, and uses that URL in a status update to Twitter.
+
+    //takes local image file on our device and uploads it to TwitPic, then calls our update status funtion which takes the pic and posts it to twitter
+    public void uploadPic(File file) throws TwitterException {
+      String url = null;
+      if (file != null) {
+        url = upload.upload(file);
+        updateStatus(url);
+      }
+    }
+
+And the last piece is the updateStatus function which actually takes the url and posts it to your twitter timeline:
+
+    //take the url of the twitpic image we just uploaded and puts it into a new twitter status update
+    public void updateStatus(String url) {
+
+      try {
+        Status status = twitter.updateStatus("new pic " + url);
+      } 
+      catch (TwitterException te) {
+      }
+    }
