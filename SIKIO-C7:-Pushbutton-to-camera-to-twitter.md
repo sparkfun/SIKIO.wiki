@@ -19,6 +19,8 @@ Consumer secret  hs8fwh8f9n8f9y389ry389wnyr89
 Access token  ufn9wnuf903unf832nur89nu3  
 Access token secret 1647b26nt87y9nr89nf78d9s8e7f7  
 Twitpic API key n3ft6r12t17t637t67tft4fn78t  
+
+And a few last things:
  
 7. Download twitter4j-android-2.2.6 from http://twitter4j.org/en/index.html#introduction
 8. Import twitter4j-core.jar & twitter4j-media-support-android.jar (you can drag them straight onto your sketch)
