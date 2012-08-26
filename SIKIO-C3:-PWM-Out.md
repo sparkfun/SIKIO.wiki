@@ -111,6 +111,7 @@ Finally, we need to detect when and where your finger touches the screen, so we 
         if (pos >= 300 && pos < 350) {
           playTone(880); //A     
         }
+
         if (pos >= 350 && pos < 400) {
           playTone(988); //B     
         }
