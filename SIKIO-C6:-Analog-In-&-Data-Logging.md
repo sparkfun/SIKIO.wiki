@@ -60,3 +60,27 @@ Down below, after our `draw()` loop, we have the actual code for the `checkStora
         s1 = s2 = "false";
       }
     }
+
+In our `draw()` loop, we're going to display the results of our `checkStorage()` method, display a button to start recording values, and draw a line that moves and corresponds to the values we're getting from our photocell.
+
+    void draw() {
+
+      background(#000000);
+
+      stroke(255);
+      //draw a line that corresponds to our current sensor reading
+      line(xPos, height, xPos, height - (thread1.photoVal * 1000));
+
+      //if the line goes off the screen, start over
+      if (xPos >= width) {
+        xPos = 0;
+      }
+      else {
+        xPos++;
+      }
+
+
+      text("Accessible: " + s1, 10, 50);
+      text("Writable: " + s2, 10, 100);
+      text("Status: " + s3, 10, 150);
+    }
