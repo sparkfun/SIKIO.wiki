@@ -182,3 +182,37 @@ We also need some global variables for our Twitter object, APWidgets button, and
     PImage gBuffer;
     Camera cam;
 
+We also need to setup our authentication for twitter, using the info we generated earlier.
+
+    //we need two configuration builders, one for twitter and one for twitpic
+    ConfigurationBuilder cb = new ConfigurationBuilder();
+    ConfigurationBuilder cb2 = new ConfigurationBuilder();
+    String CONS_KEY = "*************************";
+    String CONS_SECRET = "*************************************";
+    String ACCESS_TOKEN = "*****************************************";
+    String ACCESS_SECRET = "****************************************";
+    String TWITPIC_KEY = "************************************";
+    ImageUpload upload;
+
+In our `setup()` method, we're going to fill our ConfigurationBuilders with our info:
+
+    //do our authentications
+    cb.setOAuthConsumerKey(CONS_KEY);
+    cb.setOAuthConsumerSecret(CONS_SECRET);
+    cb.setOAuthAccessToken(ACCESS_TOKEN);
+    cb.setOAuthAccessTokenSecret(ACCESS_SECRET);
+    cb.setMediaProviderAPIKey(TWITPIC_KEY);
+
+    //build our twitter auth
+    twitter = new TwitterFactory(cb.build()).getInstance();
+
+    //do it again for twitpic
+    cb2.setOAuthConsumerKey(CONS_KEY);
+    cb2.setOAuthConsumerSecret(CONS_SECRET);
+    cb2.setOAuthAccessToken(ACCESS_TOKEN);
+    cb2.setOAuthAccessTokenSecret(ACCESS_SECRET);
+    cb2.setMediaProviderAPIKey(TWITPIC_KEY);
+
+    //build it for twitpic
+    upload = new ImageUploadFactory(cb2.build()).getInstance(MediaProvider.TWITPIC); //Use ImageUploadFactory
+
