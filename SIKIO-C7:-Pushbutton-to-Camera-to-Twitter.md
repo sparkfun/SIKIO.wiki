@@ -216,7 +216,7 @@ In our `setup()` method, we're going to fill our ConfigurationBuilders with our 
     //build it for twitpic
     upload = new ImageUploadFactory(cb2.build()).getInstance(MediaProvider.TWITPIC); //Use ImageUploadFactory
 
-In this sketch we're going to make use of the `onResume()` method of Android to start up our cameraSurfaceView class and set the orientation of our app.
+In this sketch (after our setup() method) we're going to make use of the `onResume()` method of Android to start up our cameraSurfaceView class and set the orientation of our app.
 
     void onResume() {
       super.onResume();
@@ -228,3 +228,12 @@ In this sketch we're going to make use of the `onResume()` method of Android to 
       gCamSurfView = new CameraSurfaceView(this.getApplicationContext());
     }
 
+In our `draw()` loop, all we need to do is listen for our button - if it gets pressed, then start the process of saving it and sending it to twitter.
+
+    void draw() {
+
+      //if our physical button gets pressed, save the image
+      if (thread1.buttonVal == false) {
+        savePic();
+      }
+    }
