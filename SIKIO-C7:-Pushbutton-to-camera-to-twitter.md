@@ -14,11 +14,11 @@ We need FOUR things to authenticate our sketch: A consumer key & secret, and an 
 5. To get the next two values that we need, click on the button that says ‘Recreate my access token’. Copy and paste those two values (Access token and Access token secret) so that we have all four in the same place.
 6. For our sketch, we also need an API key from TwitPic so we can post pictures. To get one, go to dev.twitpic.com, click on 'register', and fill out the form to get your API Key.  Save this with the rest of your special stuff at the top of your sketch in the comments, like so:
  
-Consumer key  ***************************
-Consumer secret  ***************************
-Access token  ***************************
-Access token secret ***************************
-Twitpic API key ***************************
+    Consumer key  ***************************
+    Consumer secret  ***************************
+    Access token  ***************************
+    Access token secret ***************************
+    Twitpic API key ***************************
  
 7. Download twitter4j-android-2.2.6 from http://twitter4j.org/en/index.html#introduction
 8. Import twitter4j-core.jar & twitter4j-media-support-android.jar (you can drag them straight onto your sketch)
