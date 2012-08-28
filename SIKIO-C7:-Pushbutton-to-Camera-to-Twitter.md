@@ -29,6 +29,12 @@ And a few last things:
 
 Got it?  Good.
 
+
+##Circuit Diagram
+
+Insert circuit diagram here.
+
+
 ## Code Walkthrough
 
 The code for this sketch has a lot of moving parts: we're accessing the camera, drawing a live preview to the screen, listening for a button press through the IOIO board, acting on the button press to save a picture locally, take that file and upload it to TwitPic, and finally grab the TwitPic URL and post it as a status update to our Twitter timeline.  Whew.
