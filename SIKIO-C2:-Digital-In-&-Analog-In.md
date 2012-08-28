@@ -4,6 +4,12 @@
 
 This is the second circuit in the SIKIO - you will be reading input from both a digital pushbutton and an analog potentiometer, and using that input to change the color of two rectangles on the screen of your phone. Remember to enable the 'INTERNET' permission under 'sketch permissions' in the Android menu.
 
+
+##Circuit Diagram
+
+Insert circuit diagram here.
+
+
 ## Code Walkthrough
 
 This code is fairly similar to C1, so we'll only highlight the important differences.
