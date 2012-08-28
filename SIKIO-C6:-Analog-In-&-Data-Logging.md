@@ -4,6 +4,12 @@
 
 We'll also do a simple little real-time graph of the photocell values.
 
+
+##Circuit Diagram
+
+Insert circuit diagram here.
+
+
 ## Code Walkthrough
 
 Let's start with our IOIOThread.  As before, we need to set up variables for type of pin, the pin number, and the value coming in.
