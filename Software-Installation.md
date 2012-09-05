@@ -25,7 +25,7 @@ When you run the installer, it checks to see if you have the Java Development Ki
 
 Once you have the Android SDK installed, open the Android SDK manager.
 
-{:.center}![android-sdk](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/Android-sdk-17-windows_small.jpg)
+![android-sdk](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/Android-sdk-17-windows_small.jpg)
 
 Make sure you install, the packages checked above. Or follow these instructions:
 
@@ -62,9 +62,9 @@ Make sure the Android has enumerated and an Android ADB interface.
 
 ![processing](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/processing.jpg)
 
-Download Processing 2.06a from the pre-release section.
+* [Download Processing 2.06a from the pre-release section](processing.org/download/)
 
-Here are the Processing installation instruction for the major OSs (from the Processing getting started guide):
+Here are the Processing installation instruction for the major OSs (from the [Processing getting started guide](processing.org/learning/gettingstarted/)):
 
 On Windows, you'll have a .zip file. Double-click it, and drag the folder inside to a location on your hard disk. It could be Program Files or simply the desktop, but the important thing is for the processing folder to be pulled out of that .zip file. Then double-click processing.exe to start.
 The Mac OS X version is a disk image (.dmg) file. Drag the Processing icon to the Applications folder. If you're using someone else's machine and can't modify the Applications folder, just drag the application to the desktop. Then double-click the Processing icon to start.
