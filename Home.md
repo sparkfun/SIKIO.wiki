@@ -7,12 +7,17 @@ The context of the kit will be presented at an intermediate level; meaning we ho
 ## User Documentation
 
 * [Getting Started](https://github.com/a1ronzo/SIKIO/wiki/Getting-Started)
-* Software Installation
+* [Software Installation](https://github.com/a1ronzo/SIKIO/wiki/Software-Installation)
 * Projects
-  * C0 - Quickstart
-  * C1 - 
-  * C2 - 
-* Using BT
+  * C0 - [Quickstart](https://github.com/a1ronzo/SIKIO/wiki/SIKIO-C0:-QuickStart)
+  * C1 - [Tri-color LED](https://github.com/a1ronzo/SIKIO/wiki/SIKIO-C1:---Tri-Color-LED)
+  * C2 - [Digital IN & Analog IN](https://github.com/a1ronzo/SIKIO/wiki/SIKIO-C2:-Digital-In-&-Analog-In)
+  * C3 - [PWM OUT - Buzzer](https://github.com/a1ronzo/SIKIO/wiki/SIKIO-C2:-Digital-In-&-Analog-In)
+  * C4 - [PWM OUT - Servo]()
+  * C5 - [Digital OUT - Relay]()
+  * C6 - [Analog IN & Datalogging](https://github.com/a1ronzo/SIKIO/wiki/SIKIO-C6:-Analog-In-&-Data-Logging)
+  * C7 - [Pushbutton to Camera to Twitter](https://github.com/a1ronzo/SIKIO/wiki/SIKIO-C7:-Pushbutton-to-Camera-to-Twitter)
+* [Using BT]()
 
 ## Developer Documentation
 
