@@ -1,9 +1,6 @@
-## SIKIO C0: QuickStart
+This circuit confirms that you have successfully installed the Android SDK, IOIO library, and everything else you need properly set up to do the rest of the circuits in the SIKIO. If you've skipped the [Software Installation Guide](https://github.com/a1ronzo/SIKIO/wiki/Software-Installation), go back now, and read it carefully before proceeding. 
 
-This circuit confirms that you have successfully installed the Android SDK, IOIO library, and everything else you need properly set up to do the rest of the circuits in the SIKIO. If you've skipped the installation guide, go back now, and read it carefully before proceeding. 
-
-If all is working correctly, this will blink the onboard LED on the IOIO board (no wiring required, though your IOIO board does need to be powered).
-
+If all is working correctly, this example will blink the onboard LED on the IOIO board (no wiring required, though your IOIO board does need to be powered).
 
 ## Circuit Diagram
 
@@ -192,4 +189,3 @@ Finally, we have the IOIOConnect() method that we call in the start() method of 
       catch (IncompatibilityException e) {
       }
     }
-
