@@ -22,3 +22,110 @@ When you run the installer, it checks to see if you have the Java Development Ki
 2. If you get a notification that you have installed a JDK and the version is not 1.6, goto the troubleshooting section here. Then continue with the installation.
 
 3. If you get a notification that you have installed a JDK v1.6, then continue with the installation.
+
+## Step 2 - Configuring the Android SDK
+
+Once you have the Android SDK installed, open the Android SDK manager.
+
+
+
+Make sure you install, the packages checked above. Or follow these instructions:
+
+Within 'Tools', the 'Android SDK Tools' item should already be checked. However, if it shows that the there is a new version available, you must download the new version. Also, you must have at least v19. ]
+Within 'Tools', check the 'Android SDK Platform-tools'.
+Within 'Android 2.3.3 (API 10)', select "SDK Platform" and 'Google APIs by Google Inc.'
+Within 'Extras', download the 'Google USB Driver'.
+You can have other items installed, but make sure you, at least, have the ones shown above. Processing only uses API level 10, so even if you have a newer device, the API level used will be 10.
+
+Also, the downloads can take some time depending on your internet connection, so be patient. 
+
+Step 3 - Android USB driver test
+
+Now, let's plug your Android device into your computer via USB. 
+
+As with any new USB device, you should see a notifications about driver installation when you plug your Android into your computer. (Sometimes more than one driver comes up) [see troubleshooting]. Choose the driver installation associated with your Android device (usually the name of your phone). 
+
+I will assume you have installed a driver on your computer before, so when the installation window comes up, point to the driver found here:
+
+[Your Android SDK install location]\Android\android-sdk\extras\google\usb_driver
+
+For example, mine was found here:
+
+C:\Program Files\Android\android-sdk\extras\google\usb_driver
+
+Here is what my device manager looks like after the driver has installed on my N1:
+
+
+
+Make sure the Android has enumerated and an Android ADB interface. 
+
+Step 4 - Installing Processing
+
+
+
+Download Processing 2.06a from the pre-release section.
+
+Here are the Processing installation instruction for the major OSs (from the Processing getting started guide):
+
+On Windows, you'll have a .zip file. Double-click it, and drag the folder inside to a location on your hard disk. It could be Program Files or simply the desktop, but the important thing is for the processing folder to be pulled out of that .zip file. Then double-click processing.exe to start.
+The Mac OS X version is a disk image (.dmg) file. Drag the Processing icon to the Applications folder. If you're using someone else's machine and can't modify the Applications folder, just drag the application to the desktop. Then double-click the Processing icon to start.
+The Linux version is a .tar.gz file, which should be familiar to most Linux users. Download the file to your home directory, then open a terminal window, and type:
+tar xvfz processing-xxxx.tgz
+(Replace xxxx with the rest of the file's name, which is the version number.) This will create a folder named processing-2.0 or something similar. Then change to that directory:
+cd processing-xxxx
+and run it:
+./processing
+
+
+Step 5 - Opening Processing
+
+When you open Processing, you should see a button in the top right that either says 'Standard' or 'Android', switch it to Android.
+
+      
+
+When you switch to Android mode, you might be asked to find the Android ADK location path. When prompted, point to this location within your Android SDK directory. Here is what mine looks like: 
+
+C:\Program Files\Android\android-sdk
+
+Step 6 - Installing IOIO libraries
+
+Locate the procesing sketchbook folder named 'Processing'. It should be found in one of these locations [you can also goto 'File' -> 'Preferences' in processing and see your sketchbook location]:
+
+On Windows:
+
+C:\[path to your home directories]\My Documents\Processing
+
+On Mac:
+
+/Users/Username/Documents/Processing
+
+On Linux:
+
+/home/User/sketchbook
+
+Within your sketchbook, you should have a few folders, one of which is named 'libraries'.
+
+Unzip the file below into your libraries folder. 
+
+IOIO-Processing Libraries and Examples
+Here is what mine looks like:
+
+
+
+processing libraries (be sure to include the example project)
+
+Now, in processing, goto 'Sketch' -> 'Import Library' and you should see the IOIO library and any others that are in your libraries folder. 
+
+At this point you should restart processing (or anytime you change anything in the libraries). 
+
+Step 7 - Running your first IOIO processing project
+
+In your sketchbook, along with the IOIO-Processing libraries, you should see the IOIO-Processing example sketch. You can either double click and point your computer to the processing.exe files in the main processing directory or open processing, then point to the example sketch. 
+
+With your Android plugged and the example sketch open, goto 'Sketch' then 'Run on Device'. Processing will build the code and attempt to load the apk file to your android. Here is what it looks like when it works.
+
+
+
+You should also now see the app pop up on your Android. 
+
+android_app
