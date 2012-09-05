@@ -8,7 +8,7 @@ If this is your first time here and you have a SIKIO sitting in front of you rea
 
 ## User Documentation
 
-* [Getting Started]()
+* [Getting Started](https://github.com/a1ronzo/SIKIO/wiki/Getting-Started)
 * [Software Installation](https://github.com/a1ronzo/SIKIO/wiki/Software-Installation)
 * Projects
   * [C0 - Quickstart](https://github.com/a1ronzo/SIKIO/wiki/SIKIO-C0:-QuickStart)
