@@ -13,5 +13,5 @@ The context of the kit will be presented at an intermediate level; meaning we ho
 
 ## Developer Documentation
 
-* Source Code
-* IOIO-OTG wiki
+* SIKIO Source Code
+* [IOIO-OTG wiki](https://github.com/ytai/ioio/wiki)
