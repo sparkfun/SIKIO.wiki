@@ -9,6 +9,14 @@ The context of the kit will be presented at an intermediate level; meaning we ho
 * [Getting Started](https://github.com/a1ronzo/SIKIO/wiki/Getting-Started)
 * Software Installation
 * Projects
+    *C0 - Quickstart
+    *C1 - 
+    *C2
+    *C3
+    *C4
+    *C5
+    *C6
+    *C7
 * Using BT
 
 ## Developer Documentation
