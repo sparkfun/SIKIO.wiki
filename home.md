@@ -1,16 +1,17 @@
 ## SIKIO Introduction
 
-This is the home base for everything SIKIO (a.k.a. SparkFun Inventors Kit for the IOIO-OTG). The SIKIO provides X experiments that allow you to control various pieces of external hardware (servo, LED, etc.) with a IOIO-OTG, via an Android app. This is accomplished by writing a single piece of code in Processing and loading it to your Android. The Android app will control both the UI on your Android and the hardware connected to the IOIO-OTG. 
+This is the home base for everything SIKIO (a.k.a. SparkFun Inventors Kit for the IOIO-OTG). The SIKIO provides 7 projects, that allow you to control various pieces of external hardware (servo, LED, etc.) with a IOIO-OTG, via an Android app. This is accomplished by writing a single piece of code in Processing and loading it onto your Android. The Android app will control both the user interface on your Android and the hardware connected to the IOIO-OTG. 
 
-The context of the kit will be presented at an intermediate level; meaning we hope you know some very basics about electronics and writing code, although motivated noobs are also welcome. We will begin with simple experiments and move to more fun and engaging topics. Hopefully, by the end of the kit, you will have the tools to create your own and Android app that controls a piece of hardware! 
+The context of the kit will be presented at an intermediate level; meaning we hope you know some very basics about electronic hardware and writing code, although motivated individuals are also welcome. We will begin with simple experiments and move to more fun and engaging topics, in both hardware and software. Hopefully, by the end of the kit, you will have the tools to create your own Android app that controls a unique piece of hardware! 
 
 ## User Documentation
 
--Software Installation
+Getting Started
+Software Installation
 
--Example Instructions
+Projects
 
--Using BT
+Using BT
 
 ## Developer Documentation
 -Source Code
