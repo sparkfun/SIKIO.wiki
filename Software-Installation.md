@@ -27,7 +27,7 @@ When you run the installer, it checks to see if you have the Java Development Ki
 
 Once you have the Android SDK installed, open the Android SDK manager.
 
-<div class="center" style="width:auto; margin-left:auto; margin-right:auto;">![android-sdk](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/Android-sdk-17-windows_small.jpg)</div>
+                                            ![android-sdk](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/Android-sdk-17-windows_small.jpg)
 
 Make sure you install, the packages checked above. Or follow these instructions:
 
