@@ -1,8 +1,11 @@
-Intro.
+## IOIO-OTG Inventors Kit (SIKIO) Introduction.
 
+
+## User Documentation
 Links to other pages in wiki:
 -Software Installation
 -Example Instructions
 -Using BT
 
-Source Code
+## Developer Documentation
+-Source Code
