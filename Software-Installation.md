@@ -11,9 +11,9 @@ With out further adieu, let's get started.
 
 ## Step 1 - Install the Android SDK (and Java if need be)
 
-* [Download and install the Android SDK]
+* [Download and install the Android SDK](http://developer.android.com/sdk/index.html)
 
-You must goto Android's website and download the latest package. The remaining software packages will be version dependent. 
+You must goto Android's website and download the latest package. The remaining software packages will be version dependent (you must use the specific versions indicated). 
 
 When you run the installer, it checks to see if you have the Java Development Kit (or JDK) installed. Some of you might have a version of this already installed, however you must use JDK v1.6.
 
