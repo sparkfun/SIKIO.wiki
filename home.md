@@ -1,4 +1,12 @@
-## IOIO-OTG Inventors Kit (SIKIO) Introduction.
+## SIKIO Introduction
+
+This is the home base for everything SIKIO. The SIKIO provides X experiments that allow you to control a IOIO-OTG from an Android app. The context will be presented at an intermediate level meaning we hope you know some very basics about electronics and writing code, although motivated noobs are also welcome. We will begin with simple experiments and move to more fun and engaging experiments. Hopefully, by the end of the kit, you will have the tools to make your own projects. 
+
+What is the SIKIO?
+
+SIKIO stands for SparkFun Inventors Kit for the IOIO-OTG. 
+What is the IOIO-OTG?
+What is Android?
 
 
 ## User Documentation
