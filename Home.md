@@ -12,4 +12,6 @@ The context of the kit will be presented at an intermediate level; meaning we ho
 * Using BT
 
 ## Developer Documentation
--Source Code
+
+* Source Code
+* IOIO-OTG wiki
