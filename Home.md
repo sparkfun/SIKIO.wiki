@@ -6,12 +6,10 @@ The context of the kit will be presented at an intermediate level; meaning we ho
 
 ## User Documentation
 
-Getting Started
-Software Installation
-
-Projects
-
-Using BT
+* [Getting Started](https://github.com/a1ronzo/SIKIO/wiki/Getting-Started)
+* Software Installation
+* Projects
+* Using BT
 
 ## Developer Documentation
 -Source Code
