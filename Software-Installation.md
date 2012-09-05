@@ -1,7 +1,5 @@
 This tutorial will show you the pieces of software you must install in order to use your IOIO-OTG with Processing.
 
-ioio-otg pic  
-
 There are a handful of programs you will need to install and most are version dependent. This means there might be newer versions available or you might have a newer version already installed on you computer, but it is highly suggested to use the version we suggest. The reason for this is that the Android SDK (software development kit) changes often and dependencies can be severed on other pieces of software (i.e. Processing). Therefore, this document will be updated occasionally based on a few different sources, mainly [this one](wiki.processing.org/w/Android) from processing.org. 
 
 Most of the installation can be applied across operating systems, although in certain areas I will explicitly define the instructions for each OS.
@@ -66,20 +64,27 @@ Make sure the Android has enumerated and an Android ADB interface.
 
 Here are the Processing installation instruction for the major OSs (from the [Processing getting started guide](processing.org/learning/gettingstarted/)):
 
-On Windows, you'll have a .zip file. Double-click it, and drag the folder inside to a location on your hard disk. It could be Program Files or simply the desktop, but the important thing is for the processing folder to be pulled out of that .zip file. Then double-click processing.exe to start.
-The Mac OS X version is a disk image (.dmg) file. Drag the Processing icon to the Applications folder. If you're using someone else's machine and can't modify the Applications folder, just drag the application to the desktop. Then double-click the Processing icon to start.
-The Linux version is a .tar.gz file, which should be familiar to most Linux users. Download the file to your home directory, then open a terminal window, and type:
-tar xvfz processing-xxxx.tgz
-(Replace xxxx with the rest of the file's name, which is the version number.) This will create a folder named processing-2.0 or something similar. Then change to that directory:
-cd processing-xxxx
+On _Windows_, you'll have a .zip file. Double-click it, and drag the folder inside to a location on your hard disk. It could be Program Files or simply the desktop, but the important thing is for the processing folder to be pulled out of that .zip file. Then double-click processing.exe to start.
+
+The _Mac OS X_ version is a disk image (.dmg) file. Drag the Processing icon to the Applications folder. If you're using someone else's machine and can't modify the Applications folder, just drag the application to the desktop. Then double-click the Processing icon to start.
+
+The _Linux_ version is a .tar.gz file, which should be familiar to most Linux users. Download the file to your home directory, then open a terminal window, and type:
+
+_tar xvfz processing-xxxx.tgz_
+
+Replace xxxx with the rest of the file's name, which is the version number. This will create a folder named processing-2.0 or something similar. Then change to that directory:
+
+_cd processing-xxxx_
 and run it:
-./processing
+
+_./processing_
 
 ## Step 5 - Opening Processing
 
 When you open Processing, you should see a button in the top right that either says 'Standard' or 'Android', switch it to Android.
 
 ![standard](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/processin_standard_button.JPG)
+
 ![android_button](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/processing_android_buttoni.JPG)      
 
 When you switch to Android mode, you might be asked to find the Android ADK location path. When prompted, point to this location within your Android SDK directory. Here is what mine looks like: 
