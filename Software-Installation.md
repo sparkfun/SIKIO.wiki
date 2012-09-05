@@ -18,7 +18,7 @@ You must goto Android's website and download the latest package. The remaining s
 When you run the installer, it checks to see if you have the Java Development Kit (or JDK) installed. Some of you might have a version of this already installed, however you must use JDK v1.6.
 
 1. If you get a notification that you don't have a JDK installed, download and install JDK v6. Then proceed to Step 2.
-2. If you get a notification that you have installed a JDK and the version is not 1.6, goto the troubleshooting section here. Then continue with the installation.
+2. If you get a notification that you have installed a JDK and the version is not 1.6, goto the [troubleshooting section](https://github.com/a1ronzo/SIKIO/wiki/Troubleshooting). Then continue with the installation.
 3. If you get a notification that you have installed a JDK v1.6, then continue with the installation.
 
 ## Step 2 - Configuring the Android SDK
@@ -42,7 +42,7 @@ Also, the downloads can take some time depending on your internet connection, so
 
 Now, let's plug your Android device into your computer via USB. 
 
-As with any new USB device, you should see a notifications about driver installation when you plug your Android into your computer. (Sometimes more than one driver comes up, [see troubleshooting]()). Choose the driver installation associated with your Android device (usually the name of your phone). 
+As with any new USB device, you should see a notifications about driver installation when you plug your Android into your computer. (Sometimes more than one driver comes up, [see troubleshooting](https://github.com/a1ronzo/SIKIO/wiki/Troubleshooting)). Choose the driver installation associated with your Android device (usually the name of your phone). 
 
 I will assume you have installed a driver on your computer before, so when the installation window comes up, point to the driver found here:
 
