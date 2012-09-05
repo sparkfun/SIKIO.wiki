@@ -4,10 +4,11 @@ This is the home base for everything SIKIO (a.k.a. SparkFun Inventors Kit for th
 
 The context of the kit will be presented at an intermediate level; meaning we hope you know some very basics about electronic hardware and writing code, although motivated individuals are also welcome. We will begin with simple experiments and move to more fun and engaging topics, in both hardware and software. Hopefully, by the end of the kit, you will have the tools to create your own Android app that controls a unique piece of hardware! 
 
-If this is your first time here and you have a SIKIO sitting in front of you, follow the links below, in order.
+If this is your first time here and you have a SIKIO sitting in front of you ready to go, follow the links below, in order.
 
 ## User Documentation
 
+* [Getting Started]()
 * [Software Installation](https://github.com/a1ronzo/SIKIO/wiki/Software-Installation)
 * Projects
   * [C0 - Quickstart](https://github.com/a1ronzo/SIKIO/wiki/SIKIO-C0:-QuickStart)
