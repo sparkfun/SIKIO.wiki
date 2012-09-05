@@ -1,5 +1,6 @@
-# SIKIO C0: QuickStart
-## This circuit confirms that you have the Android SDK, IOIO library, and everything else you need properly set up to do the rest of the circuits in the SIKIO. If you've skipped the installation guide, go back now, and read it carefully before proceeding. 
+## SIKIO C0: QuickStart
+
+This circuit confirms that you have successfully installed the Android SDK, IOIO library, and everything else you need properly set up to do the rest of the circuits in the SIKIO. If you've skipped the installation guide, go back now, and read it carefully before proceeding. 
 
 If all is working correctly, this will blink the onboard LED on the IOIO board (no wiring required, though your IOIO board does need to be powered).
 
