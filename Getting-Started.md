@@ -1,14 +1,14 @@
-If you are here, you probably have a SIKIO in front of you and are eagerly waiting to get started. Good. Now please read this section, before getting started with the [software installation](https://github.com/a1ronzo/SIKIO/wiki/Software-Installation). 
+If you are here, you probably have a SIKIO in front of you and are eagerly waiting to get started. Good. Now please read this section, before moving to the [software installation](https://github.com/a1ronzo/SIKIO/wiki/Software-Installation). 
 
 ## Which Androids work with the IOIO? 
 
-Android refers to the operating system (OS) and the OS sits on, most commonly, a cell phone. However, hardware options are becoming more diverse and are not restricted to only phones. The Android OS has found its way into tablets, e-readers, TVs, and embedded devices of many sorts. The only requirement for your Android is that you have and Android OS 1.5 or greater, the device isn’t rooted or hacked, and the device must have some type of USB connector (host or accessory). 
+The only requirement for your Android is that you have and Android OS 1.5 or greater, the device isn’t rooted or hacked, and the device must have some type of USB connector (host or accessory). Keep in mind, Android is finding its way into more than just cell phones, so these projects will also work on things like tablets and the like.
 
 To see which version of Android you are running goto _Settings_ -> _About Phone_ -> _Android Version_ 
 
 ## How will all of this work? An overview before we start... 
 
-To put is simply, you will be writing Android apps, using Java libraries to control the IOIO. All of this is done in Processing and your apps will be loaded over USB from your computer, via Processing, to your Android.
+To put is simply, you will be writing an Android app, using Java libraries to control the IOIO. All of this is done in Processing and your apps will be loaded over USB from your computer, via Processing, to your Android.
 
 [computer running processing connected to IOIO the Android over USB]
 
