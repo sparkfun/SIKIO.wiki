@@ -10,7 +10,7 @@ To see which version of Android you are running goto _Settings_ -> _About Phone_
 
 To put is simply, you will be writing an Android app, using Java libraries to control the IOIO. All of this is done in Processing and your apps will be loaded over USB from your computer, via Processing, to your Android.
 
-[computer running processing connected to IOIO the Android over USB]
+[computer running processing connected to IOIO and the Android over USB]
 
 When you write your code, you will load code to your Android over USB. Once the code is loaded, an app will be installed on your phone. You can open the app and now you are ready to control the IOIO.
 
