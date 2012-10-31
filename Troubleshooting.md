@@ -1,9 +1,5 @@
 Below is a list, not in any particular order, with some common problems. 
 
-## USB driver installation
-
-For some Androids, a bunch of different types of devices can pop-up, that needs drivers. For example, my N1 shows up as two devices, 'Nexus One' and 'USB mass storage'. The device you want to install the driver for is your Android device (usually the name of your phone).
-
 ## Check to see if you have JDK v6 installed
 
 Add/Remove program list. Program files.
