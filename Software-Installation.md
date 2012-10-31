@@ -40,7 +40,7 @@ Also, the downloads can take some time depending on your internet connection, so
 
 Now, let's plug your Android device into your computer via USB. 
 
-As with any new USB device, you should see a notifications about driver installation when you plug your Android into your computer. (Sometimes more than one driver comes up, [see troubleshooting](https://github.com/a1ronzo/SIKIO/wiki/Troubleshooting)). Choose the driver installation associated with your Android device (usually the name of your phone). 
+As with any new USB device, you should see a notifications about driver installation when you plug your Android into your computer. (Sometimes more than one driver comes up. For example, my N1 shows up as two devices, 'Nexus One' and 'USB mass storage'. Most of the drivers will automatically install, like the mass storage device, however your Android device drivers might not be found (usually enumerates as the name of your Android).
 
 I will assume you have installed a driver on your computer before, so when the installation window comes up, point to the driver found here:
 
