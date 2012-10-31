@@ -58,7 +58,7 @@ Make sure the Android has enumerated and an Android ADB interface.
 
 ## Step 4 - Installing Processing
 
-You will need to install a version of Processing that is compatible with the latest Android SDK, currently this is any beta release. Current known working version of Processing is 2.0b5.
+You will need to install a version of Processing that is compatible with the latest Android SDK, currently this is any beta release. **Current known working version of Processing is 2.0b5.**
 
 ![processing](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/processing.jpg)
 
@@ -92,6 +92,8 @@ When you open Processing, you should see a button in the top right that either s
 When you switch to Android mode, you might be asked to find the Android ADK location path. When prompted, point to this location within your Android SDK directory. Here is what mine looks like: 
 
 _C:\Program Files (x86)\Android\android-sdk_
+
+Your Processing window should now be green and in Android mode. 
 
 ## Step 6 - Installing IOIO libraries
 
