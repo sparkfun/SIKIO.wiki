@@ -42,13 +42,13 @@ Now, let's plug your Android device into your computer via USB.
 
 As with any new USB device, you should see a notifications about driver installation when you plug your Android into your computer. (Sometimes more than one driver comes up. For example, my N1 shows up as two devices, 'Nexus One' and 'USB mass storage'. Most of the drivers will automatically install, like the mass storage device, however your Android device drivers might not be found (usually enumerates as the name of your Android).
 
-I will assume you have installed a driver on your computer before, so when the installation window comes up, point to the driver found here:
+When the installation notification comes up for your Android device, point to the driver found here (you might need to goto Device Manager and manually install the drivers):
 
 _[Your Android SDK install location]\Android\android-sdk\extras\google\usb_driver_
 
 For example, mine was found here:
 
-_C:\Program Files\Android\android-sdk\extras\google\usb_driver_
+_C:\Program Files (x86)\Android\android-sdk\extras\google\usb_driver_
 
 Here is what my device manager looks like after the driver has installed on my N1:
 
@@ -60,9 +60,9 @@ Make sure the Android has enumerated and an Android ADB interface.
 
 ![processing](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/processing.jpg)
 
-* [Download Processing 2.06a from the pre-release section](processing.org/download/)
+* [Download Processing 2.0b5 from the pre-release section](http://processing.org/download/)
 
-Here are the Processing installation instruction for the major OSs (from the [Processing getting started guide](processing.org/learning/gettingstarted/)):
+Here are the Processing installation instruction for the major OSs (from the [Processing getting started guide](http://processing.org/learning/gettingstarted/):
 
 On _Windows_, you'll have a .zip file. Double-click it, and drag the folder inside to a location on your hard disk. It could be Program Files or simply the desktop, but the important thing is for the processing folder to be pulled out of that .zip file. Then double-click processing.exe to start.
 
