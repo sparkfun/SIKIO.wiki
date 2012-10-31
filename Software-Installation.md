@@ -11,7 +11,7 @@ With out further adieu, let's get started.
 
 * [Download and install the Android SDK](http://developer.android.com/sdk/index.html)
 
-You must goto Android's website and download the latest package. The remaining software packages will be version dependent (you must use the specific versions indicated). 
+Download the latest package. The remaining software packages will be version dependent (you must use the specific versions indicated). 
 
 When you run the installer, it checks to see if you have the Java Development Kit (or JDK) installed. Some of you might have a version of this already installed, however you must use JDK v1.6.
 
@@ -25,14 +25,14 @@ Once you have the Android SDK installed, open the Android SDK manager.
 
 ![android-sdk](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/Android-sdk-17-windows_small.jpg)
 
-Make sure you install, the packages checked above. Or follow these instructions:
+Make sure you install the packages checked above. Or follow these instructions:
 
-* Within 'Tools', the 'Android SDK Tools' item should already be checked. However, if it shows that the there is a new version available, you must download the new version. Also, you must have at least v19.
+* Within 'Tools', the 'Android SDK Tools' item should already be installed. However, if it shows that the there is a new version available, you must download the new version. Also, you must have at least Rev.19.
 * Within 'Tools', check the 'Android SDK Platform-tools'.
-* Within 'Android 2.3.3 (API 10)', select "SDK Platform" and 'Google APIs by Google Inc.'
+* Within 'Android 2.3.3 (API 10)', select "SDK Platform" and 'Google APIs by Google Inc.' You must select API 10 regardless what your Android runs.
 * Within 'Extras', download the 'Google USB Driver'.
 
-You can have other items installed, but make sure you, at least, have the ones shown above. Processing only uses API level 10, so even if you have a newer device, the API level used will be 10.
+You can have other items installed, but make sure you, at least have the ones shown above. Processing only uses API level 10, so even if you have a newer device, the API level used will be 10.
 
 Also, the downloads can take some time depending on your internet connection, so be patient. 
 
