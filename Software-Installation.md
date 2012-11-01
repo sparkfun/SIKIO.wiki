@@ -38,6 +38,8 @@ Also, the downloads can take some time depending on your internet connection, so
 
 ## Step 3 - Android USB driver test
 
+First, turn on 'USB Debugging' on your device. Press _Menu_, select _Applications_ -> _Development_, then _enable USB debugging_.
+
 Now, let's plug your Android device into your computer via USB. 
 
 As with any new USB device, you should see a notifications about driver installation when you plug your Android into your computer. (Sometimes more than one driver comes up. For example, my N1 shows up as two devices, 'Nexus One' and 'USB mass storage'. Most of the drivers will automatically install, like the mass storage device, however your Android device drivers might not be found (usually enumerates as the name of your Android).
@@ -58,7 +60,7 @@ Make sure the Android has enumerated and an Android ADB interface.
 
 ## Step 4 - Installing Processing
 
-You will need to install a version of Processing that is compatible with the latest Android SDK, currently this is any beta release. **Current known working version of Processing is 2.0b5.**
+You will need to install a version of Processing that is compatible with the latest Android SDK, currently this is any alpha/beta release. **Current known working version of Processing is 2.0b5.**
 
 ![processing](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/processing.jpg)
 
