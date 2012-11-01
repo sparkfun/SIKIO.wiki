@@ -26,3 +26,11 @@ If this is your first time here and you have a SIKIO sitting in front of you rea
 
 * [SIKIO Source Code](https://github.com/a1ronzo/SIKIO)
 * [IOIO-OTG wiki](https://github.com/ytai/ioio/wiki)
+
+## License
+
+[Creative Commons Attribution-ShareAlike](http://creativecommons.org/licenses/by-sa/3.0/)
+
+Authors: Aaron Weiss, Ben Leduc-Mills, Jordan McConnell @ SparkFun Electonics
+
+[IOIO-OTG: Ytai Ben-Tsvi](https://github.com/ytai/ioio/wiki)
