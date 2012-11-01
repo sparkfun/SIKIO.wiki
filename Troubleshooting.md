@@ -1,5 +1,9 @@
 Below is a list, not in any particular order, with some common problems. 
 
+## Sketch is acting buggy during development. 
+
+If the sketch occasionally doesn't open or crashes during development (i.e. after writing and loading the apk file to your Android); make sure the app is closed before loading a new app, reset the IOIO by powering on and off. Try again.
+
 ## Check to see if you have JDK v6 installed
 
 Add/Remove program list. Program files.
