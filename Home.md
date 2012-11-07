@@ -21,7 +21,7 @@ If this is your first time here and you have a SIKIO sitting in front of you rea
   * [C7 - Pushbutton to Camera to Twitter](https://github.com/a1ronzo/SIKIO/wiki/SIKIO-C7:-Pushbutton-to-Camera-to-Twitter)
 * [Troublshooting](https://github.com/a1ronzo/SIKIO/wiki/Troubleshooting)
 * [Using BT]()
-* [Bill of Materials]()
+* [Bill of Materials](https://github.com/a1ronzo/SIKIO/wiki/BOM)
 
 ## Developer Documentation
 
