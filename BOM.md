@@ -1,22 +1,42 @@
 1 x DEV-xxxxx (IOIO-OTG) w/ female headers
+
 1 x RES-10465 (20 pack of 330Ohms)
+
 1 x RES-10466 (20 pack of 10kOhms)
+
 1 x PRT-11026 (180mm jumper wire)
+
 1 x PRT-00116 (40 pin male header)
+
 1 x COM-00105 (triLED)
+
 1 x COM-09190 (push button)
+
 1 x COM-09806 (trimpot)
+
 1 x SEN-09088 (photocell)
+
 1 x COM-07950 (buzzer)
+
 1 x ROB-10171 (motor)
+
 1 x part#: P2N2222AG (PNP)
+
 1 x COM-08589 (diode)
+
 1 x TOL-08734 (JST to barrel jack adapter)
+
 1 x PRT-11317 (breadboard)
+
 1 x CAB-11604 (female A to micro B adapter cable)
+
 1 x CAB-10215 (USB cable, microB to A)
+
 1 x case
+
 1 x base plate
+
 1 x overlays
+
 1 x manual
 
