@@ -1,4 +1,4 @@
-1 x DEV-xxxxx (IOIO-OTG) w/ female headers
+1 x DEV-11343 (IOIO-OTG) w/ female headers
 
 1 x COM-00105 (triLED)
 
