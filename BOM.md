@@ -1,13 +1,5 @@
 1 x DEV-xxxxx (IOIO-OTG) w/ female headers
 
-1 x RES-10465 (20 pack of 330Ohms)
-
-1 x RES-10466 (20 pack of 10kOhms)
-
-1 x PRT-11026 (180mm jumper wire)
-
-1 x PRT-00116 (40 pin male header)
-
 1 x COM-00105 (triLED)
 
 1 x COM-09190 (push button)
@@ -22,9 +14,15 @@
 
 1 x ROB-10171 (motor)
 
-1 x part#: 2N2222 (PNP)
-
 1 x COM-08589 (diode)
+
+1 x RES-10465 (20 pack of 330Ohms)
+
+1 x RES-10466 (20 pack of 10kOhms)
+
+1 x PRT-11026 (180mm jumper wire)
+
+1 x PRT-00116 (40 pin male header)
 
 1 x TOL-08734 (JST to barrel jack adapter)
 
@@ -36,11 +34,10 @@
 
 1 x TOL-00298 (9V wall wart)
 
-1 x case
+1 x part#: 2N2222 (PNP)
 
 1 x IOIO and Breadboard Holder
 
 1 x overlays
 
 1 x manual
-
