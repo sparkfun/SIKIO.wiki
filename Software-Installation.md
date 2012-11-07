@@ -130,6 +130,8 @@ At this point you should restart processing (or anytime you change anything in t
 
 In your sketchbook, along with the IOIO-Processing libraries, you should see the IOIO-Processing example sketch. You can either double click and point your computer to the processing.exe files in the main processing directory or open processing, then point to the example sketch. 
 
+Once Processing is open, goto Android -> Sketch Permissions and make sure you check the WRITE_EXTERNAL_STORAGE and the INTERNET permission. 
+
 With your Android plugged and the example sketch open, goto 'Sketch' then 'Run on Device'. Processing will build the code and attempt to load the apk file to your android. Here is what it looks like when it works.
 
 ![works](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/loading_to_android_small.JPG)
