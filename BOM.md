@@ -34,6 +34,8 @@
 
 1 x CAB-10215 (USB cable, microB to A)
 
+1 x TOL-00298 (9V wall wart)
+
 1 x case
 
 1 x IOIO and Breadboard Holder
