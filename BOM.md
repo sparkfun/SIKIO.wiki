@@ -14,13 +14,15 @@
 
 1 x COM-09806 (trimpot)
 
+1 x ROB-09065 (servo)
+
 1 x SEN-09088 (photocell)
 
 1 x COM-07950 (buzzer)
 
 1 x ROB-10171 (motor)
 
-1 x part#: P2N2222AG (PNP)
+1 x part#: 2N2222 (PNP)
 
 1 x COM-08589 (diode)
 
@@ -34,7 +36,7 @@
 
 1 x case
 
-1 x base plate
+1 x IOIO and Breadboard Holder
 
 1 x overlays
 
