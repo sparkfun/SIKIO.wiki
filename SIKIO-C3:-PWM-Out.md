@@ -7,7 +7,7 @@ We'll also learn how to draw a piano on screen, and listen for touch events to t
 
 ##Circuit Diagram
 
-![C3](https://github.com/a1ronzo/SIKIO/wiki/SIKIO-C3:-PWM-Out)
+![C3](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIO/C3.png)
 
 
 ## Code Walkthrough
