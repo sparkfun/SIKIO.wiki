@@ -14,7 +14,7 @@ If this is your first time here and you have a SIKIO sitting in front of you rea
   * [C0 - Quickstart](https://github.com/a1ronzo/SIKIO/wiki/SIKIO-C0:-QuickStart)
   * [C1 - Tri-color LED](https://github.com/a1ronzo/SIKIO/wiki/SIKIO-C1:---Tri-Color-LED)
   * [C2 - Button and Potentiometer](https://github.com/a1ronzo/SIKIO/wiki/SIKIO-C2:-Digital-In-&-Analog-In)
-  * [C3 - Buzzer](https://github.com/a1ronzo/SIKIO/wiki/SIKIO-C2:-Digital-In-&-Analog-In)
+  * [C3 - Buzzer](https://github.com/a1ronzo/SIKIO/wiki/SIKIO-C3:-PWM-Out)
   * [C4 - Servo]()
   * [C5 - Motor]()
   * [C6 - Photoresistor](https://github.com/a1ronzo/SIKIO/wiki/SIKIO-C6:-Analog-In-&-Data-Logging)
