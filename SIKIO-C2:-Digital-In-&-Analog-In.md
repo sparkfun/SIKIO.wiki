@@ -7,7 +7,7 @@ This is the second circuit in the SIKIO - you will be reading input from both a 
 
 ##Circuit Diagram
 
-Insert circuit diagram here.
+![C2](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIO/C2.png)
 
 
 ## Code Walkthrough
