@@ -1,8 +1,8 @@
 # SIKIO Circuit 1
-### Hardware Concept: Digital Output 
-### Software Concept: APWidgets Import, Basic Communication
+### Hardware Concept: Digital Output
+### Software Concept: Basic Communication
 
-This is the first circuit in the SIKIO Kit (after the quickstart circuit).  It allows control of a tri-color LED from several buttons inside your Processing-for-Android sketch through use of the fantastic APWidgets library, which you can download and install from [http://code.google.com/p/apwidgets/downloads/list](http://code.google.com/p/apwidgets/downloads/list). 
+This is the first circuit in the SIKIO Kit (after the quickstart circuit).  It allows control of a tri-color LED from several buttons inside your Processing-for-Android sketch through use of the fantastic APWidgets library. 
 
 ##Circuit Diagram
 
