@@ -32,7 +32,7 @@ Got it?  Good.
 
 ##Circuit Diagram
 
-![C6](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIO/C6.png)
+![C6](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIO/C7.png)
 
 
 ## Code Walkthrough
