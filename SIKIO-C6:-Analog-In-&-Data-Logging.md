@@ -7,7 +7,7 @@ We'll also do a simple little real-time graph of the photocell values.
 
 ##Circuit Diagram
 
-Insert circuit diagram here.
+![C6](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIO/C6.png)
 
 
 ## Code Walkthrough
