@@ -5,8 +5,7 @@ This is the first circuit in the SIKIO Kit (after the quickstart circuit).  It a
 
 ##Circuit Diagram
 
-Insert circuit diagram here.
-
+![C1](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIO/C1.png)
 
 ## Code Walkthrough
 
