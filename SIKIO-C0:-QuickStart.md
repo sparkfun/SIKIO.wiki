@@ -6,7 +6,7 @@ If all is working correctly, this example will blink the onboard LED on the IOIO
 
 ## Circuit Diagram
 
-You do not need to build a circuit, you will be using the on-board LED. If you want a reference to the schematic of the IOIO-OTG, go [here](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIO/IOIO-OTG-v20-sch.pdf). 
+You do not need to build a circuit, you will be using the on-board LED. If you want to look at the schematic for the IOIO-OTG, go [here](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIO/IOIO-OTG-v20-sch.pdf). 
 
 ## Code Walkthrough
 
