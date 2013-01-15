@@ -8,24 +8,24 @@ If this is your first time here and you have a SIKIO sitting in front of you rea
 
 ## User Documentation
 
-* [Getting Started](https://github.com/a1ronzo/SIKIO/wiki/Getting-Started)
-* [Software Installation](https://github.com/a1ronzo/SIKIO/wiki/Software-Installation)
+* [Getting Started](https://github.com/sparkfun/SIKIO/wiki/Getting-Started)
+* [Software Installation](https://github.com/sparkfun/SIKIO/wiki/Software-Installation)
 * Projects
-  * [C0 - Quickstart](https://github.com/a1ronzo/SIKIO/wiki/SIKIO-C0:-QuickStart)
-  * [C1 - Tri-color LED](https://github.com/a1ronzo/SIKIO/wiki/SIKIO-C1:---Tri-Color-LED)
-  * [C2 - Button and Potentiometer](https://github.com/a1ronzo/SIKIO/wiki/SIKIO-C2:-Digital-In-&-Analog-In)
-  * [C3 - Buzzer](https://github.com/a1ronzo/SIKIO/wiki/SIKIO-C3:-PWM-Out)
+  * [C0 - Quickstart](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C0:-QuickStart)
+  * [C1 - Tri-color LED](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C1:---Tri-Color-LED)
+  * [C2 - Button and Potentiometer](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C2:-Digital-In-&-Analog-In)
+  * [C3 - Buzzer](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C3:-PWM-Out)
   * [C4 - Servo]()
   * [C5 - Motor]()
-  * [C6 - Photoresistor](https://github.com/a1ronzo/SIKIO/wiki/SIKIO-C6:-Analog-In-&-Data-Logging)
-  * [C7 - Special](https://github.com/a1ronzo/SIKIO/wiki/SIKIO-C7:-Pushbutton-to-Camera-to-Twitter)
-* [Troubleshooting](https://github.com/a1ronzo/SIKIO/wiki/Troubleshooting)
+  * [C6 - Photoresistor](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C6:-Analog-In-&-Data-Logging)
+  * [C7 - Special](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C7:-Pushbutton-to-Camera-to-Twitter)
+* [Troubleshooting](https://github.com/sparkfun/SIKIO/wiki/Troubleshooting)
 * [Using BT]()
-* [Bill of Materials](https://github.com/a1ronzo/SIKIO/wiki/BOM)
+* [Bill of Materials](https://github.com/sparkfun/SIKIO/wiki/BOM)
 
 ## Developer Documentation
 
-* [SIKIO Source Code](https://github.com/a1ronzo/SIKIO)
+* [SIKIO Source Code](https://github.com/sparkfun/SIKIO)
 * [IOIO-OTG wiki](https://github.com/ytai/ioio/wiki)
 
 ## License
