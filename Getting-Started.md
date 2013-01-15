@@ -1,4 +1,4 @@
-If you are here, you probably have a SIKIO in front of you and are eagerly waiting to get started. Good. Now please read this section, before moving to the [software installation](https://github.com/a1ronzo/SIKIO/wiki/Software-Installation). 
+If you are here, you probably have a SIKIO in front of you and are eagerly waiting to get started. Good. Now please read this section, before moving to the [software installation](https://github.com/sparkfun/SIKIO/wiki/Software-Installation). 
 
 ## Which Androids work with the IOIO? 
 
@@ -16,7 +16,7 @@ When you write your code, you will load code to your Android over USB. Once the 
 
 ***
 
-After you have loaded code onto your Android and can open your app, your Android needs to be connected to your IOIO. The IOIO is connected to the Android over USB or Bluetooth. Throughout this kit, we will be connecting the IOIO to the Android over USB, since USB is more robust. Another option is to use Bluetooth (not included in the kit) and should seamlessly work if you follow [these instructions](https://github.com/a1ronzo/SIKIO/wiki/Bluetooth). 
+After you have loaded code onto your Android and can open your app, your Android needs to be connected to your IOIO. The IOIO is connected to the Android over USB or Bluetooth. Throughout this kit, we will be connecting the IOIO to the Android over USB, since USB is more robust. Another option is to use Bluetooth (not included in the kit) and should seamlessly work if you follow [these instructions](https://github.com/sparkfun/SIKIO/wiki/Bluetooth). 
 
 [conceptual pic of IOIO to Android over USB or Bluetooth]
 
