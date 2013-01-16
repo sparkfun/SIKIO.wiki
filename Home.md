@@ -26,7 +26,7 @@ If this is your first time here and you have a SIKIO sitting in front of you rea
 ## Developer Documentation
 
 * [SIKIO Source Code](https://github.com/sparkfun/SIKIO)
-* [IOIO-OTG wiki](https://github.com/ytai/ioio/wiki)
+* [IOIO-OTG wiki](https://github.com/ytai/ioio-otg/wiki)
 
 ## License
 
