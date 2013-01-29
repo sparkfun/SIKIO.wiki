@@ -50,3 +50,18 @@ On to our main tab. We'll be using the APWidgets library, so our first step is t
     import android.view.inputmethod.EditorInfo;
     import android.text.format.Time;
 
+Next, we'll declare our APWdiget objects and set up some global variables for the timing and our `motorOn` flag.
+
+    APWidgetContainer widgetContainer; 
+    APEditText textField;
+
+    // Create IOIO object and declare thread
+    IOIO ioio = IOIOFactory.create();
+    IOIOThread thread1; 
+
+    long endTimeMillis=0;
+    long inputTime=0;
+    int motorOn=0;
+    long countdown=0;
+    Time hitStart = new Time();
+    Time now = new Time();
