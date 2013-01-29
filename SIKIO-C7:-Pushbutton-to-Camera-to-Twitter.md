@@ -23,7 +23,7 @@ Twitpic API key n3ft6r12t17t637t67tft4fn78t
 And a few last things:
  
 7. Download twitter4j-android-2.2.6 from http://twitter4j.org/en/index.html#introduction
-8. Import twitter4j-core.jar & twitter4j-media-support-android.jar (you can drag them straight onto your sketch)
+8. Import twitter4j-core.jar & twitter4j-media-support-android.jar (you can drag them straight onto your Processing for Android sketch)
 9. Make sure your twitter app has read and write permissions. You can do this from your dev.twitter.com applications page.
 10. Make sure your Processing for Android sketch has Camera, Internet, and Write External Storage permsissions, and that your phone has a wifi connection.
 
