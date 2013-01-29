@@ -43,7 +43,7 @@ Let's start with the easy stuff. Our IOIOThread class is just setup for a single
 
 ```java
     DigitalInput button; //our button is a DigitalInput
-    int buttonPin = 4; //pin for our led
+    int buttonPin = 4; //pin for our button
     boolean buttonVal; //digital in is either 0 OR 1 (true or false)
 ```
 
