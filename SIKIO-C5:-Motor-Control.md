@@ -12,7 +12,7 @@ This is the fifth circuit in the SIKIO - we will go through how to start and sto
 
 Let's start by adding a digital out and pin assignment for our motor in our IOIOThread class:
 
-```processing
+```arduino
     DigitalOutput motor;
     int motorPin = 18;
 ```
