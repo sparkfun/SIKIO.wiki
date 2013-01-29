@@ -2,7 +2,7 @@ If you are here, you probably have a SIKIO in front of you and are eagerly waiti
 
 ## Which Androids work with the IOIO? 
 
-The only requirement for your Android is that you have and Android OS 1.5 or greater, the device isn’t rooted or hacked, and the device must have some type of USB connector (host or accessory). Keep in mind, Android is finding its way into more than just cell phones, so these projects will also work on things like tablets and the like.
+The only requirement for your Android is that you have and Android OS 1.5 or greater, the device isn’t rooted or hacked (although things like cyanogenmod have been known to work) , and the Android must have a USB device [type-B receptacle](http://en.wikipedia.org/wiki/Universal_Serial_Bus#Host_interface_receptacles), which most do. Keep in mind, Android is finding its way into more than just cell phones, so these projects will also work on things like tablets and the like.
 
 To see which version of Android you are running goto _Settings_ -> _About Phone_ -> _Android Version_ 
 
