@@ -12,8 +12,10 @@ This is the fifth circuit in the SIKIO - we will go through how to start and sto
 
 Let's start by adding a digital out and pin assignment for our motor in our IOIOThread class:
 
+```java
     DigitalOutput motor;
     int motorPin = 18;
+```
 
 Down in our `start()` method, we'll open the motor pin and start it in the off state.
 ```java
@@ -27,6 +29,7 @@ Down in our `start()` method, we'll open the motor pin and start it in the off s
 ```
 In our `run()` method, we're just going to check a boolean flag that we set in our main tab. If the flag is 1 (true), we'll write out to the motor (turning it on), otherwise we'll leave it alone (setting the `motor.write()` method to false), turning the motor off.
 
+```java
     try {
         // check timing variable status
         // if timer's still going, keep motor on, otherwise
@@ -42,16 +45,20 @@ In our `run()` method, we're just going to check a boolean flag that we set in o
       } 
     catch (ConnectionLostException e) {
       }
+```
 
 On to our main tab. We'll be using the APWidgets library, so our first step is to import the library into our sketch. We're also going to need a few classes from Android to help us with taking text input and using a timer.
 
+```java
     import apwidgets.*;
     import android.text.InputType;
     import android.view.inputmethod.EditorInfo;
     import android.text.format.Time;
+```
 
 Next, we'll declare our APWdiget objects and set up some global variables for the timing and our `motorOn` flag.
 
+```java
     APWidgetContainer widgetContainer; 
     APEditText textField;
 
@@ -65,9 +72,11 @@ Next, we'll declare our APWdiget objects and set up some global variables for th
     long countdown=0;
     Time hitStart = new Time();
     Time now = new Time();
+```
 
 In our `setup()` method, we need to initialize our APWidget container and objects. This includes some functions specific to the APEditText widget that allows us to type text into a box and process the entered text in our application.
 
+```java
     widgetContainer = new APWidgetContainer(this); //create new container for widgets
     textField = new APEditText(20, 75, displayWidth/3, 100); //create a textfield from x- and y-pos., width and height
     widgetContainer.addWidget(textField); //place textField in container
@@ -75,3 +84,4 @@ In our `setup()` method, we need to initialize our APWidget container and object
     textField.setImeOptions(EditorInfo.IME_ACTION_DONE);
     textField.setCloseImeOnDone(true);
     textSize(30);
+```
