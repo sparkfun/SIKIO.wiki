@@ -50,3 +50,4 @@ That's it for the IOIOThread tab - now we've got to set up our main tab to take 
     float servo_duty = .05; // Servo Duty Cycle, range 0.01 - 0.09
     int servo_degrees = 90; // Servo Angle in degrees, range: 0 - 180
 
+We're not doing anything special in the `setup()` method, so let's skip down to our `draw()` loop. 
