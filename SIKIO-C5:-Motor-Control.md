@@ -85,3 +85,31 @@ In our `setup()` method, we need to initialize our APWidget container and object
     textField.setCloseImeOnDone(true);
     textSize(30);
 ```
+
+Now we're ready for our `draw()` loop. First, we're going to set our 'now' timer to the current system time. We then check if the motor is on -- if it is, we use the `countdown` variable that gets the value we enter in text field and some math to create a countdown timer. When the timer equals zero, we shut off the motor and set the countdown timer to zero.
+
+```java
+    now.setToNow();
+  
+    if(motorOn==1)
+    {
+      countdown = (endTimeMillis - now.toMillis(false))/1000;
+      if (countdown <=0)
+      {
+        motorOn=0;
+        countdown=0;
+      }
+    }
+``
+
+Outside our `draw()` loop, we have an `onClickWidget()` method. This is where we capture the entered value and send it to our timer setup in the draw loop. This is also the place where we set the `motorOn` flag to 1.
+
+```java
+if (widget == textField) {
+    inputTime = int(textField.getText());
+    inputTime = inputTime * 1000; //convert sec to ms
+    hitStart.setToNow();
+    motorOn=1;
+    endTimeMillis = hitStart.toMillis(false) + inputTime;
+  }
+```
