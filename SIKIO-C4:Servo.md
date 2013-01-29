@@ -50,4 +50,36 @@ That's it for the IOIOThread tab - now we've got to set up our main tab to take 
     float servo_duty = .05; // Servo Duty Cycle, range 0.01 - 0.09
     int servo_degrees = 90; // Servo Angle in degrees, range: 0 - 180
 
-We're not doing anything special in the `setup()` method, so let's skip down to our `draw()` loop. 
+We're not doing anything special in the `setup()` method, so let's skip down to our `draw()` loop. First, we use the reserved `mouseX` and `mouseY` keywords from Processing to give us the X and Y position of a touch event on our Android screen and draw a red rectangle around that spot.
+
+    // Draw red 100x100 square where you touched the screen
+   rect(mouseX, mouseY, 100,100); 
+
+
+In addition to drawing a rectangle, we're also going to change the duty cycle (and thus the position) of our servo motor. We're also going to do some simple math to give us a rough estimation of the position of the servo. We use the `round` and `map` functions to first map the duty cycle input (which ranges from 0 to .1) to the range of movement in degrees (0 to 180). We then round that number so we have a nice estimate (servo_degrees is an integer, so we're dealing nicely with floating points by rounding instead of simply truncating the value).
+
+    // Set servo duty cycle between .01 and .09 (1% to 9%) 
+    //  based on where you touched the screen
+    servo_duty = .01+.08*((float)mouseX/(float)width); 
+  
+    // Calculate rough servo position based on duty cycle
+    servo_degrees = round(map(servo_duty,0,.1,0,180));
+
+The rest of the code is just displaying some informational text on the screen about our application and our servo:
+
+    // Print title
+    text("Sparkfun IOIO Kit, Example 4 - Servo Control",25,25);
+  
+    // Print screen size
+    text("Screen width:  " + width,25,75);
+    text("Screen height: " + height,25,100);
+  
+    // Print Servo information
+    text("Servo Dutycycle: " + (float)round(servo_duty*1000.0)/(float)1000.0,25,125);  // 0.0xx
+    text("Servo Degrees:   " + servo_degrees,25,150);
+  
+    // Print X,Y coordinates of where you touched the screen
+    text("X: " + mouseX,25,175);
+    text("Y: " + mouseY,25,200);
+
+That's it! You should now be able to touch the screen on your phone, see the servo motor move, and get updated information on the motor's duty cycle and position in degrees.
