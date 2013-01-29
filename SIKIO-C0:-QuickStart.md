@@ -37,13 +37,13 @@ We need to set up a few things in our Main tab, below our import statements and 
 First off, we need to create an instance of our IOIO object, which will act as our way of communicating with the functions in the IOIO library.
 
 ```java
-`IOIO ioio = IOIOFactory.create(); //create a IOIO instance`
+IOIO ioio = IOIOFactory.create(); //create a IOIO instance
 ```
 
 Next, we need to create an instance of our IOIOThread class (more on what this is down below).
 
 ```java
-`IOIOThread thread1; //create a thread for our IOIO code`
+IOIOThread thread1; //create a thread for our IOIO code
 ```
 
 We also have a few global variables:
