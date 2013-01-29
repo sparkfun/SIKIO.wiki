@@ -16,7 +16,7 @@ Let's start by adding a digital out and pin assignment for our motor in our IOIO
     int motorPin = 18;
 
 Down in our `start()` method, we'll open the motor pin and start it in the off state.
-
+```java
     try {
       // Turn motor off here
       motor = ioio.openDigitalOutput(motorPin); //use pin 18
@@ -24,7 +24,7 @@ Down in our `start()` method, we'll open the motor pin and start it in the off s
     } 
     catch (ConnectionLostException e) {
     }
-
+```
 In our `run()` method, we're just going to check a boolean flag that we set in our main tab. If the flag is 1 (true), we'll write out to the motor (turning it on), otherwise we'll leave it alone (setting the `motor.write()` method to false), turning the motor off.
 
     try {
