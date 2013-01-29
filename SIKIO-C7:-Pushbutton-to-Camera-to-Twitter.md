@@ -168,7 +168,7 @@ This is a little more complex than we need to get into in depth - read the comme
     }
 ```
 
-On to our main tab.  We need to add a bunch of import statement to get everything we need to the camera preview and file saving to work:
+On to our main tab.  We need to add a bunch of import statements to get everything we need for the camera preview and file saving to work:
 
 ```java
     //Android libraries to make the camera and saving files work
@@ -184,7 +184,7 @@ On to our main tab.  We need to add a bunch of import statement to get everythin
     import java.io.FileOutputStream;
 ```
 
-We also need some global variables for our Twitter object, APWidgets button, and Camera
+We also need some global variables for our Twitter object, APWidgets button, and Camera.
 
 ```java
     //our twitter object
@@ -239,7 +239,7 @@ In our `setup()` method, we're going to fill our ConfigurationBuilders with our 
     upload = new ImageUploadFactory(cb2.build()).getInstance(MediaProvider.TWITPIC); //Use ImageUploadFactory
 ```
 
-In this sketch (after our setup() method) we're going to make use of the `onResume()` method of Android to start up our cameraSurfaceView class and set the orientation of our app.
+In this sketch (after our `setup()` method) we're going to make use of the `onResume()` method of Android to start up our cameraSurfaceView class and set the orientation of our app.
 
 ```java
     void onResume() {
@@ -281,7 +281,7 @@ Our first step in sending the pic to twitter is saving the image locally to our 
     }
 ```
 
-Once the image is saved, we call our uploadPic function, which sends the photo to TwitPic, grabs the URL it got saved to, and uses that URL in a status update to Twitter.
+Once the image is saved, we call our `uploadPic` function, which sends the photo to TwitPic, grabs the URL it got saved to, and uses that URL in a status update to Twitter.
 
 ```java
     //takes local image file on our device and uploads it to TwitPic, then calls our update status funtion which takes the pic and posts it to twitter
@@ -294,7 +294,7 @@ Once the image is saved, we call our uploadPic function, which sends the photo t
     }
 ```
 
-And the last piece is the updateStatus function which actually takes the url and posts it to your twitter timeline:
+And the last piece is the `updateStatus` function which actually takes the url and posts it to your twitter timeline:
 
 ```java
     //take the url of the twitpic image we just uploaded and puts it into a new twitter status update
