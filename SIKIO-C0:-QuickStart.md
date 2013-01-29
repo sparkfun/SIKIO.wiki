@@ -16,6 +16,7 @@ Before we get to writing code, we need to do some set up.
 
 First, import the IOIO library into your sketch.  You should see something like:
 
+```java
     //Import IOIO library - this is from the link in the install section of your SIKIO guide
     import ioio.lib.util.android.*;
     import ioio.lib.spi.*;
@@ -23,6 +24,7 @@ First, import the IOIO library into your sketch.  You should see something like:
     import ioio.lib.impl.*;
     import ioio.lib.api.*;
     import ioio.lib.api.exception.*;
+```
 
 At the top of your sketch.
 
@@ -34,36 +36,47 @@ We need to set up a few things in our Main tab, below our import statements and 
 
 First off, we need to create an instance of our IOIO object, which will act as our way of communicating with the functions in the IOIO library.
 
+```java
 `IOIO ioio = IOIOFactory.create(); //create a IOIO instance`
+```
 
 Next, we need to create an instance of our IOIOThread class (more on what this is down below).
 
+```java
 `IOIOThread thread1; //create a thread for our IOIO code`
+```
 
 We also have a few global variables:
 
+```java
     //boolean to turn the light on or off
     boolean lightOn = false;
 
     //the size of our rectangle
     int rectSize = 100;
+```
 
 In our `setup()` method, we need to instantiate and start our IOIOThread that we created above:
 
+```java
     //instantiate our thread, with a thread id of 'thread1' and a wait time of 100 milliseconds
     thread1 = new IOIOThread("thread1", 100);
     //start our thread
     thread1.start();
+```
 
 We also do some setup for how we want our Processing code to behave:
 
+```java
     smooth();  //make graphics smoother
     noStroke(); //no outline on shapes
     fill(0); //fill shapes with black
     rectMode(CENTER);     //This sets all rectangles to draw from the center point
+```
 
 Finally, in our `draw()` loop, we change the color of a rectangle, based on whether the onboard LED is on or off:
 
+```java
     void draw() {
       background(#FF9900);
       rect(width/2, height/2, rectSize, rectSize);
@@ -79,7 +92,7 @@ Finally, in our `draw()` loop, we change the color of a rectangle, based on whet
         fill(255);
       }
     }
-
+```
 
 ## The IOIOThread Class
 
@@ -95,6 +108,7 @@ The IOIOThread changes slightly from circuit to circuit, as we need to call on d
 
 Our thread starts with our class declaration and public variables:
 
+```java
     class IOIOThread extends Thread {
 
       boolean running;  //is our thread running?
@@ -102,9 +116,11 @@ Our thread starts with our class declaration and public variables:
       int wait; //how often our thread should run
       DigitalOutput led;  //DigitalOutput type for the onboard led
       int count; //if we wanted our thread to timeout, we could put a counter on it, I don't use it in this sketch
+```
 
 Next, we have our constructor:
 
+```java
     //our constructor
     IOIOThread(String s, int w) {
 
@@ -113,9 +129,11 @@ Next, we have our constructor:
       running = false;
       count = 0;
     }
+```
 
 We have to implement a start() method, since all threads have to start somewhere. Heh.  Our version has a method to connect to the IOIO board, and a place for us to open the pins we want to use on our IOIO board.
 
+```java
     //override the start method
     void start() {
       running = true; //set our running variable to true
@@ -137,9 +155,11 @@ We have to implement a start() method, since all threads have to start somewhere
       //don't forget this
       super.start();
     }
+```
 
 We also need to implement a run() method.  This is what happens when your thread is running.  The quickStart sketch just turns the on-board LED on and off.
 
+```java
       //start automatically calls run for you
       void run() {
 
@@ -170,18 +190,22 @@ We also need to implement a run() method.  This is what happens when your thread
         }
       }
     }  
+```
 
 Although it's not strictly necessary, we include a quit() method to our thread.
 
+```java
     //often we may want to quit or stop or thread, so I include this here but I'm not using it in this sketch 
     void quit() {
       running = false;
       ioio.disconnect();
       interrupt();
     }
+```
 
 Finally, we have the IOIOConnect() method that we call in the start() method of our thread, which tries to connect to the IOIO board.
 
+```java
     //a simple little method to try connecting to the IOIO board
     void IOIOConnect() throws ConnectionLostException {
 
@@ -191,3 +215,4 @@ Finally, we have the IOIOConnect() method that we call in the start() method of 
       catch (IncompatibilityException e) {
       }
     }
+```
