@@ -56,7 +56,7 @@ We're not doing anything special in the `setup()` method, so let's skip down to 
    rect(mouseX, mouseY, 100,100); 
 
 
-In addition to drawing a rectangle, we're also going to change the duty cycle (and thus the position) of our servo motor. We're also going to do some simple math to give us a rough estimation of the position of the servo. We use the `round` and `map` functions to first map the duty cycle input (which ranges from 0 to .1) to the range of movement in degrees (0 to 180). We then round that number so we have a nice estimate (servo_degrees is an integer, so we're dealing nicely with floating points by rounding instead of simply truncating the value).
+In addition to drawing a rectangle, we're also going to change the duty cycle (and thus the position) of our servo motor. We're also going to do some simple math to give us a rough estimation of the position of the servo. We use the `round()` and `map()` functions to first map the duty cycle input (which ranges from 0 to .1) to the range of movement in degrees (0 to 180). We then round that number so we have a nice estimate (servo_degrees is an integer, so we're dealing nicely with floating points by rounding instead of simply truncating the value).
 
     // Set servo duty cycle between .01 and .09 (1% to 9%) 
     //  based on where you touched the screen
