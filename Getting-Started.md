@@ -32,6 +32,28 @@ The code you would write to do this has two major parts.
 
 2. Code that links the UI to functions that control the IOIO (i.e. toggle a pin to blink and LED, etc.).
 
+## Getting to know the IOIO board
+
+The IOIO-OTG board contains the following components:
+
+1. USB connector (micro-AB, female): Used to connect to host computer, an Android device or a Bluetooth dongle.
+2. Power jack (2-pin JST, female): Used for power supply to the board. Voltage between 5V-15V should be supplied.
+3. GND pins (10 pins): Ground connection.
+4. VIN pins (3 pins): Used for outputting the supply voltage to your circuit, or as an alternative input to the power jack.
+5. 5V pins (3 pins): 5V output from the on-board regulator, which can be used in your circuit.
+6. 3.3V pins (3 pins): 3.3V from the on-board regulator, which can be used in your circuit.
+7. I/O pins (46 pins, numbered 1-46): General purpose I/O pins. Some have special functions, see artwork on back of PCB.
+8. PWR LED (red): Lights when the IOIO is getting power.
+9. STAT LED (yellow): General purpose on-board LED, under application control.
+10. MCLR pin: Not normally used. Its purpose is for programming new bootloader firmware on the IOIO board.
+11. BOOT pin: Not normally used. Special pin used for getting the IOIO into bootloader mode on power-up. Note that this pin is shared with the stat LED.
+12. Charge current trimmer (CHG): Adjusts the amount of current supplied on the VBUS line of the USB when acting as a USB host (or when it is connected to your Android). Typically used in battery-powered application with Android to prevent the Android from draining the battery quickly. Turning in the (+) direction increases charge current.
+13. Not normally used. Keep switch in A mode. Host switch: In "A" mode, the IOIO-OTG will detect whether it should act as host or as device automatically, according to whichever USB connector is plugged in (micro-A or micro-B). To support non-standard USB cables or adapters that use micro-B type, move the switch to the "H" position to force host mode.
+
+![ioio-otg-guide](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIO/ioio-otg-guide.jpg)
+
+For the full documentation on the IOIO-OTG, see the [IOIO-OTG wiki](https://github.com/ytai/ioio/wiki).
+
 ## Why are we using Processing and Android?
 
 The Android app is simply a computer program that runs on the Android operating system. In order to program these apps and get them to run on your Android device and the IOIO, you have to write code that your Android device can understand. Normally, this involves a fairly complicated IDE called Eclipse, which is great for professional developers, but not so much for beginners.
