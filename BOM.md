@@ -1,3 +1,5 @@
+Most of these parts can be found individually on SparkFun.com and the SKUs are listed. If a part is not available on SparkFun, the manufacturer part number is listed.
+
 1 x DEV-11343 (IOIO-OTG) w/ female headers
 
 1 x COM-00105 (triLED)
@@ -34,10 +36,10 @@
 
 1 x TOL-00298 (9V wall wart)
 
-1 x part#: 2N2222 (PNP)
+1 x manufacturer part#: 2N2222 (PNP)
 
-1 x IOIO and Breadboard Holder
+1 x (not sold individually) IOIO and Breadboard Holder
 
-1 x overlays
+1 x (not sold individually) overlays
 
-1 x manual
+1 x (not sold individually) manual
