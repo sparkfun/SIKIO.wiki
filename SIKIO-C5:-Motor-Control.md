@@ -65,3 +65,13 @@ Next, we'll declare our APWdiget objects and set up some global variables for th
     long countdown=0;
     Time hitStart = new Time();
     Time now = new Time();
+
+In our `setup()` method, we need to initialize our APWidget container and objects. This includes some functions specific to the APEditText widget that allows us to type text into a box and process the entered text in our application.
+
+    widgetContainer = new APWidgetContainer(this); //create new container for widgets
+    textField = new APEditText(20, 75, displayWidth/3, 100); //create a textfield from x- and y-pos., width and height
+    widgetContainer.addWidget(textField); //place textField in container
+    textField.setInputType(InputType.TYPE_CLASS_NUMBER);
+    textField.setImeOptions(EditorInfo.IME_ACTION_DONE);
+    textField.setCloseImeOnDone(true);
+    textSize(30);
