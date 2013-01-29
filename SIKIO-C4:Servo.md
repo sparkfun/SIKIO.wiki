@@ -24,3 +24,23 @@ Next, at the bottom of our `start()` method, we'll try opening the servo pin and
     } 
     catch (ConnectionLostException e) {
     }
+
+Now that we've connected the servo to the IOIO board, we need to listen for a servo_duty variable that we're going to set in our main tab, so we can adjust the position of the motor while our application is running.
+
+    // Set Servo Dutycycle every time thread is run
+    void run() {
+      while (running) {
+        try {
+          servo.setDutyCycle(servo_duty);
+        } 
+        catch (ConnectionLostException e) {
+        }
+      
+        // Put thread back to sleep after running
+        try {
+          sleep((long)(wait));
+        } 
+        catch (Exception e) {
+        }
+      }
+    }
