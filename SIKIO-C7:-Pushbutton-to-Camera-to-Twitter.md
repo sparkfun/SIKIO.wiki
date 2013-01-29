@@ -41,22 +41,30 @@ The code for this sketch has a lot of moving parts: we're accessing the camera, 
 
 Let's start with the easy stuff. Our IOIOThread class is just setup for a single pushbutton, just like we did in C2.
 
+```java
     DigitalInput button; //our button is a DigitalInput
     int buttonPin = 4; //pin for our led
     boolean buttonVal; //digital in is either 0 OR 1 (true or false)
+```
 
 In our `start()` method we open the pin:
 
+```java
     button = ioio.openDigitalInput(buttonPin);
+```
 
 In our `run()` method, we read from it:
 
+```java
     buttonVal = button.read();
+```
 
 Great.  Now, on to the camera.  You'll notice there's a third tab called 'camera'.  This is a class written by Eric Pavey (AK Eric), who has a number of excellent examples of using Processing in Android mode.  This class comes from a post he did on accessing the camera, and it works great: http://www.akeric.com/blog/?p=1342 
 
 This is a little more complex than we need to get into in depth - read the comments in the code to get a better idea of what's going on.
 
+
+```java
     /*  CameraSurfaceView class courtesy ofAK Eric (Eric Pavey) http://www.akeric.com/blog/?p=1342 */
 
     class CameraSurfaceView extends SurfaceView implements SurfaceHolder.Callback, Camera.PreviewCallback {
@@ -158,9 +166,11 @@ This is a little more complex than we need to get into in depth - read the comme
         }
       }
     }
+```
 
 On to our main tab.  We need to add a bunch of import statement to get everything we need to the camera preview and file saving to work:
 
+```java
     //Android libraries to make the camera and saving files work
     import android.content.Context;
     import android.hardware.Camera;
@@ -172,9 +182,11 @@ On to our main tab.  We need to add a bunch of import statement to get everythin
     import android.os.*;
     import java.io.File;
     import java.io.FileOutputStream;
+```
 
 We also need some global variables for our Twitter object, APWidgets button, and Camera
 
+```java
     //our twitter object
     Twitter twitter;
 
@@ -187,9 +199,11 @@ We also need some global variables for our Twitter object, APWidgets button, and
     // This is the physical image drawn on the screen representing the camera:
     PImage gBuffer;
     Camera cam;
+```
 
 We also need to setup our authentication for twitter, using the info we generated earlier.
 
+```java
     //we need two configuration builders, one for twitter and one for twitpic
     ConfigurationBuilder cb = new ConfigurationBuilder();
     ConfigurationBuilder cb2 = new ConfigurationBuilder();
@@ -199,9 +213,11 @@ We also need to setup our authentication for twitter, using the info we generate
     String ACCESS_SECRET = "****************************************";
     String TWITPIC_KEY = "************************************";
     ImageUpload upload;
+```
 
 In our `setup()` method, we're going to fill our ConfigurationBuilders with our info:
 
+```java
     //do our authentications
     cb.setOAuthConsumerKey(CONS_KEY);
     cb.setOAuthConsumerSecret(CONS_SECRET);
@@ -221,9 +237,11 @@ In our `setup()` method, we're going to fill our ConfigurationBuilders with our 
 
     //build it for twitpic
     upload = new ImageUploadFactory(cb2.build()).getInstance(MediaProvider.TWITPIC); //Use ImageUploadFactory
+```
 
 In this sketch (after our setup() method) we're going to make use of the `onResume()` method of Android to start up our cameraSurfaceView class and set the orientation of our app.
 
+```java
     void onResume() {
       super.onResume();
       println("onResume()!");
@@ -233,9 +251,11 @@ In this sketch (after our setup() method) we're going to make use of the `onResu
       // Create our 'CameraSurfaceView' object that works the magic:
       gCamSurfView = new CameraSurfaceView(this.getApplicationContext());
     }
+```
 
 In our `draw()` loop, all we need to do is listen for our button - if it gets pressed, then start the process of saving it and sending it to twitter.
 
+```java
     void draw() {
 
       //if our physical button gets pressed, save the image
@@ -243,9 +263,11 @@ In our `draw()` loop, all we need to do is listen for our button - if it gets pr
         savePic();
       }
     }
+```
 
 Our first step in sending the pic to twitter is saving the image locally to our Android device.  
 
+```java
     //save image function - saves the current gBuffer to our local storage and passes the filepath url to our upload function
     public void savePic() {
       File root = Environment.getExternalStorageDirectory();
@@ -257,10 +279,11 @@ Our first step in sending the pic to twitter is saving the image locally to our 
       catch (TwitterException te) {
       }
     }
-
+```
 
 Once the image is saved, we call our uploadPic function, which sends the photo to TwitPic, grabs the URL it got saved to, and uses that URL in a status update to Twitter.
 
+```java
     //takes local image file on our device and uploads it to TwitPic, then calls our update status funtion which takes the pic and posts it to twitter
     public void uploadPic(File file) throws TwitterException {
       String url = null;
@@ -269,9 +292,11 @@ Once the image is saved, we call our uploadPic function, which sends the photo t
         updateStatus(url);
       }
     }
+```
 
 And the last piece is the updateStatus function which actually takes the url and posts it to your twitter timeline:
 
+```java
     //take the url of the twitpic image we just uploaded and puts it into a new twitter status update
     public void updateStatus(String url) {
 
@@ -281,5 +306,6 @@ And the last piece is the updateStatus function which actually takes the url and
       catch (TwitterException te) {
       }
     }
+```
 
 You should now have the ability to use a pushbutton (or any physical trigger) to take a picture from your device's camera and automatically upload it to twitter.  We used a pushbutton, you should also trigger a picture from any sensor - try setting a threshold on your photocell. 
