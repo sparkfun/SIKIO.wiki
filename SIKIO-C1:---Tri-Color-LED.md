@@ -20,12 +20,13 @@ At the top of your sketch.
 
 We're going to have three buttons, one each for the red, green, and blue components of our LED.  We need to declare these buttons (along with a container to put them in) at the top of our sketch:
 
+```java
     //make a widget container and 3 buttons, one for each color
     APWidgetContainer widgetContainer; 
     APButton redButton;
     APButton greenButton;
     APButton blueButton;
-
+```
 
 We're also going to use 3 boolean (true/false) variables to keep track of which components of the LED are on or off:
 
@@ -33,6 +34,7 @@ We're also going to use 3 boolean (true/false) variables to keep track of which 
 
 Inside our `setup` function, we'll instantiate our widget container and buttons:
 
+```java
     //create new container for widgets
     widgetContainer = new APWidgetContainer(this); 
 
@@ -45,9 +47,11 @@ Inside our `setup` function, we'll instantiate our widget container and buttons:
     widgetContainer.addWidget(redButton);
     widgetContainer.addWidget(greenButton);
     widgetContainer.addWidget(blueButton);`
+```
 
 Down below our `setup()`and `draw()` methods, we're going to create a listener that lets us know when any of our buttons have been pressed.
 
+```java
       //onClickWidget is called when a widget is clicked/touched
       void onClickWidget(APWidget widget) {
 
@@ -66,7 +70,7 @@ Down below our `setup()`and `draw()` methods, we're going to create a listener t
         blueOn = !blueOn;
       }
     }
-
+```
 
 That's it for our main sketch tab - now we need to make some changes in our IOIOThread tab (the IOIOThread is explained more fully on the C0 - Quickstart circuit wiki page).
 
@@ -76,14 +80,16 @@ Since we're now dealing with Digital Output (our LED), we'll need to define 3 di
 
 We also need to tell our program what pin numbers we want to use:
 
+```java
      //what pin numbers we want to use
      int redPin = 4;
      int greenPin = 5;
      int bluePin = 6;
-
+```
 
 Next, in our `start()` method, we need to establish a connection to our pins.  We surround this with a try /catch block in case we can't connect successfully to our IOIO board.
 
+```java
      try {      
           //set up our digitalOuts on the correct pins
           redLed = ioio.openDigitalOutput(redPin);
@@ -93,10 +99,11 @@ Next, in our `start()` method, we need to establish a connection to our pins.  W
          } 
      catch (ConnectionLostException e) {
          }
-
+```
 
 Finally, in our `run()` method, we try to write out to our LED pins based on the boolean variables we set up in our other tab:
 
+```java
      try {
             //turn the pins on or off based on the boolean associated with them
             redLed.write(redOn);
@@ -105,7 +112,7 @@ Finally, in our `run()` method, we try to write out to our LED pins based on the
          } 
      catch (ConnectionLostException e) {
          }
-
+```
 
 
 Now you should be able to control each pin of your LED with the push of a button!  Try turning on red and blue together to get a nice shade of purple. 
