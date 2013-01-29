@@ -43,3 +43,10 @@ In our `run()` method, we're just going to check a boolean flag that we set in o
     catch (ConnectionLostException e) {
       }
 
+On to our main tab. We'll be using the APWidgets library, so our first step is to import the library into our sketch. We're also going to need a few classes from Android to help us with taking text input and using a timer.
+
+    import apwidgets.*;
+    import android.text.InputType;
+    import android.view.inputmethod.EditorInfo;
+    import android.text.format.Time;
+
