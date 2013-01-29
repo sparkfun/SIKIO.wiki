@@ -25,7 +25,7 @@ Next, at the bottom of our `start()` method, we'll try opening the servo pin and
     catch (ConnectionLostException e) {
     }
 
-Now that we've connected the servo to the IOIO board, we need to listen for a servo_duty variable that we're going to set in our main tab, so we can adjust the position of the motor while our application is running.
+Now that we've connected the servo to the IOIO board, we need our `run()` method to listen for a `servo_duty` variable that we're going to set up in our main tab, so we can adjust the position of the motor while our application is running.
 
     // Set Servo Dutycycle every time thread is run
     void run() {
@@ -44,3 +44,9 @@ Now that we've connected the servo to the IOIO board, we need to listen for a se
         }
       }
     }
+
+That's it for the IOIOThread tab - now we've got to set up our main tab to take touch events on the screen and translate them into positions for our servo motor. Let's start by setting some global variables at the top of our main tab:
+
+    float servo_duty = .05; // Servo Duty Cycle, range 0.01 - 0.09
+    int servo_degrees = 90; // Servo Angle in degrees, range: 0 - 180
+
