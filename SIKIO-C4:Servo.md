@@ -10,3 +10,17 @@ TODO: Insert circuit diagram
 
 ##Code Walkthrough
 
+Let's start with the changes to our IOIOThread class. We're dealing with a servo motor, which is controlled through Pulse Width Modulation (PWM), and since we want to send a position to the motor (not receive anything) it's going to be a PWM Output. Let's add a PWMOutput variable to the top of our IOIOThread class along with the pin we're going to hook it to:
+
+    PwmOutput servo;  // Declaring Servo PWM output on the IOIO
+    int servoPin = 5; // Pin for the Servo PWM signal
+
+Next, at the bottom of our `start()` method, we'll try opening the servo pin and setting the initial duty cycle, which determines the rate at which the voltage pulses high and low (to simulate analog output).
+
+    // Initialize PWM pin for Servo and set initial duty cycle
+    try {
+      servo = ioio.openPwmOutput(servoPin, 50); // Pin 5, 50Hz (period = 20ms)
+      servo.setDutyCycle(servo_duty);
+    } 
+    catch (ConnectionLostException e) {
+    }
