@@ -14,34 +14,44 @@ We'll also do a simple little real-time graph of the photocell values.
 
 Let's start with our IOIOThread.  As before, we need to set up variables for type of pin, the pin number, and the value coming in.
 
+```java
     AnalogInput photo; //our photocell is an AnalogInput
     int photoPin = 40; // pin for our potentiometer
     float photoVal; //our analog values range from 0 to 1
+```
 
 In our `start()` method, we need to open our Pin:
 
+```java
    photo = ioio.openAnalogInput(photoPin);
+```
 
 And in our `run()` method, we need to read in the value from the photocell:
 
+```java
    photoVal = photo.read();
-
+```
 
 Back in our main tab, our main job is to take the value we're getting from our photocell and write the values to text file stored locally on our phone.  You can retrive the text file by plugging your phone in to your computer and enabling USB storage.  The file should be in the root folder called "sensorValues.txt".
 
 Our first step is to check whether we can access and write to the external storage on our Android device.  We're going to need some String variables to display two boolean variables that display the results of a `checkStorage()` method.  These go at the top of your main tab, above the `setup()` method.
 
+```java
     boolean mExternalStorageAvailable = false;
     boolean mExternalStorageWriteable = false;
     String s1, s2, s3;
+```
 
 Inside our `setup()` method, we need to call our `checkStorage()` method, which will let us know if we've got the proper access to create and write to a text file on our device.
 
+```java
     //Method that checks whether local storage is accessible and writable
     checkStorage();
+```
 
 Down below, after our `draw()` loop, we have the actual code for the `checkStorage()` method:
 
+```java
     public void checkStorage() {
 
       //get the readable/writable state of our media storage
@@ -66,9 +76,11 @@ Down below, after our `draw()` loop, we have the actual code for the `checkStora
         s1 = s2 = "false";
       }
     }
+```
 
 In our `draw()` loop, we're going to display the results of our `checkStorage()` method, display a button to start recording values, and draw a line that moves and corresponds to the values we're getting from our photocell.  We've also got another String that will display the status of our data logging.
 
+```java
     void draw() {
 
       background(#000000);
@@ -90,9 +102,11 @@ In our `draw()` loop, we're going to display the results of our `checkStorage()`
       text("Writable: " + s2, 10, 100);
       text("Status: " + s3, 10, 150);
     }
+```
 
 We're using an APWidgets button to control the start of our data logging, so all the action is in our `onClickWidget()` function. Basically, when the button is pressed, we get the root directory of our device, open up a file on it, write our sensor values to it, and close the file when we're done.
 
+```java
     void onClickWidget(APWidget widget) {
 
       if (widget == start) {
@@ -136,5 +150,6 @@ We're using an APWidgets button to control the start of our data logging, so all
         }
       }
     }
+```
 
 If everything worked correctly, you should be able to plug in your device, enable usb storage, and find a 'sensorvalues.txt' file that contains a bunch of readings from your photocell.  For a bonus challenge, try programming a stop button instead of using the for loop.
