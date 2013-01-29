@@ -100,7 +100,7 @@ Now we're ready for our `draw()` loop. First, we're going to set our 'now' timer
         countdown=0;
       }
     }
-``
+```
 
 Outside our `draw()` loop, we have an `onClickWidget()` method. This is where we capture the entered value and send it to our timer setup in the draw loop. This is also the place where we set the `motorOn` flag to 1.
 
