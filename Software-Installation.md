@@ -58,6 +58,8 @@ Here is what my device manager looks like after the driver has installed on my N
 
 Make sure the Android has enumerated and an Android ADB interface. 
 
+Note: On some newer Androids, you must connect your Android as a Camera (PTP) and not a Media device (MTP). This option is found in your notifications bar.
+
 ## Step 4 - Installing Processing
 
 You will need to install a version of Processing that is compatible with the latest Android SDK, currently this is any alpha/beta release. **Current known working version of Processing is 2.0b5.**
