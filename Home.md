@@ -22,6 +22,7 @@ If this is your first time here and you have a SIKIO sitting in front of you rea
 * [Troubleshooting](https://github.com/sparkfun/SIKIO/wiki/Troubleshooting)
 * [Using BT]()
 * [Bill of Materials](https://github.com/sparkfun/SIKIO/wiki/BOM)
+* [Supported Devices](https://github.com/ytai/ioio/wiki/Supported-Devices)
 
 ## Developer Documentation
 
