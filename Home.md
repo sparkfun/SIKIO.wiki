@@ -20,7 +20,7 @@ If this is your first time here and you have a SIKIO sitting in front of you rea
   * [C6 - Photoresistor](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C6:-Analog-In-&-Data-Logging)
   * [C7 - Camera](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C7:-Camera)
 * [Troubleshooting](https://github.com/sparkfun/SIKIO/wiki/Troubleshooting)
-* [Using BT]()
+* [Using BT]() _Currently Not Supported_
 * [Bill of Materials](https://github.com/sparkfun/SIKIO/wiki/BOM)
 * [Supported Devices](https://github.com/ytai/ioio/wiki/Supported-Devices)
 
