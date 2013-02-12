@@ -66,7 +66,7 @@ You will need to install a version of Processing that is compatible with the lat
 
 ![processing](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/processing.jpg)
 
-* [Download Processing 2.0b5 from the pre-release section](http://processing.org/download/)
+* [Download Processing 2.0b7 from the pre-release section](http://processing.org/download/)
 
 Here are the Processing installation instruction for the major OSs (from the [Processing getting started guide](http://processing.org/learning/gettingstarted/)):
 
@@ -117,7 +117,9 @@ _/home/User/sketchbook_
 
 Within your sketchbook, you should have a few folders, one of which is named _libraries_.
 
-Unzip the file below into your libraries folder. 
+Download the SIKIO repository, locate the sikio file, and drop it into your _libraries_ location. 
+
+* [SIKIO Libraries](https://github.com/sparkfun/SIKIO/tree/master/software)
 
 IOIO-Processing Libraries and Examples
 Here is what mine looks like:
