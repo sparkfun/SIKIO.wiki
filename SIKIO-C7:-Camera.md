@@ -1,5 +1,4 @@
 # SIKIO C7: Pushbutton to Camera
-## Congrats! You've made it to the last circuit in the SIKIO. This circuit will show you how to take a picture with the push of a (physical) button.
 
 ##Circuit Diagram
 
