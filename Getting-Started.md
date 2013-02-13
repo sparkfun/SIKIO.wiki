@@ -8,29 +8,39 @@ To see which version of Android you are running goto _Settings_ -> _About Phone_
 
 ## How will all of this work? An overview before we start... 
 
-To put is simply, you will be writing an Android app, using Java libraries to control the IOIO. All of this is done in Processing and your apps will be loaded over USB from your computer, via Processing, to your Android.
-
-[computer running processing connected to IOIO and the Android over USB]
-
-When you write your code, you will load code to your Android over USB. Once the code is loaded, an app will be installed on your phone. You can open the app and now you are ready to control the IOIO.
-
-***
-
-After you have loaded code onto your Android and can open your app, your Android needs to be connected to your IOIO. The IOIO is connected to the Android over USB or Bluetooth. Throughout this kit, we will be connecting the IOIO to the Android over USB, since USB is more robust. Another option is to use Bluetooth (not included in the kit) and should seamlessly work if you follow [these instructions](https://github.com/sparkfun/SIKIO/wiki/Bluetooth). 
-
-[conceptual pic of IOIO to Android over USB or Bluetooth]
-
-***
-
-The IOIO Android system allows you to control every pin on the IOIO board as you would a normal microcontroller (IO, UART, SPI, PWM, etc.). The way this works is that you will design a user interface (UI) on your Android that will control the IOIO. For example, a button that controls an LED.
+The Processing/Android/IOIO system allows you design an Android application that can control any pin on the IOIO board as you would a normal microcontroller (IO, UART, SPI, PWM, etc.). A simple example would be an app that displays a button on the screen. When the button is hit, an external LED is turned off or on.
 
 [action pic of IOIO flashing LED connected over USB to Android with app running button example]
 
-The code you would write to do this has two major parts. 
+The code you will be writing to design your Android app will be written in Processing, on your computer. Once you have written your code, it is loaded to your Android over USB with a simple click in Processing.
 
-1. Code that controls your Android app and UI (user interface), like buttons, slide bars, text fields, etc. 
+[computer running processing connected to Android over USB]
 
-2. Code that links the UI to functions that control the IOIO (i.e. toggle a pin to blink and LED, etc.).
+-> The app code you write is loaded onto your Android over USB. <-
+
+Once the code is loaded, an app will be installed on your phone, just like any other app you would have downloaded. 
+
+Now you can unplug your Android from your computer and connect the USB cable to the IOIO. 
+
+[conceptual pic of IOIO to Android over USB]
+
+-> Your app is run with your Android connected to the IOIO board. <-
+
+After you connect your Android to the IOIO, your app can be run to control the IOIO board.
+
+The above process is how you will develop and debug your code; write your Android app, load it to your Android over USB, disconnect the Android from your computer, connect your Android to the IOIO over USB, and then run your app. 
+
+## What does the code look like?
+
+When you open the example code in Processing, there will be two files.
+
+![main code](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIO/codeview1.jpg)
+
+1. The first file is the main code. Here you can write the code that controls your Android app and UI (user interface), like buttons, slide bars, text fields, etc. 
+
+![thread code](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIO/codeview2.jpg)
+
+2. The second file is the IOIO thread. This code links the UI to functions on the IOIO (i.e. toggle a pin to blink and LED, etc.).
 
 ## Getting to know the IOIO board
 
