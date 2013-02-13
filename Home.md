@@ -19,7 +19,7 @@ If this is your first time here and you have a SIKIO sitting in front of you rea
   * [C5 - Motor](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C5:-Motor-Control)
   * [C6 - Photoresistor](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C6:-Analog-In-&-Data-Logging)
   * [C7 - Camera](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C7:-Camera)
-  * [C8 - Camera+Twitter](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C7:-Camera-Twitter)
+  * [C8 - Camera+Twitter](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C8:-Camera-Twitter)
 * [Troubleshooting](https://github.com/sparkfun/SIKIO/wiki/Troubleshooting)
 * [Using BT]() _Currently Not Supported_
 * [Bill of Materials](https://github.com/sparkfun/SIKIO/wiki/BOM)
