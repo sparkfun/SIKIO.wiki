@@ -62,7 +62,7 @@ Note: On some newer Androids, you must connect your Android as a Camera (PTP) an
 
 ## Step 4 - Installing Processing
 
-You will need to install a version of Processing that is compatible with the latest Android SDK, currently this is any alpha/beta release. **Current known working version of Processing is 2.0b5.**
+You will need to install a version of Processing that is compatible with the latest Android SDK, currently this is any alpha/beta release. **Current known working version of Processing is 2.0b7.**
 
 ![processing](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/processing.jpg)
 
