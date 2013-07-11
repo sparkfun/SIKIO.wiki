@@ -38,7 +38,11 @@ Also, the downloads can take some time depending on your internet connection, so
 
 ## Step 3 - Android USB driver test
 
-First, turn on 'USB Debugging' on your device. Press _Menu_, select _Applications_ -> _Development_, then _enable USB debugging_.
+Enable USB debugging on your device.
+On most devices running Android 3.2 or older, you can find the option under Settings > Applications > Development.
+
+On Android 4.0 and newer, it's in Settings > Developer options.
+Note: On Android 4.2 and newer, Developer options is hidden by default. To make it available, go to Settings > About phone and tap Build number seven times. Return to the previous screen to find Developer options.
 
 Now, let's plug your Android device into your computer via USB. 
 
