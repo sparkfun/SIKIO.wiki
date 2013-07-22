@@ -27,10 +27,10 @@ Once you have the Android SDK installed, open the Android SDK manager.
 
 Make sure you install the packages checked above. Or follow these instructions:
 
-* Within 'Tools', the 'Android SDK Tools' item should already be installed. However, if it shows that the there is a new version available, you must download the new version. Also, you must have at least Rev.19.
-* Within 'Tools', check the 'Android SDK Platform-tools'.
-* Within 'Android 2.3.3 (API 10)', select "SDK Platform" and 'Google APIs by Google Inc.' You must select API 10 regardless what your Android runs.
-* Within 'Extras', download the 'Google USB Driver'.
+* Within 'Tools', the 'Android SDK Tools' item should be installed. If it shows that the there is a new version available, download the new version. Also, you must have at least Rev.19.
+* Within 'Tools', check the boxes for 'Android SDK Platform-tools' and 'Android SDK Build-tools'.
+* Within 'Android 2.3.3 (API 10)', select 'SDK Platform' and 'Google APIs'. You must select API 10 regardless what your Android runs.
+* Within 'Extras', select 'Google USB Driver' and 'Android Support Library'.
 
 You can have other items installed, but make sure you, at least have the ones shown above. Processing only uses API level 10, so even if you have a newer device, the API level used will be 10.
 
