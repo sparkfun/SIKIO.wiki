@@ -23,7 +23,7 @@ It's necessary to have the Java Development Kit (or JDK) installed. Some of you 
 
 Once you have the Android SDK installed, open the Android SDK manager.
 
-![android-sdk](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/Android-sdk-17-windows_small.jpg)
+![android-sdk](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/SDK_selections.jpg)
 
 Make sure you install the packages checked above. Or follow these instructions:
 
