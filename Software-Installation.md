@@ -4,6 +4,8 @@ There are a handful of programs you will need to install and most are version de
 
 Most of the installation can be applied across operating systems, although in certain areas I will explicitly define the instructions for each OS.
 
+The entire process will take about an hour and a half depending on your download/processor speed.
+
 With out further adieu, let's get started.
 
 
