@@ -4,7 +4,7 @@ There are a handful of programs you will need to install. There might be newer v
 
 Most of the installation can be applied across operating systems, although in certain areas I will explicitly define the instructions for each OS.
 
-This process is known to work on Android phones running versions between 2.3.3 to 4.2.1. Click here for a list of verified devices.
+This process is known to work on Android phones running versions between 2.3.3 to 4.2.1. Here's a list of [verified devices](https://github.com/sparkfun/SIKIO/wiki/Verified-Android-Devices).
 
 The entire process will take about an hour and a half depending on your download/processor speed.
 
