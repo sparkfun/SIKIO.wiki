@@ -11,7 +11,7 @@ With out further adieu, let's get started.
 
 * [Download and install the Android SDK](http://developer.android.com/sdk/index.html)
 
-Download the latest version of the Android SDK ADT bundle. This includes the Android SDK, the Eclipse programming environment, and the necessary android tools for making Android applications. After the download completes, follow the first step one the [setting up the bundle page](http://developer.android.com/sdk/installing/bundle.html).
+Download the latest version of the Android SDK ADT bundle. This includes the Android SDK, the Eclipse programming environment, and the necessary android tools for making Android applications. After the download completes, follow the first step on the [setting up the bundle page](http://developer.android.com/sdk/installing/bundle.html).
 
 It's necessary to have the Java Development Kit (or JDK) installed. Some of you might have a version of this already installed, however you must use JDK v1.6.
 
