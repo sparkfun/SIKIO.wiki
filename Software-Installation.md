@@ -1,8 +1,10 @@
 This tutorial will show you the pieces of software you must install in order to use your IOIO-OTG with Processing.
 
-There are a handful of programs you will need to install and most are version dependent. This means there might be newer versions available or you might have a newer version already installed on you computer, but it is highly suggested to use the version we suggest. The reason for this is that the Android SDK (software development kit) changes often and dependencies can be severed on other pieces of software (i.e. Processing). Therefore, this document will be updated occasionally based on a few different sources, mainly [this one](http://wiki.processing.org/w/Android) from processing.org. 
+There are a handful of programs you will need to install. There might be newer versions available but it is suggested to use the versions we refer to. The reason for this is that the Android SDK (software development kit) changes often and dependencies can be severed on other pieces of software (i.e. Processing). Therefore, this document will be updated occasionally based on a few different sources, mainly [this one](http://wiki.processing.org/w/Android) from processing.org. 
 
 Most of the installation can be applied across operating systems, although in certain areas I will explicitly define the instructions for each OS.
+
+This process is known to work on Android phones running versions between 2.3.3 to 4.2.1. Click here for a list of verified devices.
 
 The entire process will take about an hour and a half depending on your download/processor speed.
 
