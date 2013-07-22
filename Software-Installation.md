@@ -106,7 +106,7 @@ Once installed, click the Java button again and switch to Android mode, you migh
 
 _C:\Program Files (x86)\Android\android-sdk_
 
-![Android mode](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/java_mode.jpg)
+![Android mode](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/android_mode.jpg)
 
 Your Processing window should now be in Android mode. 
 
