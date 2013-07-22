@@ -94,9 +94,9 @@ _./processing_
 
 When you open Processing, you should see a button in the top right that either says 'Standard' or 'Android', switch it to Android.
 
-![standard](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/processin_standard_button.JPG)
+![standard](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/java_mode.jpg)
 
-![android_button](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/processing_android_buttoni.JPG)      
+![android_button](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/mode_manager.jpg)      
 
 When you switch to Android mode, you might be asked to find the Android ADK location path. When prompted, point to this location within your Android SDK directory. Here is what mine looks like: 
 
