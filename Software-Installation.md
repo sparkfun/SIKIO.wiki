@@ -92,11 +92,11 @@ _./processing_
 
 ## Step 5 - Opening Processing
 
-When you open Processing, you should see a button in the top right that either says 'Java'.
+When you open Processing, you should see a button in the top right that says 'Java'.
 
 ![Standard java mode](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/java_mode.jpg)
 
-Click the button and it will open a drop down menu. Select the add mode option and it will open the mode manager.
+Click the button and it will open a drop down menu. Select the 'add mode' option and it will open the mode manager.
 
 ![Mode Manager](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/mode_manager.jpg)
 
@@ -108,11 +108,11 @@ _C:\Program Files (x86)\Android\android-sdk_
 
 ![Android mode](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/android_mode.jpg)
 
-Your Processing window should now be in Android mode. 
+Your Processing window should now be in Android mode and you should see the Android label in the top right like above.
 
 ## Step 6 - Installing IOIO libraries
 
-Locate the procesing sketchbook folder named _Processing_. It should be found in one of these locations [you can also goto _File_ -> _Preferences_ in processing and see your sketchbook location]:
+Locate the Procesing sketchbook folder named _Processing_. It should be found in one of these locations [you can also go to _File_ -> _Preferences_ in processing and see your sketchbook location]:
 
 On Windows:
 
