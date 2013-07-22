@@ -11,9 +11,9 @@ With out further adieu, let's get started.
 
 * [Download and install the Android SDK](http://developer.android.com/sdk/index.html)
 
-Download the latest package. The remaining software packages will be version dependent (you must use the specific versions indicated). 
+Download the latest version of the Android SDK ADT bundle. This includes the Android SDK, the Eclipse programming environment, and the necessary android tools for making Android applications. After the download completes, follow the first step one the [setting up the bundle page](http://developer.android.com/sdk/installing/bundle.html).
 
-When you run the installer, it checks to see if you have the Java Development Kit (or JDK) installed. Some of you might have a version of this already installed, however you must use JDK v1.6.
+It's necessary to have the Java Development Kit (or JDK) installed. Some of you might have a version of this already installed, however you must use JDK v1.6.
 
 * If you get a notification that you don't have a JDK installed, download and install [JDK v6](http://www.oracle.com/technetwork/java/javase/downloads/index.html). Do not install the JRE v6 (Java Runtime Environment), be sure install the JDK v6 (Java Development Kit). Then proceed to Step 2.
 * If you get a notification that you have installed a JDK and the version is not 1.6, goto the [troubleshooting section](https://github.com/sparkfun/SIKIO/wiki/Troubleshooting). Then continue with the installation.
