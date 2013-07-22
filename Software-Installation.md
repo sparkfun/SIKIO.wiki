@@ -39,6 +39,7 @@ Also, the downloads can take some time depending on your internet connection, so
 ## Step 3 - Android USB driver test
 
 Enable USB debugging on your device.
+
 On most devices running Android 3.2 or older, you can find the option under Settings > Applications > Development.
 
 On Android 4.0 and newer, it's in Settings > Developer options.
@@ -48,7 +49,7 @@ Now, let's plug your Android device into your computer via USB.
 
 As with any new USB device, you should see a notifications about driver installation when you plug your Android into your computer. (Sometimes more than one driver comes up. For example, my N1 shows up as two devices, 'Nexus One' and 'USB mass storage'. Most of the drivers will automatically install, like the mass storage device, however your Android device drivers might not be found (usually enumerates as the name of your Android).
 
-When the installation notification comes up for your Android device, point to the driver found here (you might need to goto Device Manager and manually install the drivers):
+When the installation notification comes up for your Android device, point to the driver found here (you might need to go to Device Manager and manually install the drivers):
 
 _[Your Android SDK install location]\Android\android-sdk\extras\google\usb_driver_
 
