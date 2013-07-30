@@ -134,18 +134,25 @@ Download the SIKIO repository, locate the _libraries_ folder, and drop it into y
 
 * [SIKIO Libraries And Examples](https://github.com/sparkfun/SIKIO/archive/master.zip)
 
-IOIO-Processing Libraries and Examples
-Here is what mine looks like:
+Here is what mine looks like afterward:
 
 ![libs](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/processing_libraries.JPG)
 
-Now, in processing, go to _Sketch_ -> _Import Library_ and you should see the IOIO library and any others that are in your libraries folder. You may have to restart processing before being able to see/use the libraries. 
+Now, in processing, go to _Sketch_ -> _Import Library_ and you should see the IOIO library, apwidgets, and any others that are in your libraries folder. 
+
+![importing](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/importing_libraries.jpg)
+
+You may have to restart processing before being able to see/use the libraries. 
 
 ## Step 7 - Running your first IOIO processing project
 
-In your sketchbook, along with the IOIO-Processing libraries, you should see the IOIO-Processing example sketch. You can either double click and point your computer to the processing.exe files in the main processing directory or open processing, then point to the example sketch. 
+Open Processing and go to File -> Examples...
 
-Once Processing is open, goto Android -> Sketch Permissions and make sure you check the WRITE_EXTERNAL_STORAGE and the INTERNET permission. 
+![IOIO examples](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/examples_quickstart.jpg)
+
+This will open the menu above on the right. Under 'Contributed Libraries -> ioio', double click the first example (SIKIO_C0_quickstart).
+
+Once Processing is open, go to Android -> Sketch Permissions and make sure you check the WRITE_EXTERNAL_STORAGE and the INTERNET permission. 
 
 With your Android plugged and the example sketch open, goto 'Sketch' then 'Run on Device'. Processing will build the code and attempt to load the apk file to your android. Here is what it looks like when it works.
 
