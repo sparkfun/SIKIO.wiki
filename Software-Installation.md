@@ -156,10 +156,12 @@ This will open the menu above on the right. Under 'Contributed Libraries -> ioio
 
 Now connect your phone via USB to the computer and click the play button in the top left to 'Run On Device'.  Processing will build the code and attempt to load the apk file to your android. Here is what it looks like when it works.
 
-Once Processing is open, go to Android -> Sketch Permissions and make sure you check the WRITE_EXTERNAL_STORAGE and the INTERNET permission. 
-
 ![works](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/loading_to_android_small.JPG)
 
-You should also now see the app pop up on your Android. 
+You should also now see the app pop up on your Android. Now connect the IOIO to your phone with the USB cable and it should start running.
 
 android_app
+
+If it fails installing, double check that your android device is in developer mode (step 3 for instructions). If the app fails to run properly when the IOIO is connected, try restarting the application.  Also, in Processing, go to Android -> Sketch Permissions and make sure the INTERNET permission is checked (needed to talk to the IOIO).
+
+To start learning about how the code works, head over the the explanation of the quickstart code.
