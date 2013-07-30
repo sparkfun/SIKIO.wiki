@@ -158,10 +158,12 @@ Now connect your phone via USB to the computer and click the play button in the 
 
 ![works](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/loading_to_android_small.JPG)
 
-You should also now see the app pop up on your Android. Now connect the IOIO to your phone with the USB cable and it should start running.
+You should also now see the application pop up on your Android. Now connect the IOIO to your phone with the USB cable and it should start running. You will see a blinking rectangle on the screen and the IOIO's status LED will start blinking.
 
 android_app
 
 If it fails installing, double check that your android device is in developer mode (step 3 for instructions). If the app fails to run properly when the IOIO is connected, try restarting the application.  Also, in Processing, go to Android -> Sketch Permissions and make sure the INTERNET permission is checked (needed to talk to the IOIO).
 
-To start learning about how the code works, head over the the explanation of the quickstart code.
+Congrats, you've completed the software install and have the quickstart code working.
+
+To start learning more about how the code works, head over the the [explanation of the quickstart code](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C0:-QuickStart).
