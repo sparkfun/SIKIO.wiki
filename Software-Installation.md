@@ -94,7 +94,7 @@ and run it:
 
 _./processing_
 
-## Step 5 - Opening Processing
+## Step 5 - Processing's Android Mode
 
 When you open Processing, you should see a button in the top right that says 'Java'.
 
@@ -116,7 +116,7 @@ Your Processing window should now be in Android mode and you should see the Andr
 
 ## Step 6 - Installing IOIO libraries
 
-Locate the Procesing sketchbook folder named _Processing_. It should be found in one of these locations [you can also go to _File_ -> _Preferences_ in processing and see your sketchbook location]:
+Locate the Processing sketchbook folder named _Processing_. It should be found in one of these locations [you can also go to _File_ -> _Preferences_ in processing and see your sketchbook location]:
 
 On Windows:
 
@@ -130,20 +130,16 @@ On Linux:
 
 _/home/User/sketchbook_
 
-Within your sketchbook, you should have a few folders, one of which is named _libraries_.
+Download the SIKIO repository, locate the _libraries_ folder, and drop it into your _sketchbook_ location. 
 
-Download the SIKIO repository, locate the sikio file, and drop it into your _libraries_ location. 
-
-* [SIKIO Libraries](https://github.com/sparkfun/SIKIO/tree/master/software)
+* [SIKIO Libraries And Examples](https://github.com/sparkfun/SIKIO/archive/master.zip)
 
 IOIO-Processing Libraries and Examples
 Here is what mine looks like:
 
 ![libs](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/processing_libraries.JPG)
 
-Now, in processing, goto _Sketch_ -> _Import Library_ and you should see the IOIO library and any others that are in your libraries folder. 
-
-At this point you should restart processing (or anytime you change anything in the libraries). 
+Now, in processing, go to _Sketch_ -> _Import Library_ and you should see the IOIO library and any others that are in your libraries folder. You may have to restart processing before being able to see/use the libraries. 
 
 ## Step 7 - Running your first IOIO processing project
 
