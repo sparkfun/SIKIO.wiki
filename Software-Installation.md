@@ -152,9 +152,11 @@ Open Processing and go to File -> Examples...
 
 This will open the menu above on the right. Under 'Contributed Libraries -> ioio', double click the first example (SIKIO_C0_quickstart).
 
-Once Processing is open, go to Android -> Sketch Permissions and make sure you check the WRITE_EXTERNAL_STORAGE and the INTERNET permission. 
+![Run on Device](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/run_quickstart_run.jpg)
 
-With your Android plugged and the example sketch open, goto 'Sketch' then 'Run on Device'. Processing will build the code and attempt to load the apk file to your android. Here is what it looks like when it works.
+Now connect your phone via USB to the computer and click the play button in the top left to 'Run On Device'.  Processing will build the code and attempt to load the apk file to your android. Here is what it looks like when it works.
+
+Once Processing is open, go to Android -> Sketch Permissions and make sure you check the WRITE_EXTERNAL_STORAGE and the INTERNET permission. 
 
 ![works](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/loading_to_android_small.JPG)
 
