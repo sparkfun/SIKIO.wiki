@@ -61,7 +61,7 @@ Go to your Device Manager via the control panel and see if your computer is reco
 
 For example, mine was found here:
 
-*C:\Program Files\Android\android-sdk\extras\google\usb\_driver*
+*C:\Program Files\Android\android-sdk\extras\google\usb_driver*
 
 Here is what my device manager looks like after the driver has installed on my N1:
 
@@ -71,7 +71,7 @@ Make sure the Android has enumerated and is shown as an Android ADB interface.
 
 Note: On some newer Androids, you must connect your Android as a Camera (PTP) and not a Media device (MTP). This option is found in your notifications bar.
 
-If the default google driver fails. Search the internet with your phone make and model (ie Samsung Nexus S) and look for the ADB driver. Install it and open up the Device Manager to see if your phone is now recognized.
+If the default google driver fails. Search the internet with your phone make and model and look for the ADB drivers. An example search could be *Samsung Nexus S ADB USB drivers*. Once you find a suitable driver, install it and open up the Device Manager to verify if your phone is now recognized.
 
 ## Step 4 - Installing Processing
 
@@ -158,11 +158,13 @@ Now connect your phone via USB to the computer and click the play button in the 
 
 ![works](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/loading_to_android_small.JPG)
 
-You should also now see the application pop up on your Android. Now connect the IOIO to your phone with the USB cable and it should start running. You will see a blinking rectangle on the screen and the IOIO's status LED will start blinking.
+You should also now see the application pop up on your Android. It will just look like a black screen until your IOIO is connected. Connect the IOIO to your phone with the USB cable and it should start running. You will see a blinking rectangle on the screen and the IOIO's status LED will start blinking. Here is a screenshot of what you should see on your Android device:
 
-android_app
+rect photo
 
-If it fails installing, double check that your android device is in developer mode (step 3 for instructions). If the app fails to run properly when the IOIO is connected, try restarting the application.  Also, in Processing, go to Android -> Sketch Permissions and make sure the INTERNET permission is checked (needed to talk to the IOIO).
+If it fails installing, double check that your android device is in developer mode (step 3 for instructions). Also make sure your phone is set to allow installation of non-market apps. Go to Settings > Applications and check the box for 'Unknown Sources' which allows third party apps to be installed. 
+
+If the app fails to run properly when the IOIO is connected, try restarting the application.  Also, in Processing, go to Android -> Sketch Permissions and make sure the INTERNET permission is checked (needed to talk to the IOIO).
 
 Congrats, you've completed the software install and have the quickstart code working.
 
