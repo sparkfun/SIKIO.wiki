@@ -57,11 +57,11 @@ As with any new USB device, you should see a notifications about driver installa
 
 Go to your Device Manager via the control panel and see if your computer is recognizing your device. If not, use the Device Manager to point it to the driver found here:
 
-_[Your Android SDK install location]\Android\android-sdk\extras\google\usb\_driver_
+*[Your Android SDK install location]\Android\android-sdk\extras\google\usb_driver*
 
 For example, mine was found here:
 
-_C:\Program Files\Android\android-sdk\extras\google\usb\_driver_
+*C:\Program Files\Android\android-sdk\extras\google\usb\_driver*
 
 Here is what my device manager looks like after the driver has installed on my N1:
 
