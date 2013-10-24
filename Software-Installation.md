@@ -156,11 +156,11 @@ This will open the menu above on the right. Under 'Contributed Libraries -> ioio
 
 Now connect your phone via USB to the computer and click the play button in the top left to 'Run On Device'.  Processing will build the code and attempt to load the apk file to your android. Here is what it looks like when it works.
 
-![works](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/loading_to_android_small.JPG)
+![works](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/installing_c0_sketch.jpg)
 
 You should also now see the application pop up on your Android. It will just look like a black screen until your IOIO is connected. Connect the IOIO to your phone with the USB cable and it should start running. You will see a blinking rectangle on the screen and the IOIO's status LED will start blinking. Here is a screenshot of what you should see on your Android device:
 
-rect photo
+![App running](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/C0-screen.jpg)
 
 If it fails installing, double check that your android device is in developer mode (step 3 for instructions). Also make sure your phone is set to allow installation of non-market apps. Go to Settings > Applications and check the box for 'Unknown Sources' which allows third party apps to be installed. 
 
