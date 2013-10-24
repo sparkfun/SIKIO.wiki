@@ -15,9 +15,14 @@ With out further adieu, let's get started.
 
 * [Download and install the Android SDK](http://developer.android.com/sdk/index.html)
 
-Download the latest version of the Android SDK ADT bundle. This includes the Android SDK, the Eclipse programming environment, and the necessary android tools for making Android applications. After the download completes, follow the first step on the [setting up the bundle page](http://developer.android.com/sdk/installing/bundle.html).
+Scroll towards the bottom where it says "Use an Existing IDE" and click that. A download block/link will show up. Click it to download the latest version of the Android SDK Tools. This includes the Android SDK Manager which allows for selecting and downloading the necessary tools for making Android applications.
 
-It's necessary to have the Java Development Kit (or JDK) installed. Some of you might have a version of this already installed, however you must use JDK v1.6 (also called v6). You can find it on [Oracle's website](http://www.oracle.com/technetwork/java/javase/downloads/index.html). Alternatively, if you have Windows, here is a [direct download link](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/jdk-6u31-windows-i586.exe).
+Once downloaded, install it to your directory of choice, I used: 
+_C:\Program Files\Android\android-sdk_
+
+It's necessary to have the Java Development Kit (or JDK) installed. When installing the Android SDK, it will check if you have it. If not, you can find it on [Oracle's website](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
+
+<!-- Some of you might have a version of this already installed, however you must use JDK v1.6 (also called v6). You can find it on [Oracle's website](http://www.oracle.com/technetwork/java/javase/downloads/index.html). Alternatively, if you have Windows, here is a [direct download link](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/jdk-6u31-windows-i586.exe). -->
 
 ## Step 2 - Configuring the Android SDK
 
