@@ -18,6 +18,7 @@ With out further adieu, let's get started.
 Scroll towards the bottom where it says "Use an Existing IDE" and click that. A download block/link will show up. Click it to download the latest version of the Android SDK Tools. This includes the Android SDK Manager which allows for selecting and downloading the necessary tools for making Android applications.
 
 Once downloaded, install it to your directory of choice, I used: 
+
 _C:\Program Files\Android\android-sdk_
 
 It's necessary to have the Java Development Kit (or JDK) installed. When installing the Android SDK, it will check if you have it. If not, you can find it on [Oracle's website](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
@@ -33,13 +34,13 @@ Once you have the Android SDK installed, open the Android SDK manager.
 Make sure you install the packages checked above. Or follow these instructions:
 
 * Within 'Tools', the 'Android SDK Tools' item should be installed. If it shows that the there is a new version available, download the new version. Also, you must have at least Rev.19.
-* Within 'Tools', check the boxes for 'Android SDK Platform-tools' and 'Android SDK Build-tools'.
+* Within 'Tools', check the boxes for latest versions of 'Android SDK Platform-tools' and 'Android SDK Build-tools'.
 * Within 'Android 2.3.3 (API 10)', select 'SDK Platform' and 'Google APIs'. You must select API 10 regardless what your Android runs.
 * Within 'Extras', select 'Google USB Driver' and 'Android Support Library'.
 
-You can have other items installed, but make sure you, at least have the ones shown above. Processing only uses API level 10, so even if you have a newer device, the API level used will be 10.
+You can have other items installed, just make sure you at least have the ones shown above. Processing only uses API level 10, so even if you have a newer device, the API level used will be 10.
 
-Also, the downloads can take some time depending on your internet connection, so be patient. 
+Also, the downloads can take some time depending on your internet connection. 
 
 ## Step 3 - Android USB driver test
 
