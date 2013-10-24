@@ -15,7 +15,7 @@ With out further adieu, let's get started.
 
 * [Download and install the Android SDK](http://developer.android.com/sdk/index.html)
 
-Scroll towards the bottom where it says "Use an Existing IDE" and click that. A download block/link will show up. Click it to download the latest version of the Android SDK Tools. This includes the Android SDK Manager which allows for selecting and downloading the necessary tools for making Android applications.
+Scroll towards the bottom where it says _Use an Existing IDE_ and click that. A download block/link will show up. Click it to download the latest version of the Android SDK Tools. This includes the Android SDK Manager which allows for selecting and downloading the necessary tools for making Android applications.
 
 Once downloaded, install it to your directory of choice, I used: 
 
