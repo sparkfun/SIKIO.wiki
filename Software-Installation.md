@@ -75,7 +75,7 @@ If the default google driver fails. Search the internet with your phone make and
 
 ## Step 4 - Installing Processing
 
-You will need to install the latest version of Processing which is compatible with the latest Android SDK. **At the time of this writing, the latest known working version of Processing is 2.0.1.**
+You will need to install the latest version of Processing which is compatible with the latest Android SDK. **At the time of this writing, the latest known working version of Processing is 2.0.3.**
 
 ![processing](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/processing.jpg)
 
@@ -104,15 +104,11 @@ When you open Processing, you should see a button in the top right that says 'Ja
 
 ![Standard java mode](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/java_mode.jpg)
 
-Click the button and it will open a drop down menu. Select the 'add mode' option and it will open the mode manager.
+Click the button and it will open a drop down menu. Select the 'Android' option.
 
-![Mode Manager](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/mode_manager.jpg)
+Now, you will be asked to find the Android SDK location path. When prompted, point to this location within your Android SDK directory you installed it to in step 1. Here is where I pointed mine to: 
 
-Under the mode manager, find the android mode like above and click the 'Install' button. This will install Processing's android development mode.      
-
-Once installed, click the Java button again and switch to Android mode, you might be asked to find the Android SDK location path. When prompted, point to this location within your Android SDK directory. Here is what mine looks like: 
-
-_C:\Program Files (x86)\Android\android-sdk_
+_C:\Program Files\Android\android-sdk_
 
 ![Android mode](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/android_mode.jpg)
 
