@@ -51,25 +51,27 @@ On most devices running Android 3.2 or older, you can find the option under Sett
 On Android 4.0 and newer, it's in Settings > Developer options.
 Note: On Android 4.2 and newer, Developer options is hidden by default. To make it available, go to Settings > About phone and tap Build number seven times. Return to the previous screen to find Developer options and turn on USB debugging.
 
-Now, let's plug your Android device into your computer via USB. 
+Now, let's plug your Android device into your computer via a micro USB cable. 
 
 As with any new USB device, you should see a notifications about driver installation when you plug your Android into your computer. (Sometimes more than one driver comes up. For example, my N1 shows up as two devices, 'Nexus One' and 'USB mass storage'. Most of the drivers will automatically install, like the mass storage device, however your Android device drivers might not be found (usually enumerates as the name of your Android).
 
-When the installation notification comes up for your Android device, point to the driver found here (you might need to go to Device Manager and manually install the drivers):
+Go to your Device Manager via the control panel and see if your computer is recognizing your device. If not, use the Device Manager to point it to the driver found here:
 
 _[Your Android SDK install location]\Android\android-sdk\extras\google\usb_driver_
 
 For example, mine was found here:
 
-_C:\Program Files (x86)\Android\android-sdk\extras\google\usb_driver_
+_C:\Program Files\Android\android-sdk\extras\google\usb_driver_
 
 Here is what my device manager looks like after the driver has installed on my N1:
 
 ![device_manager](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/DV_installedi.jpg)
 
-Make sure the Android has enumerated and an Android ADB interface. 
+Make sure the Android has enumerated and is shown as an Android ADB interface. 
 
 Note: On some newer Androids, you must connect your Android as a Camera (PTP) and not a Media device (MTP). This option is found in your notifications bar.
+
+If the default google driver fails. Search the internet with your phone make and model (ie Samsung Nexus S) and look for the ADB driver. Install it and open up the Device Manager to see if your phone is now recognized.
 
 ## Step 4 - Installing Processing
 
