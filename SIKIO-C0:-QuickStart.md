@@ -211,3 +211,5 @@ Finally, we have the IOIOConnect() method that we call in the start() method of 
 ```
 
 Congrats on working your way through the first Android application. Now you have a basic foundation from which to build the remaining applications in this kit.
+
+Continue to [C1 - Tri-color LED](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C1:---Tri-Color-LED).
