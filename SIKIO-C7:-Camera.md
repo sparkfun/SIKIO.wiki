@@ -154,12 +154,9 @@ On to our main tab.  We need to add a bunch of import statements to get everythi
     import java.io.FileOutputStream;
 ```
 
-We also need some global variables for our Twitter object, APWidgets button, and Camera.
+We also need some global variables for the APWidget button and Camera.
 
 ```java
-    //our twitter object
-    Twitter twitter;
-
     //make a widget container and 1 button
     APWidgetContainer widgetContainer; 
     APButton tweet;
@@ -171,42 +168,17 @@ We also need some global variables for our Twitter object, APWidgets button, and
     Camera cam;
 ```
 
-We also need to setup our authentication for twitter, using the info we generated earlier.
+In our `setup()` method, we create the widget container which holds the button for taking pictures:
 
 ```java
-    //we need two configuration builders, one for twitter and one for twitpic
-    ConfigurationBuilder cb = new ConfigurationBuilder();
-    ConfigurationBuilder cb2 = new ConfigurationBuilder();
-    String CONS_KEY = "*************************";
-    String CONS_SECRET = "*************************************";
-    String ACCESS_TOKEN = "*****************************************";
-    String ACCESS_SECRET = "****************************************";
-    String TWITPIC_KEY = "************************************";
-    ImageUpload upload;
-```
+  //create new container for widgets
+  widgetContainer = new APWidgetContainer(this); 
 
-In our `setup()` method, we're going to fill our ConfigurationBuilders with our info:
+  //create new button from x- and y-pos. and label. size determined by text content
+  tweet = new APButton(10, 10, "Take Pic"); 
 
-```java
-    //do our authentications
-    cb.setOAuthConsumerKey(CONS_KEY);
-    cb.setOAuthConsumerSecret(CONS_SECRET);
-    cb.setOAuthAccessToken(ACCESS_TOKEN);
-    cb.setOAuthAccessTokenSecret(ACCESS_SECRET);
-    cb.setMediaProviderAPIKey(TWITPIC_KEY);
-
-    //build our twitter auth
-    twitter = new TwitterFactory(cb.build()).getInstance();
-
-    //do it again for twitpic
-    cb2.setOAuthConsumerKey(CONS_KEY);
-    cb2.setOAuthConsumerSecret(CONS_SECRET);
-    cb2.setOAuthAccessToken(ACCESS_TOKEN);
-    cb2.setOAuthAccessTokenSecret(ACCESS_SECRET);
-    cb2.setMediaProviderAPIKey(TWITPIC_KEY);
-
-    //build it for twitpic
-    upload = new ImageUploadFactory(cb2.build()).getInstance(MediaProvider.TWITPIC); //Use ImageUploadFactory
+  //place buttons in container
+  widgetContainer.addWidget(tweet);
 ```
 
 In this sketch (after our `setup()` method) we're going to make use of the `onResume()` method of Android to start up our cameraSurfaceView class and set the orientation of our app.
@@ -235,7 +207,7 @@ In our `draw()` loop, all we need to do is listen for our button - if it gets pr
     }
 ```
 
-Our first step in sending the pic to twitter is saving the image locally to our Android device.  
+When the button is pressed, the savePic() method is called to save the image locally to our Android device.  
 
 ```java
     //save image function - saves the current gBuffer to our local storage and passes the filepath url to our upload function
@@ -243,39 +215,7 @@ Our first step in sending the pic to twitter is saving the image locally to our 
       File root = Environment.getExternalStorageDirectory();
       File photo = new File(root, "image.jpg");
       gBuffer.save(root+"/image.jpg"); 
-      try {
-        uploadPic(photo);
-      } 
-      catch (TwitterException te) {
-      }
     }
 ```
 
-Once the image is saved, we call our `uploadPic` function, which sends the photo to TwitPic, grabs the URL it got saved to, and uses that URL in a status update to Twitter.
-
-```java
-    //takes local image file on our device and uploads it to TwitPic, then calls our update status funtion which takes the pic and posts it to twitter
-    public void uploadPic(File file) throws TwitterException {
-      String url = null;
-      if (file != null) {
-        url = upload.upload(file);
-        updateStatus(url);
-      }
-    }
-```
-
-And the last piece is the `updateStatus` function which actually takes the url and posts it to your twitter timeline:
-
-```java
-    //take the url of the twitpic image we just uploaded and puts it into a new twitter status update
-    public void updateStatus(String url) {
-
-      try {
-        Status status = twitter.updateStatus("new pic " + url);
-      } 
-      catch (TwitterException te) {
-      }
-    }
-```
-
-You should now have the ability to use a pushbutton (or any physical trigger) to take a picture from your device's camera and automatically upload it to twitter.  We used a pushbutton, you should also trigger a picture from any sensor - try setting a threshold on your photocell. 
+You should now have the ability to use a pushbutton (or any physical trigger) to take a picture from your device's camera and automatically save it to your Android device.  We used a pushbutton, you should also trigger a picture from any sensor. For example, you could create a sketch to take a picture whenever the light in a room turns on by measuring the input of a photoresistor. 
