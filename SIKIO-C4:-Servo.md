@@ -96,3 +96,5 @@ The rest of the code is just displaying some informational text on the screen ab
 ```
 
 That's it! You should now be able to touch the screen on your phone, see the servo motor move, and get updated information on the motor's duty cycle and position in degrees.
+
+Continue to [C5 - Motor](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C5:-Motor-Control).
