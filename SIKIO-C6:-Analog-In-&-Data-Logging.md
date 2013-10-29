@@ -152,4 +152,6 @@ We're using an APWidgets button to control the start of our data logging, so all
     }
 ```
 
-If everything worked correctly, you should be able to plug in your device, enable usb storage, and find a 'sensorvalues.txt' file that contains a bunch of readings from your photocell.  For a bonus challenge, try programming a stop button instead of using the for loop.
+If everything worked correctly, you should be able to plug in your device, enable USB storage, and find a 'sensorvalues.txt' file that contains a bunch of readings from your photocell.  For a bonus challenge, try programming a stop button instead of using the for loop.
+
+Continue to [C7 - Camera](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C7:-Camera).
