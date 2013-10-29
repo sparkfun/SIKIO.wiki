@@ -143,3 +143,5 @@ Finally, we need to detect when and where your finger touches the screen, so we 
 ```
 
 If everything is working correctly, you should have a touch-sensitive piezo piano application!  For an extra challenge, get the black keys working as well. Hint: use the values in the Notes tab, and you'll also have to grab the Y position of each touch event.
+
+Continue to [C4 - Servo](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C4:-Servo).
