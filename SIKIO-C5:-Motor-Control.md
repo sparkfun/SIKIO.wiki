@@ -115,3 +115,5 @@ Outside our `draw()` loop, we have an `onClickWidget()` method. This is where we
 ```
 
 Congratulations! You should have a motor that turns on for the number of seconds you enter into the text field.
+
+Continue to [C6 - Photoresistor](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C6:-Analog-In-&-Data-Logging).
