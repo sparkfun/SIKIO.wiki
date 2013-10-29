@@ -46,14 +46,11 @@ Next, we need to create an instance of our IOIOThread class (more on what this i
 IOIOThread thread1; //create a thread for our IOIO code
 ```
 
-We also have a few global variables:
+We set up a global variable for the status of the LED:
 
 ```java
     //boolean to turn the light on or off
     boolean lightOn = false;
-
-    //the size of our rectangle
-    int rectSize = 100;
 ```
 
 In our `setup()` method, we need to instantiate and start our IOIOThread that we created above:
@@ -68,28 +65,27 @@ In our `setup()` method, we need to instantiate and start our IOIOThread that we
 We also do some setup for how we want our Processing code to behave:
 
 ```java
-    smooth();  //make graphics smoother
-    noStroke(); //no outline on shapes
-    fill(0); //fill shapes with black
-    rectMode(CENTER);     //This sets all rectangles to draw from the center point
+    noStroke(); // no outline on shapes
+    fill(0); // fill shapes with black
+    rectMode(CENTER); // this sets all rectangles to draw from the center point
 ```
 
 Finally, in our `draw()` loop, we change the color of a rectangle, based on whether the onboard LED is on or off:
 
 ```java
     void draw() {
-      background(#FF9900);
-      rect(width/2, height/2, rectSize, rectSize);
+      background(255,0,0); // set background to red, format (R,G,B)
+      rect(width/2, height/2, 100, 100); //draw a 100x100 pixel rectangle in the center of the screen
 
 
-      //if light was on, turn it off and shrink the rectangle
+      // if the light is on, draw a black rectangle
       if (lightOn == true) {
-        fill(0);
+        fill(0); // draw black
       }
 
-      //if the light was off, turn it on, and make the rectangle bigger
+      // if the light is off, draw a white rectangle
       else if (lightOn == false) { 
-        fill(255);
+        fill(255); // draw white
       }
     }
 ```
@@ -115,7 +111,6 @@ Our thread starts with our class declaration and public variables:
       String id; //in case we want to name our thread
       int wait; //how often our thread should run
       DigitalOutput led;  //DigitalOutput type for the onboard led
-      int count; //if we wanted our thread to timeout, we could put a counter on it, I don't use it in this sketch
 ```
 
 Next, we have our constructor:
@@ -127,11 +122,10 @@ Next, we have our constructor:
       id = s;
       wait = w;
       running = false;
-      count = 0;
     }
 ```
 
-We have to implement a start() method, since all threads have to start somewhere. Heh.  Our version has a method to connect to the IOIO board, and a place for us to open the pins we want to use on our IOIO board.
+We have to implement a start() method, since all threads have to start somewhere. Our version has a method to connect to the IOIO board, and a place for us to open the pins we want to use on our IOIO board.
 
 ```java
     //override the start method
@@ -165,7 +159,6 @@ We also need to implement a run() method.  This is what happens when your thread
 
       //while our sketch is running, keep track of the lightOn boolean, and turn on or off the led accordingly
       while (running) {  
-        //count++;
 
         //again, we have to catch a bad connection exception
         try {
@@ -216,3 +209,5 @@ Finally, we have the IOIOConnect() method that we call in the start() method of 
       }
     }
 ```
+
+Congrats on working your way through the first Android application. Now you have a basic foundation from which to build the remaining applications in this kit.
