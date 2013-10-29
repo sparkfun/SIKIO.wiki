@@ -91,4 +91,5 @@ Down below, in our `draw()` loop, we need to draw two rectangle that change colo
 ```
 
 You should now be able to see two rectangles and some text on your screen after you load up your sketch.  Try turning the potentiometer and pushing the button and watch how the rectangles change color.  For a bonus, try making the colors in RGB instead of greyscale. 
- 
+
+Continue to [C3 - Buzzer](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C3:-PWM-Out).
