@@ -117,4 +117,4 @@ Finally, in our `run()` method, we try to write out to our LED pins based on the
 
 Now you should be able to control each pin of your LED with the push of a button!  Try turning on red and blue together to get a nice shade of purple. 
 
-The full example code is in the examples folder of this repo.
+Continue to [C2 - Button and Potentiometer](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C2:-Digital-In-&-Analog-In).
