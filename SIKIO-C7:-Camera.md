@@ -219,3 +219,5 @@ When the button is pressed, the savePic() method is called to save the image loc
 ```
 
 You should now have the ability to use a pushbutton (or any physical trigger) to take a picture from your device's camera and automatically save it to your Android device.  We used a pushbutton, you should also trigger a picture from any sensor. For example, you could create a sketch to take a picture whenever the light in a room turns on by measuring the input of a photoresistor. 
+
+If you would like to get this application working with Twitter, continue to [C8 - Camera+Twitter](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C8:-Camera-Twitter). Otherwise, congratulations on completing the standard SIKIO experiments. Enjoy your continued journey through the world of Android and electronics. Feel free to share your projects with SparkFun.
