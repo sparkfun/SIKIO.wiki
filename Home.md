@@ -21,7 +21,7 @@ If this is your first time here and you have a SIKIO sitting in front of you rea
   * [C7 - Camera](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C7:-Camera)
   * [C8 - Camera+Twitter](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C8:-Camera-Twitter)
 * [Troubleshooting](https://github.com/sparkfun/SIKIO/wiki/Troubleshooting)
-* [Using BT]() _Currently Not Supported_
+<!-- * [Using BT]() _Currently Not Supported_ -->
 * [Bill of Materials](https://github.com/sparkfun/SIKIO/wiki/BOM)
 * [Supported Devices](https://github.com/ytai/ioio/wiki/Supported-Devices)
 
