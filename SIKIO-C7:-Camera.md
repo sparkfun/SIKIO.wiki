@@ -145,6 +145,8 @@ This is a little more complex than we need to get into in depth - read the comme
     }
 ```
 
+**One important note:** Some newer cameras require a try/catch statement in order to get the camera preview working properly. There is a code chunk commented out in the `surfaceCreated(SurfaceHolder holder)` method. If you upload code to your phone and all you see is a white or blank screen, try uncommenting that code and uploading again.
+
 On to our main tab.  We need to add a bunch of import statements to get everything we need for the camera preview and file saving to work:
 
 ```java
