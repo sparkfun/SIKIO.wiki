@@ -132,7 +132,7 @@ On Linux:
 
 _/home/User/sketchbook_
 
-Download the SIKIO repository, locate the _libraries_ folder, and drop it into your _sketchbook_ location. 
+If you cannot find a folder in the places listed above, create one (called 'Processing'). Download the SIKIO repository, locate the _libraries_ folder, and drop it into your _sketchbook_ location. If you already have a _libraries_ folder in your Processing sketchbook, then just drop the 'IOIO' and 'ApWidgets' folders into your Processing libraries folder.
 
 * [SIKIO Libraries And Examples](https://github.com/sparkfun/SIKIO/archive/master.zip)
 
