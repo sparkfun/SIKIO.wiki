@@ -106,7 +106,48 @@ To start learning more about how the code works, head over the the [explanation 
 
 **Troubleshooting**
 
-If it fails installing, double check that your android device is in developer mode (step 3 for instructions). Also make sure your phone is set to allow installation of non-market apps. Go to Settings > Applications and check the box for 'Unknown Sources' which allows third party apps to be installed. 
+_USB Debugging_
 
-If the app fails to run properly when the IOIO is connected, try restarting the application.  Also, in Processing, go to Android -> Sketch Permissions and make sure the INTERNET permission is checked (needed to talk to the IOIO).
+If it fails installing, check that your USB debugging is turned on for your Android device.
+
+On most devices running Android 3.2 or older, you can find the option under Settings > Applications > Development.
+
+On Android 4.0 and newer, it's in Settings > Developer options.
+Note: On Android 4.2 and newer, Developer options is hidden by default. To make it available, go to Settings > About phone and tap Build number seven times. Return to the previous screen to find Developer options and turn on USB debugging.
+
+_Third Party Application Installation_
+
+Also make sure your phone is set to allow installation of non-market apps. Go to Settings > Applications and check the box for 'Unknown Sources' which allows third party apps to be installed.
+
+_Android Device Driver_
+
+Plug your Android device into your computer via a micro USB cable. 
+
+The first time you do this, as with any new USB device, you should see a notifications about driver installation when you plug your Android into your computer. (Sometimes more than one driver comes up. For example, my N1 shows up as two devices, 'Nexus One' and 'USB mass storage'. Most of the drivers will automatically install, like the mass storage device, however your Android device drivers might not be found (usually enumerates as the name of your Android).
+
+Go to your Device Manager via the control panel and see if your computer is recognizing your device. If not, use the Device Manager to point it to the driver found here:
+
+*[Your Android SDK install location]\Android\android-sdk\extras\google\usb_driver*
+
+For example, mine was found here:
+
+*C:\Program Files\Android\android-sdk\extras\google\usb_driver*
+
+Here is what my device manager looks like after the driver has installed on my N1:
+
+![device_manager](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/DV_installedi.jpg)
+
+Make sure the Android has enumerated and is shown as an Android ADB interface. 
+
+Note: On some newer Androids, you must connect your Android as a Camera (PTP) and not a Media device (MTP). This option is found in your notifications bar.
+
+If the default google driver fails. Search the internet with your phone make and model and look for the ADB drivers. An example search could be *Samsung Nexus S ADB USB drivers*. Once you find a suitable driver, install it and open up the Device Manager to verify if your phone is now recognized.
+
+_Permissions_
+
+Also, in Processing, go to Android -> Sketch Permissions and make sure the INTERNET permission is checked (needed to talk to the IOIO).
+
+_If all else Fails_
+
+If the app fails to run properly when the IOIO is connected, try restarting the application.
 
