@@ -1,12 +1,12 @@
-This tutorial will show you the pieces of software you must install in order to use your IOIO-OTG with Processing.
+This tutorial will guide you through the installation process in order to create Android applications with Processing that interact with your IOIO-OTG and other electronic hardware..
 
-There are a handful of programs you will need to install. There might be newer versions available but it is suggested to use the versions we refer to. The reason for this is that the Android SDK (software development kit) changes often and dependencies can be severed on other pieces of software (i.e. Processing). Therefore, this document will be updated occasionally based on a few different sources, mainly [this one](http://wiki.processing.org/w/Android) from processing.org. 
+There are a handful of programs you will need to install including the Android SDK, the Processing development environment, and the Java Development Kit. We have created bundles for Windows and Mac that include these programs to make this installation process as convenient as possible. There might be newer versions available then what is included in our download but it is suggested to use the versions we include. The reason for this is that the Android SDK (software development kit) changes often and dependencies can be severed on other pieces of software (i.e. Processing).
 
-Most of the installation can be applied across operating systems, although in certain areas I will explicitly define the instructions for each OS.
+We will provide installation instructions for both Windows (should work on XP/7/8) and Mac OSX.
 
 This process is known to work on Android phones running versions between 2.3.3 to 4.2.1. Here's a list of [verified devices](https://github.com/sparkfun/SIKIO/wiki/Verified-Android-Devices).
 
-The entire process will take about an hour and a half depending on your download/processor speed.
+The entire process can take up to an hour and a half, however it all depends on your download/processor speed.
 
 With out further adieu, let's get started.
 
