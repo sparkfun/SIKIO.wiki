@@ -22,10 +22,10 @@ Once the download is complete, unzip the bundle to any folder on your computer.
 
 ## Step 2 - Installing the Java Development Kit
 
-Windows:
+*Windows:*
 The bundle included the JDK installer (jdk-7u45-windows-i586.exe). Install the JDK with the included exe.
 
-Mac:
+*Mac:*
 The Mac OS includes the JDK by default so it does not need to be installed and a JDK installer was not included in the Mac bundle. If you want, you can check this by typing `javac -version` into your terminal window.
 
 
