@@ -34,6 +34,13 @@ Extract the Android SDK zip from the bundle. Place the Android folder wherever y
 
 For Windows, I placed my Android folder in the Program Files directory. Later, when we install Android mode in Processing, we will have to point to the android-sdk folder that resides within the Android folder.
 
+## Step 4 - Setting up the Processing Development Environment.
+
+Extract the Processing application from the zip file in the bundle. Place it where you please. Once again, remember where you placed it.
+
+Start the program with the processing.exe file within the directory for Windows or the processing.dmg file for Mac.
+
+Once the program is open, we will need to use its interface to install its Android mode.
 
 
 Scroll towards the bottom where it says _Use an Existing IDE_ and click that. A download block/link will show up. Click it to download the latest version of the Android SDK Tools. This includes the Android SDK Manager which allows for selecting and downloading the necessary tools for making Android applications.
