@@ -58,33 +58,20 @@ _C:\Program Files (x86)\Android\android-sdk_
 
 Your Processing window should now be in Android mode and you should see the Android label in the top right like above.
 
+## Step 5 - Installing the IOIO libraries
 
-Scroll towards the bottom where it says _Use an Existing IDE_ and click that. A download block/link will show up. Click it to download the latest version of the Android SDK Tools. This includes the Android SDK Manager which allows for selecting and downloading the necessary tools for making Android applications.
+Locate the Processing sketchbook folder named _Processing_. It should be found in one of these locations [you can also go to _File_ -> _Preferences_ in processing and see your sketchbook location]:
 
-Once downloaded, install it to your directory of choice, I used: 
+On Windows:
 
-_C:\Program Files\Android\android-sdk_
+_C:\[path to your home directories]\My Documents\Processing_
 
-It's necessary to have the Java Development Kit (or JDK) installed. When installing the Android SDK, it will check if you have it. If not, you can find it on [Oracle's website](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
+On Mac:
 
-Mac OSX comes with one, you can check by typing `javac -version` into your terminal window.
+_/Users/Username/Documents/Processing_
 
-<!-- Some of you might have a version of this already installed, however you must use JDK v1.6 (also called v6). You can find it on [Oracle's website](http://www.oracle.com/technetwork/java/javase/downloads/index.html). Alternatively, if you have Windows, here is a [direct download link](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/jdk-6u31-windows-i586.exe). -->
+If the folder doesn't exist, create it. Within this Processing sketchbook folder, create a folder called 'libraries' if it does not exist.
 
-## Step 2 - Configuring the Android SDK
+Open the SIKIO-master.zip included in the bundle and extract the 'ioio' and 'apwidgets' folders into the libraries folder. This will allow Processing to use code that can interact with the IOIO-OTG hardware.
 
-Once you have the Android SDK installed, open the Android SDK manager.
-
-![android-sdk](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/SDK_selections.jpg)
-
-Make sure you install the packages checked above. Or follow these instructions:
-
-* Within 'Tools', the 'Android SDK Tools' item should be installed. If it shows that the there is a new version available, download the new version. Also, you must have at least Rev.19.
-* Within 'Tools', check the boxes for latest versions of 'Android SDK Platform-tools' and 'Android SDK Build-tools'.
-* Within 'Android 2.3.3 (API 10)', select 'SDK Platform' and 'Google APIs'. You must select API 10 regardless what your Android runs.
-* Within 'Extras', select 'Google USB Driver' and 'Android Support Library'.
-
-You can have other items installed, just make sure you at least have the ones shown above. Processing only uses API level 10, so even if you have a newer device, the API level used will be 10.
-
-Also, the downloads can take some time depending on your internet connection. 
-
+You have to restart Processing before being able to use the libraries.
