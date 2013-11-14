@@ -2,7 +2,7 @@ This tutorial will guide you through the installation process in order to create
 
 There are a handful of programs you will need to install including the Android SDK, the Processing development environment, and the Java Development Kit. We have created bundles for Windows and Mac that include these programs to make this installation process as convenient as possible. There might be newer versions available then what is included in our download but it is suggested to use the versions we include. The reason for this is that the Android SDK (software development kit) changes often and dependencies can be severed on other pieces of software (i.e. Processing).
 
-We will provide installation instructions for both Windows (should work on XP/7/8) and Mac OSX.
+We will provide installation instructions for both Windows (XP/7/8) and Mac OSX.
 
 This process is known to work on Android phones running versions between 2.3.3 to 4.2.1. Here's a list of [verified devices](https://github.com/sparkfun/SIKIO/wiki/Verified-Android-Devices).
 
