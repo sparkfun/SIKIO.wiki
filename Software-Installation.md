@@ -28,6 +28,11 @@ The bundle included the JDK installer (jdk-7u45-windows-i586.exe). Install the J
 **Mac:**
 The Mac OS includes the JDK by default so it does not need to be installed and a JDK installer was not included in the Mac bundle. If you want, you can check this by typing `javac -version` into your terminal window.
 
+## Step 3 - Preparing the Android SDK
+
+Extract the Android SDK zip from the bundle. Place the Android folder wherever you want but make sure you remember it's location.
+
+For Windows, I placed my Android folder in the Program Files directory. Later, when we install Android mode in Processing, we will have to point to the android-sdk folder that resides within the Android folder.
 
 
 
