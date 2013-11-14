@@ -11,9 +11,25 @@ The entire process can take up to an hour and a half, however it all depends on 
 With out further adieu, let's get started.
 
 
-## Step 1 - Install the Android SDK (and Java if need be)
+## Step 1 - Download the Software Bundle
 
-* [Download and install the Android SDK](http://developer.android.com/sdk/index.html)
+* [Download for Windows]()
+* [Download for Mac OSX]()
+
+These downloads are rather large, so while you're waiting, feel free to check out the manual included the kit. You can use this time to download applications with QR codes and play with the circuits. Later once you have this software you're downloading installed, you can begin tinkering with the code.
+
+Once the download is complete, unzip the bundle to any folder on your computer.
+
+## Step 2 - Installing the Java Development Kit
+
+Windows:
+The bundle included the JDK installer (jdk-7u45-windows-i586.exe). Install the JDK with the included exe.
+
+Mac:
+The Mac OS includes the JDK by default so it does not need to be installed and a JDK installer was not included in the Mac bundle. If you want, you can check this by typing `javac -version` into your terminal window.
+
+
+
 
 Scroll towards the bottom where it says _Use an Existing IDE_ and click that. A download block/link will show up. Click it to download the latest version of the Android SDK Tools. This includes the Android SDK Manager which allows for selecting and downloading the necessary tools for making Android applications.
 
