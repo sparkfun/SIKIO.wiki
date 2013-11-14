@@ -62,12 +62,10 @@ Your Processing window should now be in Android mode and you should see the Andr
 
 Locate the Processing sketchbook folder named _Processing_. It should be found in one of these locations [you can also go to _File_ -> _Preferences_ in processing and see your sketchbook location]:
 
-On Windows:
-
+**Windows:**
 _C:\[path to your home directories]\My Documents\Processing_
 
-On Mac:
-
+**Mac:**
 _/Users/Username/Documents/Processing_
 
 If the folder doesn't exist, create it. Within this Processing sketchbook folder, create a folder called 'libraries' if it does not exist.
