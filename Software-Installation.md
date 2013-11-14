@@ -104,9 +104,9 @@ Congrats, you've completed the software install and have the quickstart code wor
 
 To start learning more about how the code works, head over the the [explanation of the quickstart code](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C0:-QuickStart).
 
-**Troubleshooting**
+#### Troubleshooting
 
-_USB Debugging_
+**USB Debugging**
 
 If it fails installing, check that your USB debugging is turned on for your Android device.
 
@@ -115,11 +115,11 @@ On most devices running Android 3.2 or older, you can find the option under Sett
 On Android 4.0 and newer, it's in Settings > Developer options.
 Note: On Android 4.2 and newer, Developer options is hidden by default. To make it available, go to Settings > About phone and tap Build number seven times. Return to the previous screen to find Developer options and turn on USB debugging.
 
-_Third Party Application Installation_
+**Third Party Application Installation**
 
 Also make sure your phone is set to allow installation of non-market apps. Go to Settings > Applications and check the box for 'Unknown Sources' which allows third party apps to be installed.
 
-_Android Device Driver_
+**Android Device Driver**
 
 Plug your Android device into your computer via a micro USB cable. 
 
@@ -143,11 +143,11 @@ Note: On some newer Androids, you must connect your Android as a Camera (PTP) an
 
 If the default google driver fails. Search the internet with your phone make and model and look for the ADB drivers. An example search could be *Samsung Nexus S ADB USB drivers*. Once you find a suitable driver, install it and open up the Device Manager to verify if your phone is now recognized.
 
-_Permissions_
+**Permissions**
 
 Also, in Processing, go to Android -> Sketch Permissions and make sure the INTERNET permission is checked (needed to talk to the IOIO).
 
-_If all else Fails_
+**If All Else Fails**
 
 If the app fails to run properly when the IOIO is connected, try restarting the application.
 
