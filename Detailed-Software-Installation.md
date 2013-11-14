@@ -1,12 +1,4 @@
-This tutorial will show you the pieces of software you must install in order to use your IOIO-OTG with Processing.
-
-There are a handful of programs you will need to install. There might be newer versions available but it is suggested to use the versions we refer to. The reason for this is that the Android SDK (software development kit) changes often and dependencies can be severed on other pieces of software (i.e. Processing). Therefore, this document will be updated occasionally based on a few different sources, mainly [this one](http://wiki.processing.org/w/Android) from processing.org. 
-
-Most of the installation can be applied across operating systems, although in certain areas I will explicitly define the instructions for each OS.
-
-This process is known to work on Android phones running versions between 2.3.3 to 4.2.1. Here's a list of [verified devices](https://github.com/sparkfun/SIKIO/wiki/Verified-Android-Devices).
-
-The entire process will take about an hour and a half depending on your download/processor speed.
+This tutorial will show you the how to install all the individual pieces of software you need to create Android applications in Processing that interact with the IOIO-OTG hardware without using our software install bundle. Installing it manual like this takes quite a bit more time and is easier to break so we still recommend the following the [easier install guide with the bundle](https://github.com/sparkfun/SIKIO/wiki/Software-Installation). However, if you really want to do each little part on your own, this guide will walk you through it.
 
 With out further adieu, let's get started.
 
