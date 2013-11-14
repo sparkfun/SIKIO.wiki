@@ -100,10 +100,13 @@ You should also now see the application pop up on your Android. It will just loo
 
 ![App running](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/C0-screen.jpg)
 
+Congrats, you've completed the software install and have the quickstart code working.
+
+To start learning more about how the code works, head over the the [explanation of the quickstart code](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C0:-QuickStart).
+
+**Troubleshooting**
+
 If it fails installing, double check that your android device is in developer mode (step 3 for instructions). Also make sure your phone is set to allow installation of non-market apps. Go to Settings > Applications and check the box for 'Unknown Sources' which allows third party apps to be installed. 
 
 If the app fails to run properly when the IOIO is connected, try restarting the application.  Also, in Processing, go to Android -> Sketch Permissions and make sure the INTERNET permission is checked (needed to talk to the IOIO).
 
-Congrats, you've completed the software install and have the quickstart code working.
-
-To start learning more about how the code works, head over the the [explanation of the quickstart code](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C0:-QuickStart).
