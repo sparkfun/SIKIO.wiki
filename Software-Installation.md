@@ -34,7 +34,7 @@ Extract the Android SDK zip from the bundle. Place the Android folder wherever y
 
 For Windows, I placed my Android folder in the Program Files directory. Later, when we install Android mode in Processing, we will have to point to the android-sdk folder that resides within the Android folder.
 
-## Step 4 - Setting up the Processing Development Environment.
+## Step 4 - Setting up the Processing Development Environment
 
 Extract the Processing application from the zip file in the bundle. Place it where you please. Once again, remember where you placed it.
 
@@ -72,12 +72,38 @@ If the folder doesn't exist, create it. Within this Processing sketchbook folder
 
 Open the SIKIO-master.zip included in the bundle and extract the 'ioio' and 'apwidgets' folders into the libraries folder. This will allow Processing to use code that can interact with the IOIO-OTG hardware.
 
-You have to restart Processing before being able to use the libraries.
-
-Here is what mine looks like after restarting:
+Here is what my libraries directory looks like afterward:
 
 ![libs](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/processing_libraries.JPG)
 
-Now, in processing, go to _Sketch_ -> _Import Library_ and you should see the IOIO library, apwidgets, and any others that are in your libraries folder.
+Before being able to use the libraries, you have to restart Processing.
+
+After restarting, go to _Sketch_ -> _Import Library_ and you should see the IOIO library, apwidgets, and any others that are in your libraries folder.
 
  ![Importing](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/importing_libraries.jpg)
+
+## Step 6 - Running Your First IOIO Project
+
+Open Processing and go to File -> Examples...
+
+![IOIO examples](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/examples_quickstart.jpg)
+
+This will open the menu above on the right. Under 'Contributed Libraries -> ioio', double click the first example (SIKIO_C0_quickstart).
+
+![Run on Device](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/run_quickstart_run.jpg)
+
+Now connect your phone via USB to the computer and click the play button in the top left to 'Run On Device'.  Processing will build the code and attempt to load the apk file to your android. Here is what it looks like when it works.
+
+![works](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/installing_c0_sketch.jpg)
+
+You should also now see the application pop up on your Android. It will just look like a black screen until your IOIO is connected. Connect the IOIO to your phone with the USB cable and it should start running. You will see a blinking rectangle on the screen and the IOIO's status LED will start blinking. Here is a screenshot of what you should see on your Android device:
+
+![App running](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/C0-screen.jpg)
+
+If it fails installing, double check that your android device is in developer mode (step 3 for instructions). Also make sure your phone is set to allow installation of non-market apps. Go to Settings > Applications and check the box for 'Unknown Sources' which allows third party apps to be installed. 
+
+If the app fails to run properly when the IOIO is connected, try restarting the application.  Also, in Processing, go to Android -> Sketch Permissions and make sure the INTERNET permission is checked (needed to talk to the IOIO).
+
+Congrats, you've completed the software install and have the quickstart code working.
+
+To start learning more about how the code works, head over the the [explanation of the quickstart code](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C0:-QuickStart).
