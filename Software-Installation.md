@@ -145,6 +145,10 @@ Note: On some newer Androids, you must connect your Android as a Camera (PTP) an
 
 If the default google driver fails. Search the internet with your phone make and model and look for the ADB drivers. An example search could be *Samsung Nexus S ADB USB drivers*. Once you find a suitable driver, install it and open up the Device Manager to verify if your phone is now recognized.
 
+**Processing finds the wrong SDK location**
+
+If Processing is not finding the SDK, or is finding a previously installed SDK (that may have the wrong properties), check [this forum](http://forum.processing.org/one/topic/android-problems.html) on the Processing site.
+
 **Permissions**
 
 Also, in Processing, go to Android -> Sketch Permissions and make sure the INTERNET permission is checked (needed to talk to the IOIO).
@@ -152,3 +156,5 @@ Also, in Processing, go to Android -> Sketch Permissions and make sure the INTER
 **If All Else Fails**
 
 If the app fails to run properly when the IOIO is connected, try restarting the application.
+
+Additionally, Processing has an [Android wiki page](http://wiki.processing.org/w/Android) that has a lot of helpful hints.
