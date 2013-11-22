@@ -86,7 +86,7 @@ After restarting, go to _Sketch_ -> _Import Library_ and you should see the IOIO
 
 **USB Debugging**
 
-If it fails installing, check that your USB debugging is turned on for your Android device.
+Check that your USB debugging is turned on for your Android device.
 
 On most devices running Android 3.2 or older, you can find the option under Settings > Applications > Development.
 
