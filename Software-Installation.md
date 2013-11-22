@@ -82,7 +82,22 @@ After restarting, go to _Sketch_ -> _Import Library_ and you should see the IOIO
 
  ![Importing](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/importing_libraries.jpg)
 
-## Step 6 - Running Your First IOIO Project
+## Step 6 - Preparing your Android Device
+
+**USB Debugging**
+
+If it fails installing, check that your USB debugging is turned on for your Android device.
+
+On most devices running Android 3.2 or older, you can find the option under Settings > Applications > Development.
+
+On Android 4.0 and newer, it's in Settings > Developer options.
+Note: On Android 4.2 and newer, Developer options is hidden by default. To make it available, go to Settings > About phone and tap Build number seven times. Return to the previous screen to find Developer options and turn on USB debugging.
+
+**Third Party Application Installation**
+
+Also make sure your phone is set to allow installation of non-market apps. Go to Settings > Applications and check the box for 'Unknown Sources' which allows third party apps to be installed.
+
+## Step 7 - Running Your First IOIO Project
 
 Open Processing and go to File -> Examples...
 
@@ -105,19 +120,6 @@ Congrats, you've completed the software install and have the quickstart code wor
 To start learning more about how the code works, head over the the [explanation of the quickstart code](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C0:-QuickStart).
 
 #### Troubleshooting
-
-**USB Debugging**
-
-If it fails installing, check that your USB debugging is turned on for your Android device.
-
-On most devices running Android 3.2 or older, you can find the option under Settings > Applications > Development.
-
-On Android 4.0 and newer, it's in Settings > Developer options.
-Note: On Android 4.2 and newer, Developer options is hidden by default. To make it available, go to Settings > About phone and tap Build number seven times. Return to the previous screen to find Developer options and turn on USB debugging.
-
-**Third Party Application Installation**
-
-Also make sure your phone is set to allow installation of non-market apps. Go to Settings > Applications and check the box for 'Unknown Sources' which allows third party apps to be installed.
 
 **Android Device Driver**
 
@@ -150,4 +152,3 @@ Also, in Processing, go to Android -> Sketch Permissions and make sure the INTER
 **If All Else Fails**
 
 If the app fails to run properly when the IOIO is connected, try restarting the application.
-
