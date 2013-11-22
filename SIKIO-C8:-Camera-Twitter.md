@@ -1,5 +1,5 @@
-# SIKIO C7: Pushbutton to Camera to Twitter
-## Congrats! You've made it to the last circuit in the SIKIO. This circuit will show you how to send a picture from your phone to twitter, all with the push of a (physical) button.
+# SIKIO C8: Pushbutton to Camera to Twitter
+## Congrats! You've made it past the last circuit in the SIKIO. This circuit will show you how to send a picture from your phone to twitter, all with the push of a (physical) button.
 
 Before any of this will work, you'll need to follow some steps to get proper OAuth credentials from Twitter as well as an API Key from Twitpic.  You'll also need to get the Twitter4j library for Android (http://twitter4j.org/en/index.html#introduction).
 
