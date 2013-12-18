@@ -1,8 +1,8 @@
-To proceed with the quickstart circuit you must successfully complete the [Software Installation Guide](https://github.com/a1ronzo/SIKIO/wiki/Software-Installation).
+To proceed with the quickstart circuit you must successfully complete the [Software Installation Guide](https://github.com/sparkfun/SIKIO/wiki/Software-Installation).
 
-The quickstart will go through the simplest example we could think of and we will try to be overly verbose. The next example projects will move more quickly and assume you already know all of this.
+The quickstart will go through the simplest example, the classic blink sketch. If all is working correctly, this example will blink the onboard LED on the IOIO board (no wiring required, though your IOIO board does need to be powered).
 
-If all is working correctly, this example will blink the onboard LED on the IOIO board (no wiring required, though your IOIO board does need to be powered).
+We will also explain the foundational knowledge you'll need for creating a sample Android application that interacts with electronics with the IOIO-OTG. The following projects will start introducing new hardware and Android concepts increasing in complexity as we go along.
 
 ## Circuit Diagram
 
