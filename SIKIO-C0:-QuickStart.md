@@ -38,7 +38,7 @@ Before any functions, we set up any global variables needed for the experiment, 
 
 While this global variable is declared in our main tab, it can also be used by our 'IOIO_Tab'. This is convenient as it allows the code that controls the screen and the code that controls the hardware to interact through the setting of these global variables as we will see. 
 
-In our `setup()` method, we need to instantiate and start our SikioManager. Without this, we cant use the 'ioioSetup()' and 'ioioLoop' methods (found in the IOIO_Tab) to interact with hardware.
+In our `setup()` method, we need to instantiate and start our SikioManager. Without this, we cant use the `ioioSetup()` and `ioioLoop` methods (found in the IOIO_Tab) to interact with hardware.
 
 ```java
   // This creates and manages our IOIO object which allows us to interact with the IOIO hardware.
