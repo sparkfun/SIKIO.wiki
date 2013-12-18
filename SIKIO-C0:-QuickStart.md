@@ -12,9 +12,11 @@ You do not need to build a circuit, you will be using the on-board LED. If you w
 
 All of our sketches in the SIKIO consist of two main tabs. One tab, which we'll call our 'Main' tab, contains our setup() and draw() functions, and code that affects the Processing-in-Android aspects of each circuit (what appears on your phone screen).  The other tab, called 'IOIO_Tab', will deal with all the functions that affect the IOIO board - connecting to the board, opening hardware pins, and Digital and Analog I/O.
 
-Before we get to writing code, we need to do some set up. 
+Before we get to the meat of the code, we need to walk through some set up. *Note* These wiki guides may not include the complete code, only the most relevant parts for you to pay attention to.  The complete code can be found in the examples folder in the code section.
 
-First, import the IOIO library into your sketch.  You should see something like:
+First, import the IOIO libraries into your sketch.  These allow you to interact with the IOIO hardware, in this case allowing you to interact with a digital pin attached to an onboard led.
+
+You should see something like at the top of your sketch:
 
 ```java
 import ioio.lib.spi.*;
@@ -26,54 +28,33 @@ import ioio.lib.impl.*;
 import sikio.*;
 import ioio.lib.android.accessory.*;
 import ioio.lib.api.exception.*;
-***
-
 ```
 
-At the top of your sketch.
-
-Next, go to the 'Android' menu, and select 'Sketch Permissions'.  You need to enable 'INTERNET' permissions for all of your IOIO sketches in order for the IOIO board to be able to communicate with your phone. Check the 'INTERNET' box and hit 'OK'. 
-
-How we can start adding code.  *Note* - this guide does not include the complete code, only the most relevant parts for you to pay attention to.  The complete code can be found in the examples folder in the code section.
-
-We need to set up a few things in our Main tab, below our import statements and above our setup function.
-
-First off, we need to create an instance of our IOIO object, which will act as our way of communicating with the functions in the IOIO library.
+Before any functions, we set up any global variables needed for the experiment, in this case, just one to hold the status of the LED:
 
 ```java
-IOIO ioio = IOIOFactory.create(); //create a IOIO instance
-```
-
-Next, we need to create an instance of our IOIOThread class (more on what this is down below).
-
-```java
-IOIOThread thread1; //create a thread for our IOIO code
-```
-
-We set up a global variable for the status of the LED:
-
-```java
-    //boolean to turn the light on or off
     boolean lightOn = false;
 ```
 
-In our `setup()` method, we need to instantiate and start our IOIOThread that we created above:
+While this global variable is declared in our main tab, it can also be used by our 'IOIO_Tab'. This is convenient as it allows the code that controls the screen and the code that controls the hardware to interact through the setting of these global variables as we will see. 
+
+In our `setup()` method, we need to instantiate and start our SikioManager. Without this, we cant use the 'ioioSetup()' and 'ioioLoop' methods (found in the IOIO_Tab) to interact with hardware.
 
 ```java
-    //instantiate our thread, with a thread id of 'thread1' and a wait time of 100 milliseconds
-    thread1 = new IOIOThread("thread1", 100);
-    //start our thread
-    thread1.start();
+  // This creates and manages our IOIO object which allows us to interact with the IOIO hardware.
+  new SikioManager(this).start();
 ```
 
-We also do some setup for how we want our Processing code to behave:
+We setup our drawing options so that we disable shape outlines and can place rectangles by their center coordinates. A lot more info about these functions and many other Processing drawing options can be found on their [reference page](http://processing.org/reference/). We also draw a red background.
 
 ```java
-    noStroke(); // no outline on shapes
-    fill(0); // fill shapes with black
-    rectMode(CENTER); // this sets all rectangles to draw from the center point
+  noStroke(); // Disables the outline around shapes
+  rectMode(CENTER); // Place rectangles by their center coordinates, (the default is the TL corner)
+  
+  background(255,0,0); // background will be red, format:(R,G,B) 0-255
 ```
 
+*****
 Finally, in our `draw()` loop, we change the color of a rectangle, based on whether the onboard LED is on or off:
 
 ```java
