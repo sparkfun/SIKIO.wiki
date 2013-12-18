@@ -10,20 +10,24 @@ You do not need to build a circuit, you will be using the on-board LED. If you w
 
 ## Code Walkthrough
 
-All of our sketches in the SIKIO consist of two main tabs. One tab, which we'll call our 'Main' tab, contains our setup() and draw() functions, and code that affects the Processing-in-Android aspects of each circuit (what appears on your phone screen).  The other tab, called 'IOIOThread', will deal with all the functions that affect the IOIO board - connecting to the board, opening hardware pins, and Digital and Analog I/O.
+All of our sketches in the SIKIO consist of two main tabs. One tab, which we'll call our 'Main' tab, contains our setup() and draw() functions, and code that affects the Processing-in-Android aspects of each circuit (what appears on your phone screen).  The other tab, called 'IOIO_Tab', will deal with all the functions that affect the IOIO board - connecting to the board, opening hardware pins, and Digital and Analog I/O.
 
 Before we get to writing code, we need to do some set up. 
 
 First, import the IOIO library into your sketch.  You should see something like:
 
 ```java
-    //Import IOIO library - this is from the link in the install section of your SIKIO guide
-    import ioio.lib.util.android.*;
-    import ioio.lib.spi.*;
-    import ioio.lib.util.*;
-    import ioio.lib.impl.*;
-    import ioio.lib.api.*;
-    import ioio.lib.api.exception.*;
+import ioio.lib.spi.*;
+import ioio.lib.api.*;
+import ioio.lib.util.*;
+import ioio.lib.util.android.*;
+import ioio.lib.android.bluetooth.*;
+import ioio.lib.impl.*;
+import sikio.*;
+import ioio.lib.android.accessory.*;
+import ioio.lib.api.exception.*;
+***
+
 ```
 
 At the top of your sketch.
