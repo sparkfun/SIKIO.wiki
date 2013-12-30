@@ -99,114 +99,31 @@ void ioioSetup(IOIO ioio) throws ConnectionLostException
 }
 ```
 
-
-Our thread starts with our class declaration and public variables:
-
-```java
-    class IOIOThread extends Thread {
-
-      boolean running;  //is our thread running?
-      String id; //in case we want to name our thread
-      int wait; //how often our thread should run
-      DigitalOutput led;  //DigitalOutput type for the onboard led
-```
-
-Next, we have our constructor:
+Next up is our `ioioLoop()` function which will run continuously as long as the application keeps running on the Android. In this example, we turn the onboard led on and off by using the `led.write()` command. We then change the lightOn status variable and use `Thread.sleep()` to prevent `ioioLoop` from running again for the specified time. Meanwhile, if you look back at our `draw()` loop in the other tab, you'll notice that the updated lightOn status variable will be used to determine whether to draw a white or black rectangle on your Android's screen.
 
 ```java
-    //our constructor
-    IOIOThread(String s, int w) {
-
-      id = s;
-      wait = w;
-      running = false;
-    }
+void ioioLoop(IOIO ioio) throws ConnectionLostException
+{
+  // Try/catch block necessary for using Thread.sleep function
+  try 
+  {
+    led.write(lightOn); // Turn the LED on or off
+    lightOn = !lightOn; // Change the lightOn from true to false or vice versa
+    Thread.sleep(500); // Don't call this loop again for 500 milliseconds
+  }
+  // The catch block can be used to find out more information about an error
+  // In this case it's unused but needs to be present since the sleep function can result in this type of error
+  catch (InterruptedException e) 
+  {
+  }
+}
 ```
 
-We have to implement a start() method, since all threads have to start somewhere. Our version has a method to connect to the IOIO board, and a place for us to open the pins we want to use on our IOIO board.
+You might also notice something you haven't seen before if you're not too familiar with Java, and that is `try` and `catch`. Essentially telling the device to run the code within the try block's brackets, and if for some reason it fails due to an `InterruptedException`, run the code within the catch block. In this case, there is not any code within the catch block, but we could use it to report the error message or the status of our variables for debugging the problem. 
 
-```java
-    //override the start method
-    void start() {
-      running = true; //set our running variable to true
+However for the most part, don't worry too much about understanding the details the try/catch for now, just realize that in order to use the `Thread.sleep()` method, you need to use the try/catch the way we did. We actually use this method in all of our examples because for our purposes, the fastest we need to recall `ioioLoop()` is about once every tenth of a second.
 
-      //try connecting to the IOIO board, handle the case where we cannot or the connection is lost
-      try {
-        IOIOConnect();  //this function is down below and not part of the IOIO library
-      } 
-      catch (ConnectionLostException e) {
-      }
-
-      //try setting our led pin to the onboard led, which has a constant 'LED_PIN' associated with it
-      try {
-        led = ioio.openDigitalOutput(IOIO.LED_PIN);
-      } 
-      catch (ConnectionLostException e) {
-      }
-
-      //don't forget this
-      super.start();
-    }
-```
-
-We also need to implement a run() method.  This is what happens when your thread is running.  The quickStart sketch just turns the on-board LED on and off.
-
-```java
-      //start automatically calls run for you
-      void run() {
-
-      //while our sketch is running, keep track of the lightOn boolean, and turn on or off the led accordingly
-      while (running) {  
-
-        //again, we have to catch a bad connection exception
-        try {
-          led.write(false); //in the world of the IOIO board, false turns the LED on, true turns it off
-          lightOn = true; //change our boolean that we use in the main thread 
-          try {
-            sleep(500); //wait for half a second
-          } 
-          catch (Exception e) {
-          }
-        
-          led.write(true); //the off stage of the blink
-          lightOn = false;
-
-          try {
-            sleep(500); //wait for half a second
-          } 
-          catch (Exception e) {
-          }
-        } 
-        catch (ConnectionLostException e) {
-        }
-      }
-    }  
-```
-
-Although it's not strictly necessary, we include a quit() method to our thread.
-
-```java
-    //often we may want to quit or stop or thread, so I include this here but I'm not using it in this sketch 
-    void quit() {
-      running = false;
-      ioio.disconnect();
-      interrupt();
-    }
-```
-
-Finally, we have the IOIOConnect() method that we call in the start() method of our thread, which tries to connect to the IOIO board.
-
-```java
-    //a simple little method to try connecting to the IOIO board
-    void IOIOConnect() throws ConnectionLostException {
-
-      try {
-        ioio.waitForConnect();
-      }
-      catch (IncompatibilityException e) {
-      }
-    }
-```
+At this point, feel free to play with the code. Try to draw different color and sizes of rectangles or even other shapes. Try changing how fast the LED blinks or whatever you'd like to experiment with.
 
 Congrats on working your way through the first Android application. Now you have a basic foundation from which to build the remaining applications in this kit.
 
