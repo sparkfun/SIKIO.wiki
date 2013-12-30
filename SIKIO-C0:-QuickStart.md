@@ -71,24 +71,25 @@ void draw()
     fill(0); // Changes the fill color of future shapes we draw to black
   }
   
-  //The values of the horizontal and verticle resolutions of your display are found in the width
-  //and height variables. Be sure to scale your objects as a ratio of width and height, so that 
-  //if you use another size display, your objects won't be outside of the viewable area.    
   rect(width/2, height/2, 100, 100); // Draw a 100x100 pixel rectangle in the center of the screen
 }
 ```
 
-## The IOIOThread Class
+## The IOIO Tab
 
-In order for us to draw stuff to the screen AND communicate with our IOIO board, we need something called a 'thread'.  Think of it as a separate, but related, process to our main sketch.  
+In order for us to draw stuff to the screen AND communicate with our IOIO board, we need to utilize the functions `ioioSetup()` and `ioioLoop` which allow us to interact with a IOIO object that was created by our SikioManager in our previous `setup()` function.  Think of this extra setup and loop as a separate, but related, process to our main sketch.
 
-There's a great introduction to using threads in Processing by Dan Shiffman located here: [http://wiki.processing.org/w/Threading](http://wiki.processing.org/w/Threading), and much of the code we use for our thread is based off of his examples (Thanks Dan!).
+We put our IOIO related code in a different tab (IOIO_Tab) from our main sketch as it helps the clarity and readability of the code.  You can create a new tab by clicking on the arrow icon at the top right of the sketch window in Processing.
 
-For the circuits in the SIKIO, we use a thread that has a few things specific to working with the IOIO board, so we call our thread a IOIOThread. We put our IOIOThread in a different tab from our main sketch as it helps the clarity and readability of the code.  You can create a new tab by clicking on the arrow icon at the top right of the sketch window in Processing.
+For our IOIO related code, we first declare a necessary global variable that gives us the ability to output a high or low voltage to a particular pin. In this case, the pin that's attached to the onboard led.
 
-The IOIOThread class 'extends' the normal Java thread class, meaning it borrows and extends the capabilities of the Thread class.  As such, it implements the start() and run() methods of it's parent class. 
+```java
+DigitalOutput led;  // DigitalOutput type for the onboard led
+```
 
-The IOIOThread changes slightly from circuit to circuit, as we need to call on different capabilities of the IOIO board (digital i/o, analog i/o, pwm, etc.), but the basic structure is the same.
+Keep in mind, the global variables (and their use) will change in our various examples based on the needs of the hardware we are interacting with. We will need to call on different capabilities of the IOIO board (digital i/o, analog i/o, pwm, etc.), but the basic structure is the same.
+
+
 
 Our thread starts with our class declaration and public variables:
 
