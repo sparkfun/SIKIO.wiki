@@ -58,21 +58,24 @@ We setup our drawing options so that we disable shape outlines and can place rec
 Finally, in our `draw()` loop, we change the color of a rectangle, based on whether the onboard LED is on or off:
 
 ```java
-    void draw() {
-      background(255,0,0); // set background to red, format (R,G,B)
-      rect(width/2, height/2, 100, 100); //draw a 100x100 pixel rectangle in the center of the screen
-
-
-      // if the light is on, draw a black rectangle
-      if (lightOn == true) {
-        fill(0); // draw black
-      }
-
-      // if the light is off, draw a white rectangle
-      else if (lightOn == false) { 
-        fill(255); // draw white
-      }
-    }
+void draw() 
+{
+  //If LED is ON, draw a white rectangle.
+  if (lightOn == true) 
+  {
+    fill(255); // Changes the fill color of future shapes we draw to white
+  }
+  //If LED is OFF, draw a black rectangle.
+  else if (lightOn == false) 
+  { 
+    fill(0); // Changes the fill color of future shapes we draw to black
+  }
+  
+  //The values of the horizontal and verticle resolutions of your display are found in the width
+  //and height variables. Be sure to scale your objects as a ratio of width and height, so that 
+  //if you use another size display, your objects won't be outside of the viewable area.    
+  rect(width/2, height/2, 100, 100); // Draw a 100x100 pixel rectangle in the center of the screen
+}
 ```
 
 ## The IOIOThread Class
