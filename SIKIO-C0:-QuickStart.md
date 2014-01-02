@@ -89,7 +89,7 @@ DigitalOutput led;  // DigitalOutput type for the onboard led
 
 Keep in mind, the global variables (and their use) will change in our various examples based on the needs of the hardware we are interacting with. We will need to call on different capabilities of the IOIO board (digital i/o, analog i/o, pwm, etc.), but the basic structure is the same.
 
-Now, we dive into our `ioioSetup()' function. It runs once at the beginning of the program and in this case is used to tell the IOIO that we are going to use the onboard led pin, `IOIO.LED_PIN`, and configure it as a digital output.
+Now, we dive into our `ioioSetup()` function. It runs once at the beginning of the program and in this case is used to tell the IOIO that we are going to use the onboard led pin, `IOIO.LED_PIN`, and configure it as a digital output.
 
 ```java
 void ioioSetup(IOIO ioio) throws ConnectionLostException
