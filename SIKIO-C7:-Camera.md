@@ -184,53 +184,70 @@ Camera cam;
 In our `setup()` method, we create the widget container which holds the button for taking pictures:
 
 ```java
-  //create new container for widgets
+  // Create new container for the button
   widgetContainer = new APWidgetContainer(this); 
 
-  //create new button from x- and y-pos. and label. size determined by text content
-  tweet = new APButton(10, 10, "Take Pic"); 
+  // Create new button at x and y pos with label. Size determined by text content
+  photoButton = new APButton(10, 10, "Take Pic"); 
 
-  //place buttons in container
-  widgetContainer.addWidget(tweet);
+  // Place buttons in container
+  widgetContainer.addWidget(photoButton);
 ```
 
-In this sketch (after our `setup()` method) we're going to make use of the `onResume()` method of Android to start up our cameraSurfaceView class and set the orientation of our app.
+In this sketch (after our `setup()` method) we're going to make use of the `onResume()` method of Android to start up our cameraSurfaceView class needed for getting access to the camera and displaying it on screen.
 
 ```java
-    void onResume() {
-      super.onResume();
-      println("onResume()!");
-      // Set orientation here, before Processing really starts, or it can get angry:
-      orientation(LANDSCAPE);
-
-      // Create our 'CameraSurfaceView' object that works the magic:
-      gCamSurfView = new CameraSurfaceView(this.getApplicationContext());
-    }
+void onResume() 
+{
+  super.onResume();
+  
+  // Create our 'CameraSurfaceView' object that works the magic:
+  gCamSurfView = new CameraSurfaceView(this.getApplicationContext());
+}
 ```
 
 In our `draw()` loop, all we need to do is listen for our button - if it gets pressed, then start the process of saving it and sending it to twitter.
 
 ```java
-    void draw() {
+void draw() 
+{
+  // If our physical button gets pressed, save the image
+  if (buttonVal == false) 
+  {
+    savePic();
+  }
+}
 
-      //if our physical button gets pressed, save the image
-      if (thread1.buttonVal == false) {
-        savePic();
-      }
-    }
 ```
 
 When the button is pressed, the savePic() method is called to save the image locally to our Android device.  
 
 ```java
-    //save image function - saves the current gBuffer to our local storage and passes the filepath url to our upload function
-    public void savePic() {
-      File root = Environment.getExternalStorageDirectory();
-      File photo = new File(root, "image.jpg");
-      gBuffer.save(root+"/image.jpg"); 
-    }
+// Save image function - saves the current gBuffer to our local storage
+public void savePic() 
+{
+  // Create a Sikio folder if it's not present
+  File folder = new File("/sdcard/Sikio/");
+  folder.mkdirs();
+  
+  // Delete old image if present
+  File photo = new File("/sdcard/Sikio/image.jpg");
+  photo.delete();
+
+  // Get the SD card's root directory
+  String root = Environment.getExternalStorageDirectory().getPath();
+
+  // Save the image to the Sikio folder
+  gBuffer.save(root + "/Sikio/image.jpg");
+  
+  // Update the Android's file system so that the file will be shown 
+  // when the Android is plugged back into the computer (without restarting the device)
+  sendBroadcast(new Intent(Intent.ACTION_MEDIA_MOUNTED, Uri.parse("file://" + root + "/Sikio/")));
+}
 ```
 
-You should now have the ability to use a pushbutton (or any physical trigger) to take a picture from your device's camera and automatically save it to your Android device.  We used a pushbutton, you should also trigger a picture from any sensor. For example, you could create a sketch to take a picture whenever the light in a room turns on by measuring the input of a photoresistor. 
+You should now have the ability to use a pushbutton (or any physical trigger) and onscreen button to take a picture from your device's camera and automatically save it to your Android device.  We used a pushbutton, but you could also trigger a picture from any sensor. For example, you could create a sketch to take a picture whenever the light in a room turns on by measuring the input of a photoresistor. 
 
-If you would like to get this application working with Twitter, continue to [C8 - Camera+Twitter](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C8:-Camera-Twitter). Otherwise, congratulations on completing the standard SIKIO experiments. Enjoy your continued journey through the world of Android and electronics. Feel free to share your projects with SparkFun.
+If you would like to get this application working with Twitter, continue to [C8 - Camera+Twitter](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C8:-Camera-Twitter). 
+
+Otherwise, congratulations on completing the standard SIKIO experiments! Enjoy your continued journey through the world of Android and electronics. Feel free to share your projects with SparkFun.
