@@ -1,4 +1,5 @@
-# SIKIO C7: Pushbutton to Camera
+In this circuit, we take a photograph with your Android's camera when an external button or on screen button is pressed. A Sikio folder is created in the root directory (if it doesn't already exist from C6) of the SD card and the image is saved to a file called image.jpg in that folder.
+  
 
 ##Circuit Diagram
 
