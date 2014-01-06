@@ -52,42 +52,58 @@ Inside our `setup` function, we'll instantiate our widget container and buttons:
 Down below our `setup()`and `draw()` methods, we're going to create a listener that lets us know when any of our buttons have been pressed.
 
 ```java
-      //onClickWidget is called when a widget is clicked/touched
-      void onClickWidget(APWidget widget) {
+//onClickWidget is called when a widget (button in this case) is clicked/touched
+void onClickWidget(APWidget widget) {
 
-      //each button toggles the boolean associated with that button's led color
-      //in the ioio thread, we switch the LED on or off based on the status of that boolean
-  
-      if (widget == redButton) { 
-          redOn = !redOn;
+  // Check if the red button was pressed
+  if (widget == redButton) 
+    { 
+      redOn = !redOn;
+      if (redOn == true) 
+      { 
+        redVal = 255;
       }
-  
-      if(widget == greenButton) {
-        greenOn = !greenOn; 
-      }
-  
-      if(widget == blueButton) {
-        blueOn = !blueOn;
+      if (redOn == false) 
+      { 
+        redVal = 0;
       }
     }
 ```
 
-That's it for our main sketch tab - now we need to make some changes in our IOIOThread tab (the IOIOThread is explained more fully on the C0 - Quickstart circuit wiki page).
+When a button is pressed, we first check to see which one it is. We'll use red (code above) as the example. If the button is pressed, it changes status from off to on or vice versa depending on it's current status. If the red LED is turned on, we set `redVal` to 255 so that when we draw the background later, it will have a full red component. If the red LED is turned off, the variable will be set to 0 and the background won't have a red component.
+
+We make the same checks for the green and blue buttons, then based on our new values, we set the background color of the Android device's screen with the following line:
+
+```java
+background(redVal, greenVal, blueVal);
+```
+
+In the `draw()` loop, we simply display the values above that are being used for the background:
+
+```java
+void draw() 
+{
+  text(redVal, 10, 150);
+  text(greenVal, 70, 150);
+  text(blueVal, 150, 150);
+}
+```
+
+That's it for our main sketch tab - now we need to make some changes in our IOIO tab (the basics of the IOIO tab are more fully explained on the C0 - Quickstart circuit wiki page).
 
 Since we're now dealing with Digital Output (our LED), we'll need to define 3 digital output pins, one each for the red, green, and blue leads of our LED.
 
-`DigitalOutput redLed, greenLed, blueLed; //define our digitalOuts`
+`DigitalOutput redLed, greenLed, blueLed;`
 
-We also need to tell our program what pin numbers we want to use:
+We also need to tell our program what pin numbers of the IOIO-OTG that we want to use:
 
 ```java
-     //what pin numbers we want to use
-     int redPin = 4;
-     int greenPin = 5;
-     int bluePin = 6;
+     int redPin = 3;
+     int greenPin = 2;
+     int bluePin = 1;
 ```
 
-Next, in our `start()` method, we need to establish a connection to our pins.  We surround this with a try /catch block in case we can't connect successfully to our IOIO board.
+Next, in our `ioioSetup()` method, we need to establish a connection to our pins.  We surround this with a try /catch block in case we can't connect successfully to our IOIO board.
 
 ```java
      try {      
