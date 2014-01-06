@@ -37,11 +37,20 @@ Our first step is to check whether we can access and write to the external stora
 String storageAvailable, storageWritable, logStatus;
 ```
 
-Inside our `setup()` method, we need to call our `checkStorage()` method, which will let us know if we've got the proper access to create and write to a text file on our device.
+Inside our `setup()` method, we need to call our `checkStorage()` method, which will let us know if we've got the proper access to create and write to a text file on our device. We also create our "log" button and set `logStatus` to "ready".
+
 
 ```java
-    //Method that checks whether local storage is accessible and writable
-    checkStorage();
+  //Method that checks whether local storage is accessible and writable
+  checkStorage();
+  
+  // Create a our widget container and place our log button.
+  widgetContainer = new APWidgetContainer(this);
+  logButton = new APButton(10, 150, "Log Data");
+  widgetContainer.addWidget(logButton);
+  
+  logStatus = "ready"; // Log status is in ready state until button is pressed, purely for display.
+
 ```
 
 Down below, after our `draw()` loop, we have the actual code for the `checkStorage()` method. This function checks to see if the removable storage is available and if we can write to it.
