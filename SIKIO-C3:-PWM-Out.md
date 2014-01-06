@@ -139,4 +139,4 @@ public boolean surfaceTouchEvent(MotionEvent event) {
 
 If everything is working correctly, you should have a touch-sensitive piezo piano application!  For an extra challenge, get the black keys working as well. Hint: you'll also have to grab the Y position of each touch event.
 
-Continue to [C4 - Servo](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C4:-Servo).
+Continue to [C4 - Servo](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C4:-Servo-Motor-Control).
