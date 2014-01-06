@@ -2,7 +2,7 @@
 
 ## This circuit shows how to read in digital and analog inputs from your IOIO board into your Processing for Android application.  
 
-This is the second circuit in the SIKIO - you will be reading input from both a digital pushbutton and an analog potentiometer, and using that input to change the color of two rectangles on the screen of your phone. Remember to enable the 'INTERNET' permission under 'sketch permissions' in the Android menu.
+This is the second circuit in the SIKIO - you will be reading input from both a digital pushbutton and an analog potentiometer, and using that input to change the color of two rectangles on the screen of your phone. 
 
 
 ##Circuit Diagram
@@ -14,15 +14,20 @@ This is the second circuit in the SIKIO - you will be reading input from both a 
 
 This code is fairly similar to C1, so we'll only highlight the important differences.
 
-Let's start with our IOIOThread class. At the top of our class, we're going to have to add variables for our pushbutton (DigitalInput) and potentiometer (AnalogInput), as well as the pin numbers we're using for them on the IOIO board.  We also need variables to keep track of the values that we're getting from them:
+Let's start with our hardware/IOIO tab. At the top of the tab, we're going to have to add variables for our pushbutton (DigitalInput) and potentiometer (AnalogInput), as well as the pin numbers we're using for them on the IOIO board.  We also need variables to keep track of the values that we're getting from them:
 
 ```java
-    DigitalInput button; //our button is a DigitalInput
-    AnalogInput pot; //our potentiometer is an AnalogInput
-    int buttonPin = 4; //pin for our button
-    int potPin = 40; // pin for our potentiometer
-    float potVal; //our analog values range from 0 to 1
-    boolean buttonVal; //digital in is either 0 OR 1 (true or false)
+// Declare the IO pins for the button and potentiometer.
+DigitalInput button; // Our button is a DigitalInput
+AnalogInput pot; // Our potentiometer is an AnalogInput
+
+// Variables to store pin numbers
+int buttonPin = 7;
+int potPin = 40;
+
+// Variables to store analog and digital values
+float potVal; // Our analog values range between 0 and 1
+boolean buttonVal; // Digital is either 0 OR 1 (true or false)
 ```
 
 In our `start()` method, we'll try opening our input pins:
