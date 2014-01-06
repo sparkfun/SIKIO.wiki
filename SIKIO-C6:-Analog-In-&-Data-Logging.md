@@ -80,30 +80,20 @@ public void checkStorage() {
 }
 ```
 
-In our `draw()` loop, we're going to display the results of our `checkStorage()` method, display a button to start recording values, and draw a line that moves and corresponds to the values we're getting from our photocell.  We've also got another String that will display the status of our data logging.
+In our `draw()` loop, we're going to display a graph corresponding to the current photocell reading, display a button that triggers the recording of sensor values, and display text that corresponds to the values we're getting from our photocell as well as our logging status.
 
 ```java
-    void draw() {
+  background(0); // Clear background.
+  
+  // Draw a verticle bar graph to show sensor reading.
+  stroke(255, 0, 0); // Set line color to red.
+  strokeWeight(30); // Set width of line in pixels.
+  // Now draw a line that corresponds to our current sensor reading.
+  line(width/2, height, width/2, height - (photoVal * 1000));
 
-      background(#000000);
-
-      stroke(255);
-      //draw a line that corresponds to our current sensor reading
-      line(xPos, height, xPos, height - (thread1.photoVal * 1000));
-
-      //if the line goes off the screen, start over
-      if (xPos >= width) {
-        xPos = 0;
-      }
-      else {
-        xPos++;
-      }
-
-
-      text("Accessible: " + s1, 10, 50);
-      text("Writable: " + s2, 10, 100);
-      text("Status: " + s3, 10, 150);
-    }
+  // Print the photocell sensor input as well as SD card logging status.
+  text("Analog Value: " + photoVal, 10, 50);
+  text("Log Status: " + logStatus, 10, 100);
 ```
 
 We're using an APWidgets button to control the start of our data logging, so all the action is in our `onClickWidget()` function. Basically, when the button is pressed, we get the root directory of our device, open up a file on it, write our sensor values to it, and close the file when we're done.
