@@ -8,27 +8,27 @@ In this circuit we'll be reading in values from a photocell, and saving the valu
 
 ## Code Walkthrough
 
-Let's start with our IOIOThread.  As before, we need to set up variables for type of pin, the pin number, and the value coming in.
+Let's start with our IOIO tab.  As before, we need to set up variables for type of pin, the pin number, and the value coming in.
 
 ```java
-    AnalogInput photo; //our photocell is an AnalogInput
-    int photoPin = 40; // pin for our potentiometer
-    float photoVal; //our analog values range from 0 to 1
+  AnalogInput photo; // Our photocell is an AnalogInput
+  int photoPin = 39; // The pin for our potentiometer
+  float photoVal; // Input analog values ranging from 0 to 1
 ```
 
-In our `start()` method, we need to open our Pin:
+In our `ioioSetup()` method, we need to open our Pin:
 
 ```java
    photo = ioio.openAnalogInput(photoPin);
 ```
 
-And in our `run()` method, we need to read in the value from the photocell:
+And in our `ioioLoop()` method, we need to read in the value from the photocell into our `photoVal` variable:
 
 ```java
    photoVal = photo.read();
 ```
 
-Back in our main tab, our main job is to take the value we're getting from our photocell and write the values to text file stored locally on our phone.  You can retrive the text file by plugging your phone in to your computer and enabling USB storage.  The file should be in the root folder called "sensorValues.txt".
+Back in our main tab, our primary job is to take the value we're getting from our photocell and write the values to text file stored locally on our phone.  You can retreive the text file by plugging your phone in to your computer and enabling USB storage.  The file should be in the root folder called "sensorValues.txt".
 
 Our first step is to check whether we can access and write to the external storage on our Android device.  We're going to need some String variables to display two boolean variables that display the results of a `checkStorage()` method.  These go at the top of your main tab, above the `setup()` method.
 
