@@ -1,8 +1,6 @@
-# SIKIO C4: Servo Motor Control (Pulse Width Modulation)
+This circuit shows how to control the rotation of a servo motor based on touch events on your Android phone.
 
-##This circuit shows how to control the rotation of a servo motor based on touch events on your Android phone.
-
-This is the fourth circuit in the SIKIO - you will be reading in touch events in the form of Processing's mouse position functions, and adjusting the rotation of a servo motor (using Pulse Width Modulation output) based on the screen position of these events. Motors!
+This is the fourth circuit in the SIKIO - you will be reading in touch events in the form of Processing's mouse position functions, and adjusting the rotation of a servo motor (using Pulse Width Modulation output) based on the screen position of these events. Motors, something that moves!
 
 ##Circuit Diagram
 
@@ -10,7 +8,7 @@ This is the fourth circuit in the SIKIO - you will be reading in touch events in
 
 ##Code Walkthrough
 
-Let's start with the changes to our IOIOThread class. We're dealing with a servo motor, which is controlled through Pulse Width Modulation (PWM), and since we want to send a position to the motor (not receive anything) it's going to be a PWM Output. Let's add a PWMOutput variable to the top of our IOIOThread class along with the pin we're going to hook it to:
+Let's start with the changes to our IOIO tab. We're dealing with a servo motor, which is controlled through Pulse Width Modulation (PWM), and since we want to send a position to the motor (not receive anything) it's going to be a PWM Output. Let's add a PWMOutput variable to the top of our IOIOThread class along with the pin we're going to hook it to:
 
 ```java
     PwmOutput servo;  // Declaring Servo PWM output on the IOIO
