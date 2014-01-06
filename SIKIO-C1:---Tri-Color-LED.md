@@ -129,4 +129,4 @@ Once again, we need the try/catch loop so that we can tell the `ioioLoop()` to o
 
 Now you should be able to control each pin of your LED with the push of a button!  Try turning on red and blue together to get a nice shade of purple. 
 
-Continue to [C2 - Button and Potentiometer](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C2:-Digital-In-&-Analog-In).
+Continue to [C2 - Button and Potentiometer](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C2:-Digital-&-Analog-Input).
