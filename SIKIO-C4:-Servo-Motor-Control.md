@@ -1,4 +1,4 @@
-This circuit shows how to control the rotation of a servo motor based on touch events on your Android phone.
+This circuit shows how to control the rotation of a servo motor based on touch events on your Android device.
 
 This is the fourth circuit in the SIKIO - you will be reading in touch events in the form of Processing's mouse position functions, and adjusting the rotation of a servo motor (using Pulse Width Modulation output) based on the screen position of these events. Motors, something that moves!
 
@@ -8,45 +8,26 @@ This is the fourth circuit in the SIKIO - you will be reading in touch events in
 
 ##Code Walkthrough
 
-Let's start with the changes to our IOIO tab. We're dealing with a servo motor, which is controlled through Pulse Width Modulation (PWM), and since we want to send a position to the motor (not receive anything) it's going to be a PWM Output. Let's add a PWMOutput variable to the top of our IOIOThread class along with the pin we're going to hook it to:
+Let's start with the changes to our IOIO tab. We're dealing with a servo motor, which is controlled through Pulse Width Modulation (PWM), and since we want to send a position to the motor (not receive anything) it's going to be a PWM Output. Let's add a PWMOutput variable to the top of our IOIO tab along with the pin we're going to hook it to:
 
 ```java
-    PwmOutput servo;  // Declaring Servo PWM output on the IOIO
-    int servoPin = 5; // Pin for the Servo PWM signal
+PwmOutput servo;  // Declaring Servo PWM output on the IOIO
+int servoPin = 5; // Pin for the Servo PWM signal
 ```
 
-Next, at the bottom of our `start()` method, we'll try opening the servo pin and setting the initial duty cycle, which determines the rate at which the voltage pulses high and low (to simulate analog output).
+Next, within our `ioioSetup()` method, we'll open the servo pin and set the initial duty cycle, which determines the rate at which the voltage pulses high and low. The initial duty cycle is set in the main tab using the variable `servo_duty`.
 
 ```java
-    // Initialize PWM pin for Servo and set initial duty cycle
-    try {
-      servo = ioio.openPwmOutput(servoPin, 50); // Pin 5, 50Hz (period = 20ms)
-      servo.setDutyCycle(servo_duty);
-    } 
-    catch (ConnectionLostException e) {
-    }
+  // Initialize PWM pin for Servo and set initial duty cycle
+  servo = ioio.openPwmOutput(servoPin, 50); // Pin 5, 50Hz (period = 20ms)
+  servo.setDutyCycle(servo_duty); // Sets angle of Servo
 ```
 
-Now that we've connected the servo to the IOIO board, we need our `run()` method to listen for a `servo_duty` variable that we're going to set up in our main tab, so we can adjust the position of the motor while our application is running.
+Now that we've connected the servo to the IOIO board, we need our `ioioLoop()` method to respond and set the servo's new angle based on changes to the `servo_duty` variable that we're going to set up in our main tab. This allows us to adjust the position of the motor while our application is running.
 
 ```java
-    // Set Servo Dutycycle every time thread is run
-    void run() {
-      while (running) {
-        try {
-          servo.setDutyCycle(servo_duty);
-        } 
-        catch (ConnectionLostException e) {
-        }
-      
-        // Put thread back to sleep after running
-        try {
-          sleep((long)(wait));
-        } 
-        catch (Exception e) {
-        }
-      }
-    }
+    // Set new Servo angle based on duty cycle set by cursor position
+    servo.setDutyCycle(servo_duty);
 ```
 
 That's it for the IOIOThread tab - now we've got to set up our main tab to take touch events on the screen and translate them into positions for our servo motor. Let's start by setting some global variables at the top of our main tab:
