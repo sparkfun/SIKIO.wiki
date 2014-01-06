@@ -62,36 +62,39 @@ Then, in our `setup()` method, we're going to pick which font we want by listing
     textFont(font);
 ```
 
-Down below, in our `draw()` loop, we need to draw two rectangle that change color based on our circuit, as well as display those values on the screen in text.
+Down below, in our `draw()` loop, we need to draw two rectangles that change color based on our circuit, as well as display those values on the screen in text.
 
 ```java
-    //First, set background to black
-    background(#000000);
+  background(0,0,0); // Set background to black.
   
-    //Set our fill to correspond to the value from our potentiometer (scale it up from 0-1 to 0-255)
-    fill(thread1.potVal * 255);
-    //draw a sqaure with that fill slightly left of center
-    rect(width/2-50, height/2, 100, 100); 
+  // Set our rectangles' fill color to correspond to the value of our potentiometer
+  // Scale it up from 0-1 to 0-255
+  fill(potVal * 255);
   
-    //now set our fill color to white or black, based on our button state
-    if(thread1.buttonVal == true) {
-     //white (true) = not pressed 
-     fill(255); 
-     s = "1"; //we can't write a boolean directly in text, so we change a String and use that instead
-    }
-    else if(thread1.buttonVal == false) {
-     //black = pressed 
-     fill(0); 
-     s = "0";
-    }
+  // Draw a sqaure with that fill slightly left of center
+  rect(width/2-50, height/2, 100, 100); 
   
-    //draw another square next to our first one showing the button state
-    rect(width/2+50, height/2, 100, 100);
+  // Now set our fill color to white or black, based on our button state.
+  if(buttonVal == true) 
+  {
+   // Button is pressed 
+   fill(255); // Fill white
+   s = "1";
+  }
+  else if(buttonVal == false) 
+  {
+   // Button is not pressed 
+   fill(0); // Fill black
+   s = "0";
+  }
   
-    //put some text at the top displaying our potentionmeter and button values
-    fill(255);
-    text(thread1.potVal, 10, 50); //our potentiometer value
-    text(s, 190, 50); //our button value
+  // Draw another square next to our first one showing the button state
+  rect(width/2+50, height/2, 100, 100);
+  
+  //Put some text at the top displaying our potentionmeter and button values.
+  fill(255);
+  text(potVal, 10, 50); 
+  text(s, 190, 50);
 ```
 
 You should now be able to see two rectangles and some text on your screen after you load up your sketch.  Try turning the potentiometer and pushing the button and watch how the rectangles change color.  For a bonus, try making the colors in RGB instead of greyscale. 
