@@ -1,9 +1,4 @@
-# SIKIO C2: Digital & Analog Input
-
-## This circuit shows how to read in digital and analog inputs from your IOIO board into your Processing for Android application.  
-
-This is the second circuit in the SIKIO - you will be reading input from both a digital pushbutton and an analog potentiometer, and using that input to change the color of two rectangles on the screen of your phone. 
-
+The second circuit in the SIKIO shows how to read in digital and analog inputs from your IOIO board into your Processing for Android application. You will be reading input from both a digital pushbutton and an analog potentiometer while using that input to change the color of two rectangles on the screen of your Android device. 
 
 ##Circuit Diagram
 
