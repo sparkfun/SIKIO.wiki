@@ -103,33 +103,33 @@ We also need to tell our program what pin numbers of the IOIO-OTG that we want t
      int bluePin = 1;
 ```
 
-Next, in our `ioioSetup()` method, we need to establish a connection to our pins.  We surround this with a try /catch block in case we can't connect successfully to our IOIO board.
+Next, in our `ioioSetup()` method, we need to establish a connection to our pins.
 
 ```java
-     try {      
-          //set up our digitalOuts on the correct pins
-          redLed = ioio.openDigitalOutput(redPin);
-          greenLed = ioio.openDigitalOutput(greenPin);
-          blueLed = ioio.openDigitalOutput(bluePin);
-      
-         } 
-     catch (ConnectionLostException e) {
-         }
+redLed = ioio.openDigitalOutput(redPin);
+greenLed = ioio.openDigitalOutput(greenPin);
+blueLed = ioio.openDigitalOutput(bluePin);
+
 ```
 
-Finally, in our `run()` method, we try to write out to our LED pins based on the boolean variables we set up in our other tab:
+Finally, in our `ioioLoop()` method, we try to write out to our LED pins based on the boolean variables we initialize in our other tab and use buttons to control:
 
 ```java
-     try {
-            //turn the pins on or off based on the boolean associated with them
-            redLed.write(redOn);
-            greenLed.write(greenOn);
-            blueLed.write(blueOn);
-         } 
-     catch (ConnectionLostException e) {
-         }
+try 
+{
+  // Turn each LED on or off based on their status variables.
+  redLed.write(redOn);
+  greenLed.write(greenOn);
+  blueLed.write(blueOn);
+  // Don't call this loop again for 100 milliseconds
+  Thread.sleep(100);
+} 
+catch (InterruptedException e) 
+{
+}
 ```
 
+Once again, we need the try/catch loop so that we can tell the `ioioLoop()` to only run once every 100 milliseconds.
 
 Now you should be able to control each pin of your LED with the push of a button!  Try turning on red and blue together to get a nice shade of purple. 
 
