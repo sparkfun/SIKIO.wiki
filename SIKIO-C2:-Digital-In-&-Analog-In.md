@@ -30,20 +30,19 @@ float potVal; // Our analog values range between 0 and 1
 boolean buttonVal; // Digital is either 0 OR 1 (true or false)
 ```
 
-In our `start()` method, we'll try opening our input pins:
+In our `ioioSetup()` method, we'll try opening our input pins:
 
 ```java
-    //try opening our input pins
-    button = ioio.openDigitalInput(buttonPin);
-    pot = ioio.openAnalogInput(potPin);
+// Opening our input pins
+button = ioio.openDigitalInput(buttonPin);
+pot = ioio.openAnalogInput(potPin);
 ```
 
-And in our `run()` method, we'll read in from those pins:
+And in our `ioioLoop()` method, we'll read in the values from our potentiometer and button:
 
 ```java
-    //while we're running, read our potentiometer and button values
-    potVal = pot.read();
-    buttonVal = button.read();
+potVal = pot.read(); // Reads number between 0 and 1
+buttonVal = button.read(); // Button value is either 0 or 1
 ```
 
 Back in our main tab, we're going to draw two rectangles, and change their color based on the values we get for our button and potentiometer.  We're also going to draw some text to the screen that displays the values we're getting in.
