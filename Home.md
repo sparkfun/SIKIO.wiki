@@ -16,7 +16,7 @@ If this is your first time here and you have a SIKIO sitting in front of you rea
   * [C2 - Button and Potentiometer](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C2:-Digital-&-Analog-Input)
   * [C3 - Buzzer](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C3:-PWM-Out)
   * [C4 - Servo](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C4:-Servo-Motor-Control)
-  * [C5 - Motor](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C4:-Servo-Motor-Control)
+  * [C5 - Motor](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C5:-Motor-Control)
   * [C6 - Photoresistor](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C6:-Analog-In-&-Data-Logging)
   * [C7 - Camera](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C7:-Camera)
   * [C8 - Camera+Twitter](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C8:-Camera-Twitter)
