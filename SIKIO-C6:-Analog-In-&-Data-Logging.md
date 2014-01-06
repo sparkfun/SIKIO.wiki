@@ -28,14 +28,13 @@ And in our `ioioLoop()` method, we need to read in the value from the photocell 
    photoVal = photo.read();
 ```
 
-Back in our main tab, our primary job is to take the value we're getting from our photocell and write the values to text file stored locally on our phone.  You can retreive the text file by plugging your phone in to your computer and enabling USB storage.  The file should be in the root folder called "sensorValues.txt".
+Back in our main tab, our primary job is to take the value we're getting from our photocell, display it, and if we press a button, write the photocell values collected over a short period of time to text file stored locally on our phone.  You can retrieve the text file by plugging your phone in to your computer and enabling USB storage.  The file should be in a folder called Sikio within the root directory. The file will be called `sensorValues.txt`.
 
 Our first step is to check whether we can access and write to the external storage on our Android device.  We're going to need some String variables to display two boolean variables that display the results of a `checkStorage()` method.  These go at the top of your main tab, above the `setup()` method.
 
 ```java
-    boolean mExternalStorageAvailable = false;
-    boolean mExternalStorageWriteable = false;
-    String s1, s2, s3;
+// These variables hold the state of storage device's availability, write access, and logging status. 
+String storageAvailable, storageWritable, logStatus;
 ```
 
 Inside our `setup()` method, we need to call our `checkStorage()` method, which will let us know if we've got the proper access to create and write to a text file on our device.
@@ -45,33 +44,31 @@ Inside our `setup()` method, we need to call our `checkStorage()` method, which 
     checkStorage();
 ```
 
-Down below, after our `draw()` loop, we have the actual code for the `checkStorage()` method:
+Down below, after our `draw()` loop, we have the actual code for the `checkStorage()` method. This function checks to see if the removable storage is available and if we can write to it.
 
 ```java
-    public void checkStorage() {
+public void checkStorage() {
 
-      //get the readable/writable state of our media storage
-      String state = Environment.getExternalStorageState();
+  // Get the readable/writable state of our media storage
+  String state = Environment.getExternalStorageState();
 
-      if (Environment.MEDIA_MOUNTED.equals(state)) {
-        // We can read and write the media
-        mExternalStorageAvailable = mExternalStorageWriteable = true;
-        s1 = s2 = "true";
-      } 
-      else if (Environment.MEDIA_MOUNTED_READ_ONLY.equals(state)) {
-        // We can only read the media
-        mExternalStorageAvailable = true;
-        s1 = "true";
-        mExternalStorageWriteable = false;
-        s2 = "false";
-      } 
-      else {
-        // Something else is wrong. It may be one of many other states, but all we need
-        //  to know is we can neither read nor write
-        mExternalStorageAvailable = mExternalStorageWriteable = false;
-        s1 = s2 = "false";
-      }
-    }
+  if (Environment.MEDIA_MOUNTED.equals(state)) 
+  {
+    // We can read and write to files.
+    storageAvailable = storageWritable = "true";
+  } 
+  else if (Environment.MEDIA_MOUNTED_READ_ONLY.equals(state)) 
+  {
+    // We can only read files.
+    storageAvailable = "true";
+    storageWritable = "false";
+  } 
+  else 
+  {
+    // Something else is wrong. We can neither read nor write to a file.
+    storageAvailable = storageWritable = "false";
+  }
+}
 ```
 
 In our `draw()` loop, we're going to display the results of our `checkStorage()` method, display a button to start recording values, and draw a line that moves and corresponds to the values we're getting from our photocell.  We've also got another String that will display the status of our data logging.
