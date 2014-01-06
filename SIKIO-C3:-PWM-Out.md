@@ -16,7 +16,7 @@ PwmOutput piezo; // Piezo buzzers are pulse-modulated output
 int piezoPin = 11; // Pin for our piezo speaker
 ```
 
-In our `ioioSetup()` method, we're going to do three things: open our pin with our starting frequency (this is set in our main tab), set the duty cycle of our pin (the rate at which the pin is pulsing), and we're also going to close the pin we just opened. Wait, what? Why would we do that? Because we don't want a tone to start up when we launch our app - we want you to trigger the notes by pressing on the virtual piano.
+In our `ioioSetup()` method, we're going to do three things: open our pin with our starting frequency (`freq`,this is set in our main tab), set the duty cycle of our pin (the rate at which the pin is pulsing), and we're also going to close the pin we just opened. Wait, what? Why would we do that? Because we don't want a tone to start up when we launch our app - we want you to trigger the notes by pressing on the virtual piano.
 
 ```java
   piezo = ioio.openPwmOutput(piezoPin, freq); 
@@ -25,6 +25,25 @@ In our `ioioSetup()` method, we're going to do three things: open our pin with o
 
 ```
 
+In our `ioioLoop`, we check if a on screen piano key has been pressed by checking the `playTone` variable. If so we use our PWM output pin to output the frequency corresponding to that key press so we can play that tone for a 100 milliseconds:
+
+```java
+  // If a 'piano' key has been pressed, play that note for 100 ms
+  if (playTone == true) 
+  {
+    try 
+    {
+      piezo = ioio.openPwmOutput(piezoPin, freq);
+      piezo.setDutyCycle(.5);
+      Thread.sleep(100);
+    } 
+    catch (InterruptedException e) 
+    {
+    }
+    piezo.close(); // Turn off signal to piezo speaker
+    playTone = false; // Set to false so note doesn't continuously play, and waits for another screen press
+  }
+```
 
 Nothing new happens in our `setup()` method, so let's skip to the `draw()` loop.  This is where we need to draw our piano.  What we do is draw the white keys first, as rectangles, then draw the black keys on top, so we don't have to worry about draw weird shapes.
 
