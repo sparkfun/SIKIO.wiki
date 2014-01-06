@@ -104,13 +104,18 @@ We also have a few lines to display some text and the countdown on screen:
 Outside our `draw()` loop, we have an `onClickWidget()` method. This is where we capture the entered value and send it to our timer setup in the draw loop. This is also the place where we set the `motorOn` flag to 1.
 
 ```java
-    if (widget == textField) {
-      inputTime = int(textField.getText());
-      inputTime = inputTime * 1000; //convert sec to ms
-      hitStart.setToNow();
-      motorOn=1;
-      endTimeMillis = hitStart.toMillis(false) + inputTime;
-    }
+// When text field is entered and done is hit, find input time, and calculate the end time for the timer, turn motor variable on
+void onClickWidget(APWidget widget) 
+{
+  if (widget == textField) 
+  {
+    inputTime = int(textField.getText());
+    inputTime = inputTime * 1000; // Convert sec to ms
+    hitStart.setToNow();
+    motorOn = 1;
+    endTimeMillis = hitStart.toMillis(false) + inputTime;
+  }
+}
 ```
 
 Congratulations! You should have a motor that turns on for the number of seconds you enter into the text field.
