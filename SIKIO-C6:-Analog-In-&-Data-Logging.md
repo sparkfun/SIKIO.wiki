@@ -96,54 +96,70 @@ In our `draw()` loop, we're going to display a graph corresponding to the curren
   text("Log Status: " + logStatus, 10, 100);
 ```
 
-We're using an APWidgets button to control the start of our data logging, so all the action is in our `onClickWidget()` function. Basically, when the button is pressed, we get the root directory of our device, open up a file on it, write our sensor values to it, and close the file when we're done.
+We're using an APWidgets button to control the start of our data logging, so all the action is in our `onClickWidget()` function. Basically, when the button is pressed, we get the root directory of our device, create a folder called "Sikio", open up a file on it, write our sensor values to it over a brief period of time, and close the file when we're done. 
 
 ```java
-    void onClickWidget(APWidget widget) {
+// This function is called when the log button is pressed. 
+void onClickWidget(APWidget widget) 
+{
+  // Checks if logButton was pressed
+  if (widget == logButton) 
+  {
+    logStatus = "got button press"; // logStatus reflects that button was pressed
 
-      if (widget == start) {
-
-        s3 = "got button press";
-
-        try {
+    try 
+    {
+      // Update status to indicate we are recording sensor values to a file
+      logStatus = "recording";
       
-          //update status
-          s3 = "recording";
+      // Create a Sikio folder if it's not present
+      File folder = new File("/sdcard/Sikio/");
+      folder.mkdirs();
        
-          //get the external storage directory 
-          File root = Environment.getExternalStorageDirectory();
+      // Get the external storage directory. 
+      File root = Environment.getExternalStorageDirectory();
       
-          //if we can write to our storage, create a text file, and fire up a BufferedWriter to write to it
-          if (root.canWrite()) {
-            File sensorValues = new File(root, "sensorValues.txt");
-            FileWriter writer = new FileWriter(sensorValues);
-            BufferedWriter out = new BufferedWriter(writer);
+      // If we can write to our storage, create a text file, and fire up a BufferedWriter to write to it
+      if (root.canWrite()) 
+      {
+        File sensorValues = new File(root, "/Sikio/sensorValues.txt");
+        FileWriter writer = new FileWriter(sensorValues);
+        BufferedWriter out = new BufferedWriter(writer);
         
-            //just a few seconds worth
-            for (int i = 0; i < 100000; i++) {
-
-              //take 1 of every 100, don't need too many values too quickly
-              if (i%100 == 0) {
-                //write to our text file
-                out.write(i + "   " + thread1.photoVal + "\n");
-              }
-            }
+       // We just want to take a few seconds worth of data when we hit the button. 
+       for (int i = 0; i < 1000000; i++) 
+       {
+         // Take 1 of every 1000, don't need too many values too quickly
+         if (i % 1000 == 0) 
+         {
+           // Write values to our text file
+           out.write((i / 1000) + "\t" + photoVal + "\r\n");
+         }
+       }
         
-            //close our BufferedWriter
-            out.close();
+       // Close our BufferedWriter.
+       out.close();
+       
+       // Update the Android's file system so that the file will be shown 
+       // when the Android is plugged back into the computer (without restarting the device)
+       sendBroadcast(new Intent(Intent.ACTION_MEDIA_MOUNTED, Uri.parse("file://" + root + "/Sikio/")));
 
-            //we're done!
-            s3 = "done";
-          }
-        } 
-        catch (IOException e) {
-          //let us know if we couldn't log for some reason
-          s3 = "execption";
-        }
+       // We're done! Update status so user is aware that the file logging has finished.
+       logStatus = "done";
       }
+    } 
+    catch (IOException e) 
+    {
+      // Let us know if we couldn't log for some reason.
+      logStatus = "exception";
     }
+  }
+}
 ```
+At the end of the previous function, we use `sendBroadcast()` method to tell the Android that the files in that directory have been updated so they can be seen when you plug your Android back into your computer. 
 
-If everything worked correctly, you should be able to plug in your device, enable USB storage, and find a 'sensorvalues.txt' file that contains a bunch of readings from your photocell.  For a bonus challenge, try programming a stop button instead of using the for loop.
+If everything worked correctly, you should be able to plug in your device, enable USB storage, and find a `sensorValues.txt` file that contains a bunch of readings from your photocell in the Sikio folder.  If for some reason you can't see the file, try restarting your phone and plugging it back in to the computer.
+
+For a bonus challenge, try programming a stop button to halt the recording of sensor values instead of using the given for loop.
 
 Continue to [C7 - Camera](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C7:-Camera).
