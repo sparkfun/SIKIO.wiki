@@ -45,108 +45,98 @@ In our `ioioLoop`, we check if a on screen piano key has been pressed by checkin
   }
 ```
 
-Nothing new happens in our `setup()` method, so let's skip to the `draw()` loop.  This is where we need to draw our piano.  What we do is draw the white keys first, as rectangles, then draw the black keys on top, so we don't have to worry about draw weird shapes.
+Nothing new happens in our `setup()` method, so let's skip to the `draw()` loop.  This is where we need to draw our piano.  What we do is draw the white keys first, as rectangles, then draw the black keys on top, so we don't have to worry about drawing weird shapes.
 
 ```java
-    //draw white keys
-    fill(255);
-    stroke(155);
-    rect(50, 10, 50, height); //c
-    rect(100, 10, 50, height); //d
-    rect(150, 10, 50, height); //e
-    rect(200, 10, 50, height); //f
-    rect(250, 10, 50, height); //g
-    rect(300, 10, 50, height); //a
-    rect(350, 10, 50, height); //b
-    rect(400, 10, 50, height); //c
+  // Set background to black.
+  background(0, 0, 0);
 
-    //draw black keys
-    fill(0);
-    rect(75, 10, 50, 300); //c#
-    rect(125, 10, 50, 300); //d#
-    rect(225, 10, 50, 300); //f#
-    rect(275, 10, 50, 300); //g#
-    rect(325, 10, 50, 300); //Bb
+  // Draw the white keys.
+  fill(255);
+  stroke(155);
+  rect(50, 10, 50, height); // c
+  rect(100, 10, 50, height); // d
+  rect(150, 10, 50, height); // e
+  rect(200, 10, 50, height); // f
+  rect(250, 10, 50, height); // g
+  rect(300, 10, 50, height); // a
+  rect(350, 10, 50, height); // b
+  rect(400, 10, 50, height); // c
+
+  // Draw the black keys, for looks, no current functional implementation.
+  fill(0);
+  rect(75, 10, 50, 300); // c#
+  rect(125, 10, 50, 300); // d#
+  rect(225, 10, 50, 300); // f#
+  rect(275, 10, 50, 300); // g#
+  rect(325, 10, 50, 300); // a#
 ```
 
-Easy, right?  Now we need two more functions to complete our app - a function that plays tones from the Piezo, and a function that detects when and where we're pressing on the screen.  
+Easy, right?  Now we need one more functions to complete our app - a function that detects when and where we're pressing on the screen so we know which note to play and when to play it. 
 
-Let's start with our `playTone()` function. Because we can only set the tone when we open the PWM pin, our playtone function takes a frequency as an argument, opens the pin at the given frequency, delays the thread to sustain the note, and then closes the PWM pin so we can open it again at another frequency.
+For this we use the Android `surfaceTouchEvent()` class.  We listen for a touch event, get which type of touch event it is (we want ACTION_DOWN), grab the X position on screen of where the action was, set `playTone` status variable to be true if we pressed a key as well as saving the frequency for that key in the variable `freq`.  
 
 ```java
-    //a little function to open the piezo pin at the correct frequency and play a tone, 
-    //the length of which is determined by the value we pass to the sleep() function
+// This is called when there is a touch event.
+public boolean surfaceTouchEvent(MotionEvent event) {  
 
-    void playTone(int freq) {
+  // There was a touch event - what kind?
+  int action = event.getAction();
 
-      try {
-        thread1.piezo = ioio.openPwmOutput(thread1.piezoPin, freq);
-        thread1.piezo.setDutyCycle(.5);
-      } 
-      catch (ConnectionLostException e) {
-      }
-      try {
-        thread1.sleep(100); 
-      } 
-      catch (InterruptedException e) {
-      }
-      thread1.piezo.close();
+  // Get the X position of where the touch was, so we know which note to play.
+  int pos = (int)event.getX();
+
+  // If the action was a touch on the screen, play a note based on the positon of the touch.
+  if (action == MotionEvent.ACTION_DOWN) {
+
+    // Checks if you hit left most key
+    // If so set the frequency of the tone to be played as well as the status variable to tell it to play a note
+    if (pos < 100) {
+      freq = 523;
+      playTone = true; 
+    }  
+
+    if (pos >= 100 && pos < 150) {
+      freq = 587;
+      playTone = true; 
     }
-```
 
-Finally, we need to detect when and where your finger touches the screen, so we know which note to play and when to play it.  For this we use the Android `surfaceTouchEvent()` class.  We listen for a touch event, get which type of touch event it is (we want ACTION_DOWN), grab the X position on screen of where the action was and play the tone that corresponds to that X coordinate.  
-
-```java
-    public boolean surfaceTouchEvent(MotionEvent event) {  
-
-      //there was a touch event - what kind
-      int action = event.getAction();
-  
-      //get the X position of where the touch was, so we know which note to play
-      int pos = (int)event.getX();
-
-      //the the action was a touch down on the screen, play a note based on the positon of the touch
-      if (action == MotionEvent.ACTION_DOWN) {
-
-        if (pos < 100) {
-          playTone(523);  //C    
-        }  
-
-        if (pos >= 100 && pos < 150) {
-          playTone(587); //D
-        }
-
-        if (pos >= 150 && pos < 200) {
-          playTone(659); //E   
-        }
-
-        if (pos >= 200 && pos < 250) {
-          playTone(698); //F    
-        }
-
-        if (pos >= 250 && pos < 300) {
-          playTone(784); //G     
-        }
-
-        if (pos >= 300 && pos < 350) {
-          playTone(880); //A     
-        }
-
-        if (pos >= 350 && pos < 400) {
-          playTone(988); //B     
-        }
-
-        if (pos > 400) {
-          playTone(1047); //C   
-        }
-      }
-
-      // if you want the variables for motionX/motionY, mouseX/mouseY etc.
-      // to work properly, you'll need to call super.surfaceTouchEvent().
-      return super.surfaceTouchEvent(event);
+    if (pos >= 150 && pos < 200) {
+      freq = 659;
+      playTone = true; 
     }
+
+    if (pos >= 200 && pos < 250) {
+      freq = 698;
+      playTone = true; 
+    }
+
+    if (pos >= 250 && pos < 300) {
+      freq = 784;
+      playTone = true; 
+    }
+
+    if (pos >= 300 && pos < 350) {
+      freq = 880;
+      playTone = true; 
+    }
+
+    if (pos >= 350 && pos < 400) {
+      freq = 988;
+      playTone = true; 
+    }
+    if (pos > 400) {
+      freq = 1047;
+      playTone = true; 
+    }
+  }
+
+  // If you want the variables for motionX/motionY, mouseX/mouseY etc.
+  // to work properly, you'll need to call super.surfaceTouchEvent().
+  return super.surfaceTouchEvent(event);
+}
 ```
 
-If everything is working correctly, you should have a touch-sensitive piezo piano application!  For an extra challenge, get the black keys working as well. Hint: use the values in the Notes tab, and you'll also have to grab the Y position of each touch event.
+If everything is working correctly, you should have a touch-sensitive piezo piano application!  For an extra challenge, get the black keys working as well. Hint: you'll also have to grab the Y position of each touch event.
 
 Continue to [C4 - Servo](https://github.com/sparkfun/SIKIO/wiki/SIKIO-C4:-Servo).
