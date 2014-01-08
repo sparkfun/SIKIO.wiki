@@ -4,7 +4,7 @@ This is the fifth circuit in the SIKIO - we will go through how to start and sto
 
 ## Circuit Diagram
 
-![C5](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIO/C5.png)
+![C5](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIO/C5_Schematic-white.jpg)
 
 ## Code Walkthrough
 
