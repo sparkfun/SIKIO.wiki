@@ -4,7 +4,7 @@ We'll also learn how to draw a piano on screen, and listen for touch events to t
 
 ##Circuit Diagram
 
-![C3](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIO/C3.png)
+![C3](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIO/C3_Schematic-white.jpg)
 
 
 ## Code Walkthrough
