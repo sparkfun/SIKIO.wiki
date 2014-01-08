@@ -3,8 +3,7 @@ In this circuit, we take a photograph with your Android's camera when an externa
 
 ##Circuit Diagram
 
-![C6](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIO/C7.png)
-
+![C7](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIO/C7_Schematic-white.jpg)
 
 ## Code Walkthrough
 
