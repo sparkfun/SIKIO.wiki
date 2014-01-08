@@ -6,7 +6,6 @@ We'll also learn how to draw a piano on screen, and listen for touch events to t
 
 ![C3](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIO/C3_Schematic-white.jpg)
 
-
 ## Code Walkthrough
 
 Let's start with the changes to our IOIO tab.  Like with C2, we need to define the type of I/O pin we want (in this case we want a PWM pin), as well as the pin number. 
