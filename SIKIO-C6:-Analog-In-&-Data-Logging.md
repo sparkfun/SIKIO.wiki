@@ -3,8 +3,7 @@ In this circuit we'll be reading in values from a photocell, and saving the valu
 
 ##Circuit Diagram
 
-![C6](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIO/C6.png)
-
+![C6](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIO/C6_Schematic-white.jpg)
 
 ## Code Walkthrough
 
