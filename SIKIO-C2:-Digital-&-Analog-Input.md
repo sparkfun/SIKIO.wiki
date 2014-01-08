@@ -2,7 +2,7 @@ The second circuit in the SIKIO shows how to read in digital and analog inputs f
 
 ##Circuit Diagram
 
-![C2](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIO/C2.png)
+![C2](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIO/C2_Schematic-white.jpg)
 
 
 ## Code Walkthrough
