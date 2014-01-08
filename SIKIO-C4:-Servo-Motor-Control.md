@@ -4,7 +4,7 @@ This is the fourth circuit in the SIKIO - you will be reading in touch events in
 
 ##Circuit Diagram
 
-![C4](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIO/C4.png)
+![C4](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIO/C4_Schematic-white.jpg)
 
 ##Code Walkthrough
 
