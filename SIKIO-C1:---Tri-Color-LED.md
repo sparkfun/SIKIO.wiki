@@ -2,7 +2,7 @@ This is the first circuit in the SIKIO Kit (after the quickstart circuit).  It a
 
 ##Circuit Diagram
 
-![C1](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIO/C1.png)
+![C1](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIO/C1_Schematic-white.jpg)
 
 ## Code Walkthrough
 
