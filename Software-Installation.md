@@ -4,7 +4,7 @@ There are a handful of programs you will need to install including the Android S
 
 We will provide installation instructions for both Windows (XP/7/8) and Mac OSX.
 
-This process is known to work on Android phones running versions between 2.3.3 to 4.2.1. Here's a list of [verified devices](https://github.com/sparkfun/SIKIO/wiki/Verified-Android-Devices).
+This process is known to work on Android phones running versions between **2.3.3 to 4.2.1**. Here's a list of [verified devices](https://github.com/sparkfun/SIKIO/wiki/Verified-Android-Devices).
 
 The entire process can take up to an hour and a half, however it all depends on your download/processor speed.
 
