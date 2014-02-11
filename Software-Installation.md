@@ -74,13 +74,13 @@ If the folder doesn't exist, create it. Within this Processing sketchbook folder
 
 Open the SIKIO-master.zip that you just downloaded and extract the 'sikio' and 'apwidgets' folders into the libraries folder. This will allow Processing to use code that can interact with the IOIO-OTG hardware.
 
-Here is what my libraries directory looks like afterward:
+Here is what my libraries directory looks like afterward (ioio folder is actually called sikio now):
 
 ![libs](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/processing_libraries.JPG)
 
 Before being able to use the libraries, you have to restart Processing.
 
-After restarting, go to _Sketch_ -> _Import Library_ and you should see the IOIO library, apwidgets, and any others that are in your libraries folder.
+After restarting, go to _Sketch_ -> _Import Library_ and you should see the SIKIO library, apwidgets, and any others that are in your libraries folder.
 
  ![Importing](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/importing_libraries.jpg)
 
