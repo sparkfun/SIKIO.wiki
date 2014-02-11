@@ -58,7 +58,9 @@ _C:\Program Files (x86)\Android\android-sdk_
 
 Your Processing window should now be in Android mode and you should see the Android label in the top right like above.
 
-## Step 5 - Installing the IOIO libraries
+## Step 5 - Installing the SIKIO libraries and examples
+
+* [Download the SIKIO libraries and examples](https://github.com/sparkfun/SIKIO/archive/master.zip)
 
 Locate the Processing sketchbook folder named _Processing_. It should be found in one of these locations [you can also go to _File_ -> _Preferences_ in processing and see your sketchbook location]:
 
@@ -70,7 +72,7 @@ _/Users/Username/Documents/Processing_
 
 If the folder doesn't exist, create it. Within this Processing sketchbook folder, create a folder called 'libraries' if it does not exist.
 
-Open the SIKIO-master.zip included in the bundle and extract the 'ioio' and 'apwidgets' folders into the libraries folder. This will allow Processing to use code that can interact with the IOIO-OTG hardware.
+Open the SIKIO-master.zip that you just downloaded and extract the 'sikio' and 'apwidgets' folders into the libraries folder. This will allow Processing to use code that can interact with the IOIO-OTG hardware.
 
 Here is what my libraries directory looks like afterward:
 
