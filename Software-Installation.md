@@ -13,8 +13,8 @@ With out further adieu, let's get started.
 
 ## Step 1 - Download the Software Bundle
 
-* [Download for Windows]()
-* [Download for Mac OSX]()
+* [Download for Windows](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/SIKIO_Win_Install_Bundle.zip)
+* [Download for Mac OSX](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/SIKIO_Mac_Install_Bundle.zip)
 
 These downloads are rather large, so while you're waiting, feel free to check out the manual included the kit. You can use this time to download applications with QR codes and play with the circuits. Later once you have this software you're downloading installed, you can begin tinkering with the code.
 
