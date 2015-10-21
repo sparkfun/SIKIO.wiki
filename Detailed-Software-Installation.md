@@ -102,7 +102,7 @@ Click the button and it will open a drop down menu. Select the 'add mode' option
 
 ![Mode Manager](http://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/SIKIOsoftwareinstall/mode_manager.jpg)
 
-Under the mode manager, find the android mode like above and click the 'Install' button. This will install Processing's android development mode.
+Under the mode manager, find the android mode like above and click the 'Install' button. This will install Processing's android development mode. For a direct link to the download, click [here](https://dl.dropboxusercontent.com/u/5898761/AndroidMode.zip) 
 
 Once installed, click the Java button again and switch to Android mode, you might be asked to find the Android SDK location path. When prompted, point to this location within your Android SDK directory. Here is what mine looks like:
 
